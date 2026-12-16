@@ -1,0 +1,72 @@
+{
+  "Name": "V_KR_BillingSharePivot",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "ReportFamily",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "PrevShare",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "CurrShare",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "TargetShare",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "PrevAmount",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "CurrAmount",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "TargetAmount",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_BillingSharePivot",
+    "SourceViewName": "fgccfd5fc77aff540b79ecbf5bc418",
+    "CreateViewSql": "WITH s AS (SELECT * FROM \"V_KR_BillingShareLong\"),\r\nf AS (\r\n    SELECT \"FY\", \"ReportFamily\" FROM s\r\n    UNION\r\n    SELECT \"FY\" + 1, \"ReportFamily\" FROM s WHERE \"Kind\" IN ('H', 'A')\r\n)\r\nSELECT f.\"FY\", f.\"ReportFamily\",\r\n       COALESCE(MAX(CASE WHEN s.\"FY\" = f.\"FY\" - 1 AND s.\"Kind\" IN ('H', 'A') THEN s.\"Share\" END), 0) AS \"PrevShare\",\r\n       COALESCE(MAX(CASE WHEN s.\"FY\" = f.\"FY\"     AND s.\"Kind\" = 'A'         THEN s.\"Share\" END), 0) AS \"CurrShare\",\r\n       COALESCE(MAX(CASE WHEN s.\"FY\" = f.\"FY\"     AND s.\"Kind\" = 'T'         THEN s.\"Share\" END), 0) AS \"TargetShare\",\r\n       COALESCE(MAX(CASE WHEN s.\"FY\" = f.\"FY\" - 1 AND s.\"Kind\" IN ('H', 'A') THEN s.\"Amount\" END), 0) AS \"PrevAmount\",\r\n       COALESCE(MAX(CASE WHEN s.\"FY\" = f.\"FY\"     AND s.\"Kind\" = 'A'         THEN s.\"Amount\" END), 0) AS \"CurrAmount\",\r\n       COALESCE(MAX(CASE WHEN s.\"FY\" = f.\"FY\"     AND s.\"Kind\" = 'T'         THEN s.\"Amount\" END), 0) AS \"TargetAmount\"\r\nFROM f\r\nLEFT JOIN s ON s.\"ReportFamily\" = f.\"ReportFamily\" AND s.\"FY\" IN (f.\"FY\", f.\"FY\" - 1)\r\nGROUP BY f.\"FY\", f.\"ReportFamily\""
+  },
+  "PrimaryKey": [
+    "FY"
+  ],
+  "Indexes": []
+}

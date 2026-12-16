@@ -1,0 +1,224 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 19
+  },
+  "Values": {
+    "5,3": "비밀번호를 잊으셨습니까?",
+    "8,3": "사용자 ID 혹은 이메일 주소를 입력해 주세요. 아래 메일발송 버튼을 클릭하신 후 이메일을 확인해 주세요. 암호를 재설정할 수 있는 링크를 포함한 이메일을 보내드립니다. 링크를 클릭하여 암호를 변경하실 수 있습니다.",
+    "16,3": "사용자 이름 및 이메일 주소",
+    "21,3": "이메일 보내기",
+    "24,3": "취소"
+  },
+  "AttachInfos": {
+    "17,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "ForguncyAttribute": "ForgotPassword_UserOrEmail"
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
+      }
+    },
+    "21,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "이메일 보내기",
+        "AutoExecute": true,
+        "TemplateKey": "_RS_Main1",
+        "ForguncyAttribute": "ForgotPassword_Send"
+      }
+    },
+    "24,3": {
+      "CellType": {
+        "$type": "Forguncy.HyperlinkCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+            "NavigateType": "back",
+            "BreakpointIdentity": "5ee2b6a9-dff8-4149-89e3-fcaec048e625"
+          }
+        ],
+        "Text": "취소",
+        "ClickMode": 1,
+        "TemplateKey": "_RS_Main"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "Formatter": 3,
+        "HorizontalAlignment": 4,
+        "VerticalAlignment": 5
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333015441895,
+        "Foreground": 6,
+        "Formatter": 3,
+        "VerticalAlignment": 7,
+        "WordWrap": true
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666984558105,
+        "Foreground": 8,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666666666666,
+        "Foreground": 9,
+        "Formatter": 10
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3,
+        "HorizontalAlignment": 11,
+        "Underline": false
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "[AUTO]General",
+        "Left",
+        "Bottom",
+        "Text 1 50",
+        "Top",
+        "#FF7F7F7F",
+        "Text 1 15",
+        "@",
+        "Center",
+        "#FF000000"
+      ]
+    },
+    "CellStyles": {
+      "5,3": 0,
+      "8,3": 1,
+      "16,3": 2,
+      "17,3": 3,
+      "21,3": 4,
+      "24,3": 5
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0,
+      "Foreground": 12
+    }
+  },
+  "Spans": [
+    "5,3,2,15",
+    "8,3,7,13",
+    "17,3,2,13",
+    "21,3,2,13",
+    "24,3,1,13"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "비밀번호를 잊으셨습니까?",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "Name": "eaa75bd0-4960-44e9-956a-15959d73017d.png",
+      "DisplayName": "배경 이미지1",
+      "StyleInfo": {
+        "CornerRadius": 20.0,
+        "Fill": "#FFF6F6F8",
+        "Stroke": "black",
+        "StrokeThickness": 0.0
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Location": "20,61",
+      "Size": "340,480"
+    }
+  ]
+}//Gj7Fp9v5Alg9V+5dnyOBu0MYE5ro+cdnyy06StjTL2LISgG4XqxQDRwR0NTdWwLwqNKjUDrYczt1vEuFMD9vSNIeA5v/TvKDzb/AZhmxXavZesKN6jnZpIkO6JahMi84xdo0iktxlupyIhgqs0SmtoTJApVuwEKuSSNqbBUXJvew92e+WuHnk0ZteN176bVYN8uGGlfR0ViOaErqFpPa/v1INBZtshCJehxL7xqcaRXcRPm5ccTmR9i51NEQBRLwcUTSqW6CjQj45q3wMyi2vfIltanlx8LRjGAWZ7GITt3FPGSOB3mFevJ4Bw607lqF82BQDWZEUMwMzKqaAQMvufxCFwHrtMbRb/RwBMCwgGaCh6RNBFPhK3ns+pCaOFdXG6ooHDfgmJjACaw0gfNP0swjOMm+b4Xe6W6rhcd4NUio62gb7MN/JDW3vXYfsEdX4m+XvmvcvUJsV1yjtEgynev7wIUT7FZCw5zwQmOUpwKP07U4mpeyhqcROXVj5uPFhzehrefmsqCh4UtqfBelJG/9Jbz5ITyYtwG0SWBBUAb9Txfr2buJxoEuKqcGily2Nd/kyET3E24ym/Ns2elFg9KHcs0w3DhmuTWFt+aLuSlFCRN1B68zwTpGHUD/bhD9pV9ybFH07uEoljkXgvaRxvdGJ7Qg1dTDlPChgUB4Gr5p5dY+IHy3tTqyf1bnz0fzSQeFpnVH1U6KobSlp6UuFo6I2PTu9cAC7bk2hhQXazegw+0vH+Aze//q+eB/3S4GaRVJbanxZmSGnh0C3fV+Ipunoyxb1ADBQfJCrJSq9/0ZKZUCRV35VNOD5Hffikw8hjS19xGPsh6PRUkKpoM7FuEQQTEM5uNap6peGI8ntSy7nlvL1uD1Q1GzkCjtv4gD+T1bsacHVtJck7GccaPVxeB72mqWjpRqQ6hUW0fK2gyM4MnJvngDqX/5xvw5+BO42DTEffaJHnBOPHKYG2iBKgg5J4HqZeW4KXnMRyJH6GbDog6j3c2RKLDAUeOoRweS1ELVCSvZuEXNNJkCKG9SakTlvLscoxxtqwOxGeTlfGhbA9X6fFlJiXq+/BuFlpbRraa8GwLkzfOnk0POGTZVy3Ecyl0yg2e3Xcpul1BDNpvjgTtdova9czWhhV+IAauYh/+eU7QG8KTTkYva84y0GKbMQA0US+AFTmw62Si3PRTJ3UDJEkBEWrQPpU5JjF/ErbzXoO9SZeUKAeKvFw6W8z7/RArkknVU0QHup4ZKTD9RxXZrckJK1SmEte+tx7m3q5S8mMMX7pYiABTZA8hhTyeB7AAESKn2ohehbEfyW8+rfev8Cqo9r8MRE3AOQ2VHUKwI0g4p2//peD2UVZmMI8AC3KorUhh3H7wKlt9EOUD2I6XA87uJaMtJlSUwM9T7EAcZ25Q+Oa0CSeBojGZHslWUwprkVPMVpueBZDE0QAIuBHq6Ss+iorHcYNe5VasrnKjTfZJRWPLj79xrevhLNdoOJaDBPJT9hvjDNgk6MGX9sX7hQ9UpyOnimBKJi6332M/yTEpM/V4P8P8wH5u2qDHva9igVp92n0Y51O9J2FgpQr3ib3pgqrUA+u1oKKj5OoKqHhadMs6F0aBN6zXxeOosPR+xZdALMBgP2oNBEakBDs5LiZ0qeOTD63K1Tvf+fla7TZFU39nNMW1jOaAqm5MMnmoOWxdp6GkRvXaE4oCWvIfcErwaS6d5MhGQOPp3lp7wzg0W1i9riGWqcI31HKIgG8hJT5UEsyFRUGh/JeJqUgnoF3z55xbkL5gPb4e2weE0G+pULvuzMpFmG98e19s6/xKQtzRqy8+YNthxg1LgbUbW4hM9bkzkjKErS0QmdJ9PEa4jpVCwLnvkw5Sw0d08eux8DwZq44cVV3dX8tmXaSH5q3pE5rHYyNHxeSvwQO11cNPq3pmNkY0Lni++iw==|1944

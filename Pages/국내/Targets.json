@@ -1,0 +1,567 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 27.0
+        }
+      },
+      "2": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 17.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 19.0
+        }
+      }
+    },
+    "Count": 26,
+    "DefaultSize": 32.0
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 17.0
+        }
+      },
+      "7": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 12.0
+        }
+      },
+      "12": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 39.0
+        }
+      },
+      "15": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 39.0
+        }
+      },
+      "17": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 14.0
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 45.0
+        }
+      },
+      "48": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 40.0
+        }
+      }
+    },
+    "Count": 50,
+    "DefaultSize": 32.0
+  },
+  "Values": {
+    "1,1": "국내 타겟 입력",
+    "3,1": "회계연도",
+    "3,8": "저장",
+    "5,10": "4월",
+    "5,13": "5월",
+    "5,16": "6월",
+    "5,19": "7월",
+    "5,22": "8월",
+    "5,25": "9월",
+    "5,28": "10월",
+    "5,31": "11월",
+    "5,34": "12월",
+    "5,37": "1월",
+    "5,40": "2월",
+    "5,43": "3월",
+    "5,46": "합계"
+  },
+  "Formulas": {
+    "6,46": "SUM(K7:AR7)",
+    "17,46": "SUM(AU7)"
+  },
+  "AttachInfos": {
+    "3,4": {
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+        "IsBounding": true,
+        "DataSource": "M_Period",
+        "ValueColumnBindingInfo": {
+          "TableName": "M_Period",
+          "ColumnName": "FiscalYear",
+          "GUID": "d6c9b5f6-d440-4f1e-ad7e-3b23682ff407"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "M_Period",
+          "ColumnName": "FiscalYear",
+          "GUID": "acb2c942-c06c-4ea3-8906-b62184f0dcaa"
+        },
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "T_KR_Target",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "T_KR_Target",
+                "ColumnName": "FiscalYear",
+                "GUID": "c6665a85-6d13-4f80-8343-84d4789e5161"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=Targets!E4"
+              }
+            },
+            "ID": "91253491fa93476cbe0af14b813491f1",
+            "BreakpointIdentity": "16a27814-851e-4bc1-bf49-94e29bf6ee19"
+          }
+        ],
+        "CellDefaultValue": {
+          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+          "SerializeProperty": "=YEAR(TODAY())-IF(MONTH(TODAY())<4,1,0)"
+        }
+      }
+    },
+    "3,8": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
+            "ListviewName": "리스트뷰1",
+            "UpdateType": 3,
+            "BreakpointIdentity": "1046a359-b25c-4ae3-a6ed-76034198ffed"
+          }
+        ],
+        "Text": "저장",
+        "TemplateKey": "_RS_Success1"
+      }
+    },
+    "5,1": {
+      "ListViewInfo": {
+        "Name": "리스트뷰1",
+        "TableName": "T_KR_Target",
+        "RowIndex": 5,
+        "ColumnIndex": 1,
+        "RowCount": 12,
+        "ColumnCount": 48,
+        "TopCondition": null,
+        "ListViewStyleName": "_RS_NewFashionListStyle2",
+        "ShowColumnHeaderInDesigner": true,
+        "ShowEditStatusIcon": true,
+        "UseSimpleBar": true,
+        "AllowEditInListview": true,
+        "AllowAddNewRow": true,
+        "ColumnOperation": 2
+      }
+    },
+    "6,1": {
+      "NameUsedInJavaScript": "회계연도",
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "FiscalYear",
+        "GUID": "12734b46-2cb5-4d8b-8d96-ef731882c892"
+      },
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "IsBounding": true,
+        "DataSource": "M_Period",
+        "ValueColumnBindingInfo": {
+          "TableName": "M_Period",
+          "ColumnName": "FiscalYear",
+          "GUID": "822a8e51-7e05-46b0-a8f5-2141c9b8167a"
+        }
+      }
+    },
+    "6,4": {
+      "NameUsedInJavaScript": "부문",
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "Division",
+        "GUID": "19892031-69ac-423f-a66d-f7f1d1243196"
+      },
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "Items": [
+          {
+            "Value": "DS",
+            "DisplayValue": "DS"
+          },
+          {
+            "Value": "ES",
+            "DisplayValue": "ES"
+          }
+        ]
+      }
+    },
+    "6,6": {
+      "NameUsedInJavaScript": "보고제품군",
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "ReportFamily",
+        "GUID": "9e2e615c-bf15-4c09-8e3e-fe688765d3a4"
+      },
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "IsBounding": true,
+        "DataSource": "M_KR_ProductMap",
+        "ValueColumnBindingInfo": {
+          "TableName": "M_KR_ProductMap",
+          "ColumnName": "ReportFamily",
+          "GUID": "a7f1affb-1e24-4fd4-8556-eb873b15c7bc"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "M_KR_ProductMap",
+          "ColumnName": "ReportFamily",
+          "GUID": "30635885-fdad-4cac-b22e-3bdf031386d8"
+        }
+      }
+    },
+    "6,10": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M04",
+        "GUID": "4b1512da-5630-4723-b908-e39263dec182"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,13": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M05",
+        "GUID": "8ffe1099-8032-4b54-9470-59ecaaf6c8ab"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,16": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M06",
+        "GUID": "cbb39378-b69a-4518-94b4-aac6adf4c367"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,19": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M07",
+        "GUID": "c034e882-3c12-4bd9-bfd2-e1bcc99cee66"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,22": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M08",
+        "GUID": "cd2c457b-66e1-4e6b-a057-352640404ab1"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,25": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M09",
+        "GUID": "aaab9671-d7fe-4a4f-ac6a-d7cca086a61a"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,28": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M10",
+        "GUID": "82b145a6-6aba-4f29-8ae4-0ca26ca2a368"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,31": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M11",
+        "GUID": "ae7a994a-4ae5-45c5-90d4-7cb3c147aa1d"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,34": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M12",
+        "GUID": "ea6d32c8-ed1a-4e89-a224-a4eb3831265c"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,37": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M01",
+        "GUID": "16713bbf-861c-45da-b928-013bbbc410e1"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,40": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M02",
+        "GUID": "dcfd2da9-9b04-4214-8b3d-90b8c93469d1"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    },
+    "6,43": {
+      "BindingInfo": {
+        "TableName": "T_KR_Target",
+        "ColumnName": "M03",
+        "GUID": "31370623-7b17-44a0-93bc-dd03d1d0c454"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontSize": 18.666666666666664,
+        "FontWeight": 0
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "Formatter": 2
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0
+      },
+      {
+        "FontSize": -999.0
+      },
+      {
+        "FontSize": -999.0,
+        "Formatter": 3,
+        "HorizontalAlignment": 4
+      },
+      {
+        "Formatter": 3,
+        "HorizontalAlignment": 4
+      },
+      {
+        "Background": 5,
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "Formatter": 3
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Bold",
+        "Body",
+        "[AUTO]General",
+        "#,##0",
+        "Right",
+        "Background 1 -5"
+      ]
+    },
+    "CellStyles": {
+      "1,1": 0,
+      "3,8": 1,
+      "3,9": 2,
+      "5,10": 3,
+      "5,13": 3,
+      "5,16": 3,
+      "5,19": 3,
+      "5,22": 3,
+      "5,25": 3,
+      "5,28": 3,
+      "5,31": 3,
+      "5,34": 3,
+      "6,10": 4,
+      "6,13": 4,
+      "6,16": 4,
+      "6,19": 4,
+      "6,22": 4,
+      "6,25": 4,
+      "6,28": 4,
+      "6,31": 4,
+      "6,34": 4,
+      "6,37": 5,
+      "6,40": 5,
+      "6,43": 5,
+      "6,46": 5,
+      "17,46": 6
+    },
+    "SheetStyle": {
+      "FontFamily": 1,
+      "FontSize": -999.0
+    }
+  },
+  "Spans": [
+    "3,4,1,3",
+    "6,1,1,3",
+    "5,1,1,3",
+    "6,4,1,2",
+    "5,4,1,2",
+    "6,6,1,4",
+    "5,6,1,4",
+    "6,46,1,3",
+    "5,46,1,3",
+    "6,10,1,3",
+    "5,10,1,3",
+    "6,13,1,3",
+    "5,13,1,3",
+    "6,16,1,3",
+    "5,16,1,3",
+    "6,19,1,3",
+    "5,19,1,3",
+    "6,22,1,3",
+    "5,22,1,3",
+    "6,25,1,3",
+    "5,25,1,3",
+    "6,28,1,3",
+    "5,28,1,3",
+    "6,31,1,3",
+    "5,31,1,3",
+    "6,34,1,3",
+    "5,34,1,3",
+    "6,37,1,3",
+    "5,37,1,3",
+    "6,40,1,3",
+    "5,40,1,3",
+    "6,43,1,3",
+    "5,43,1,3",
+    "3,8,1,2",
+    "7,1,10,48",
+    "17,46,1,3"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "MasterPageName": "masterpage",
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [
+      {
+        "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+        "TargetTableName": "T_KR_Target",
+        "SqlCondition": {
+          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+          "ColumnBindingInfo": {
+            "TableName": "T_KR_Target",
+            "ColumnName": "FiscalYear",
+            "GUID": "cfbda09b-6421-4e81-9793-5f2ca09cd60a"
+          },
+          "Value": {
+            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+            "SerializeProperty": "=Targets!E4"
+          }
+        },
+        "ID": "1016eac795b842e597282908b58e90f3",
+        "BreakpointIdentity": "afad5d43-1928-4d3c-922d-713e3c76898e"
+      }
+    ]
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//kQjp8vvlY2SNaqjHiPSPzFN32Y3Wn3/iNDnOB7vjx/GdIdo2aNDVGLoyGYmlSrVn5X8gPSONJGVepMfVKSZv0lgyvrJJ3G1J5imnfZQ8RHHHRnmUT06aRxIewzbrCb58iyHfcY5jaMgwW7GUewb8Pd30FUiUcefchG0sgpFPloavjr/NKKzI3XxsAy44B585TtKQtKHb8lX1g22cgjeeuLikZGgUogshkkOdKYAXTLfq/bs61wCFn+Lv/A13FdB9lbs59RpSLN4IK9FXIE9AjrGTBXmjV21iKTFkJWGbFunxLyDYKoPYipa4pSq48o58PmmESaeNBSG6H7IQ6NPkXGrHf3irPLR32b7yehHKzyg1zippFynZRjSZcvvmUDpPnTCY5eVg4DmCKyF7QGx9qd+9sBxNTGv37UT83/6MvlGKmebsrerSNjkqAToJNvidyjtun+zvoaD76yawaa1oZEMbk4kdgfvgVvvarMgTcMtUcNptGoZg4IYmQRupF/Uj0eYJ9lVmK1ji+9LllfyJRrZXHQTw37rUSBVso7kQBOF0bkRaZWx/AKzn3uYxvZt/MscGJwPElKy20PCKPoq4vBQ5UWVwRjJuYTxNgO4WIyO7+eVOpfGqZFHFbEKiAEIM6xFq8aRS9WU6wLuVQup0ajSgLH2bWQCK/8r5YZ3rCugfnyzagK4Lgk+wKF9xbWukJjDxKBe/y62L9i+9icdufBBYajNf//rgvdY2Xi4thMq0BC+3csFRajr6huarLNkXimBVuoIMmRCCJfmswP1zuL0rxo22h853yIcUvoASHEJZjkpa9Ml3LhSZvwXW7ya+uyjlF/lY0k1GDa8vsDmdB2lBbUAic3b8TtJiflQE74ilnHrbher5uWGvZEZNr4EULsZLZVK934eXEeNPmfXjloYMPfnVoqhq4+xumVLqTy0POcwUS2mSSC/6bGWiL/Xh0qPAGWb1s6+1mdiD9b5jcx6QsQJsBsOYKosKATYgoacZQBwTeN53IXO/LMYHhPmjZhYSf9/33LPeWUXfw7ybTeGuJa59DsM7xmV5To4N+f3TFd93XXB/AgP8wT+H1a+fXQNRzi+amaC9HhbUR17cgTN+ZkISem+WAQpgS4Zv8fv0yyi4XSUvRZGhnrra+nb7qFooMkj+Sh+75tg63E1QoXlPsuC9WiEucFjHWOCcLZbIZO9LbtKOSvXf3hD+pUQk/ZcwfvHVobyz2OqM4GvMKtJ4xOtToMsCLsf8yDhCYoHHfUnPaKkmex7EkIVplsZyYwg/FIik2uzz5T96mpxvMoF7kpfGfhKuGT2z0uk457fLNOVa0+dqEFO0hXwheHeJfyj+ecDbXlKo+ZSSjrj3XVnvkpSOzDc3GmmT63OTgU6h+yXGibsDoqZFa8yTdOZTZUCUhn+pJkB9mox31Mq4mzK5ioZysp0usXjNfTAw6njPSQIIj12wRY2++XAiRW73X98wLujsrVLlKG8Qe2c/9GmOk54m8C9Ua8iL9uCXIYghcCQVkORG58GuFXxrlq68kHqIk34mTejskaglRLfju2uyA6YR7QCH9yCNeBqu4SbkvshqzLasnbb/N/mSyhMrkYXhE/ZkpvQZHNL/k7h8Uu+EBDRKZEyjjnzgK/VObqXv9XXh+zFsKfB8BJ0W4zTT5Pg6Kb/wdq4cwNcXshaqhpoClobUEpgRSLhpFzfbeR9GET5cyg4WdZmsE6iJ23GLOpcPd3SxP8N4oOT6SlvzbrZwiLHRpxCuI4SQ/KinFAlZhFEpZzcTfqjo9a6+k2t0EUnd9EWpVVJZhhfN5gXjhP+Aj0WULF6w3V5lK6/s7FtF9OeOGaKP8bH5Kdd/isy653TAD0FZ4Grgcjg8aeTD/jdTR0TqGnkbFyr4ll/j9YGVZ99gavNTOeabSaZ8gzkJm3RJ6RGIppt2CjpW5rp3VQ==|1944

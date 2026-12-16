@@ -1,0 +1,342 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "14": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0,
+          "Mode": 1
+        }
+      },
+      "15": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 27.0
+        }
+      },
+      "17": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 26.0
+        }
+      }
+    },
+    "Count": 18,
+    "DefaultSize": 32.0
+  },
+  "Cols": {
+    "Count": 13,
+    "DefaultSize": 32.0
+  },
+  "Values": {
+    "16,1": "저장"
+  },
+  "AttachInfos": {
+    "1,1": {
+      "CellType": {
+        "$type": "Forguncy.FormCellType, ServerDesignerCommon",
+        "ColumnCount": 1,
+        "LabelGap": 8,
+        "CustomLabelSize": 100,
+        "LabelStyle": {
+          "horizontalAlignment": 2,
+          "verticalAlignment": 1
+        },
+        "ItemGap": 24,
+        "RowGap": 24,
+        "ColumnGap": 24,
+        "ValidationErrorTo": 1,
+        "UIPermissions": [
+          {
+            "Scope": 2,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 1,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 4,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          }
+        ],
+        "Name": "Container1",
+        "Padding": {
+          "Left": 12.0,
+          "Top": 12.0,
+          "Right": 12.0,
+          "Bottom": 12.0
+        },
+        "Children": [
+          {
+            "$type": "Forguncy.FormCellTypeItem, ServerDesignerCommon",
+            "Label": "제품명",
+            "ItemWidth": 256.0,
+            "ItemHeight": 32.0,
+            "LabelStyle": {
+              "horizontalAlignment": 2,
+              "verticalAlignment": 1
+            },
+            "Name": "Pattern",
+            "AttachedInfo": {
+              "BindingInfo": {
+                "TableName": "M_KR_ProductMap",
+                "ColumnName": "Pattern",
+                "GUID": "94874f69-3622-4c4a-90ea-e272addaacc9"
+              },
+              "CellType": {
+                "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                "SavedValidators": [
+                  {
+                    "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                  }
+                ],
+                "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+              }
+            },
+            "StyleInfo": {
+              "Formatter": "@"
+            }
+          },
+          {
+            "$type": "Forguncy.FormCellTypeItem, ServerDesignerCommon",
+            "Label": "제품군",
+            "ItemWidth": 256.0,
+            "ItemHeight": 32.0,
+            "LabelStyle": {
+              "horizontalAlignment": 2,
+              "verticalAlignment": 1
+            },
+            "Name": "ProductFamily",
+            "AttachedInfo": {
+              "BindingInfo": {
+                "TableName": "M_KR_ProductMap",
+                "ColumnName": "ProductFamily",
+                "GUID": "9f59579c-20f1-4766-9884-9df3ba405cba"
+              },
+              "CellType": {
+                "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+                "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+                "IsBounding": true,
+                "DataSource": "M_KR_ProductMap",
+                "ValueColumnBindingInfo": {
+                  "TableName": "M_KR_ProductMap",
+                  "ColumnName": "ProductFamily",
+                  "GUID": "81e35d8d-14c9-4a3c-9929-299d26deda5f"
+                },
+                "DisplayColumnBindingInfo": {
+                  "TableName": "M_KR_ProductMap",
+                  "ColumnName": "ProductFamily",
+                  "GUID": "bdcf6661-f12f-474d-a926-178b486a9a39"
+                }
+              },
+              "DataValidationInfo": {
+                "IgnoreBlank": false
+              }
+            }
+          },
+          {
+            "$type": "Forguncy.FormCellTypeItem, ServerDesignerCommon",
+            "Label": "보고제품군",
+            "ItemWidth": 256.0,
+            "ItemHeight": 32.0,
+            "LabelStyle": {
+              "horizontalAlignment": 2,
+              "verticalAlignment": 1
+            },
+            "Name": "ReportFamily",
+            "AttachedInfo": {
+              "BindingInfo": {
+                "TableName": "M_KR_ProductMap",
+                "ColumnName": "ReportFamily",
+                "GUID": "d7ec6aef-1de8-49d1-9afa-2d996b3a62b5"
+              },
+              "CellType": {
+                "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+                "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+                "IsBounding": true,
+                "DataSource": "M_KR_ProductMap",
+                "ValueColumnBindingInfo": {
+                  "TableName": "M_KR_ProductMap",
+                  "ColumnName": "ReportFamily",
+                  "GUID": "8000dc4b-b8ce-46a3-8981-af6de3ebd79c"
+                },
+                "DisplayColumnBindingInfo": {
+                  "TableName": "M_KR_ProductMap",
+                  "ColumnName": "ReportFamily",
+                  "GUID": "db2092f0-9c63-4cec-913b-87a630ff18b0"
+                }
+              }
+            }
+          },
+          {
+            "$type": "Forguncy.FormCellTypeItem, ServerDesignerCommon",
+            "Label": "부문",
+            "ItemWidth": 256.0,
+            "ItemHeight": 32.0,
+            "LabelStyle": {
+              "horizontalAlignment": 2,
+              "verticalAlignment": 1
+            },
+            "Name": "Division",
+            "AttachedInfo": {
+              "BindingInfo": {
+                "TableName": "M_KR_ProductMap",
+                "ColumnName": "Division",
+                "GUID": "60c7e8b1-4525-413e-9450-5633a309b21f"
+              },
+              "CellType": {
+                "$type": "Forguncy.RadioGroupCellType, ServerDesignerCommon",
+                "Style": 1,
+                "Items": [
+                  {
+                    "Value": "DS",
+                    "DisplayValue": "DS"
+                  },
+                  {
+                    "Value": "ES",
+                    "DisplayValue": "ES"
+                  }
+                ]
+              },
+              "DataValidationInfo": {
+                "IgnoreBlank": false
+              }
+            }
+          },
+          {
+            "$type": "Forguncy.FormCellTypeItem, ServerDesignerCommon",
+            "Label": "인식유형",
+            "ItemWidth": 256.0,
+            "ItemHeight": 32.0,
+            "LabelStyle": {
+              "horizontalAlignment": 2,
+              "verticalAlignment": 1
+            },
+            "Name": "RecogType",
+            "AttachedInfo": {
+              "BindingInfo": {
+                "TableName": "M_KR_ProductMap",
+                "ColumnName": "RecogType",
+                "GUID": "3e7b13fa-a654-4a5b-94b8-9d5ed5559d93"
+              },
+              "CellType": {
+                "$type": "Forguncy.RadioGroupCellType, ServerDesignerCommon",
+                "Style": 1,
+                "Items": [
+                  {
+                    "Value": "일시",
+                    "DisplayValue": "일시"
+                  },
+                  {
+                    "Value": "안분",
+                    "DisplayValue": "안분"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "$type": "Forguncy.FormCellTypeItem, ServerDesignerCommon",
+            "Label": "DeferMonths",
+            "ItemWidth": 256.0,
+            "ItemHeight": 32.0,
+            "LabelStyle": {
+              "horizontalAlignment": 2,
+              "verticalAlignment": 1
+            },
+            "Name": "DeferMonths",
+            "AttachedInfo": {
+              "BindingInfo": {
+                "TableName": "M_KR_ProductMap",
+                "ColumnName": "DeferMonths",
+                "GUID": "900b8053-a7df-4084-a36f-2927cf53fbae"
+              },
+              "CellType": {
+                "$type": "Forguncy.NumberCellType, ServerDesignerCommon",
+                "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "16,1": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+            "TableName": "M_KR_ProductMap",
+            "UpdateType": "add",
+            "UpdateBindingValues": [
+              {
+                "BindingInfo": {
+                  "TableName": "M_KR_ProductMap",
+                  "ColumnName": "IsActive",
+                  "GUID": "e30a62f7-edf1-41af-a02d-c4d2ae2273f9"
+                },
+                "Value": "1"
+              }
+            ],
+            "BreakpointIdentity": "9ce0ffbd-0415-4b4e-8328-f68c58128a99"
+          },
+          {
+            "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon",
+            "PassValueBack": true,
+            "ReloadData": true,
+            "PassQueryCondition": true,
+            "BreakpointIdentity": "e9ed4931-1ab5-4a15-9021-41710abc5d51"
+          }
+        ],
+        "Text": "저장",
+        "TemplateKey": "_RS_Main1"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Types": {
+      "Strs": [
+        "Body"
+      ]
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0
+    }
+  },
+  "Spans": [
+    "1,1,14,11",
+    "16,1,1,2"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": []
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//8f0wxvvu5hSy7RX+lQwoIZ5kr0fPi9e0wL59nWq2+Qj0FwnEjllkE53HyZsHwe8LjwkkUyTwlB6wNwU+rHPK3ZBYL20rxTog06Ik1DSXAKFzN35u/ccmAU8ibtPzOuqLGpDioocS0+Nl/Az4xap850qqHvgZ9amVcrsf5HGnCZatcjPT8Dfv5NPfMyASagby8h6rwiQWkIlD6q1nMyMJDuwGaPPnB2RAjqyz/RTtd6XdpqeSmrESXV1qEcfj9ULYTusiDqsJW4Pp6tjMxP/yBfrs7dZZSdi7m/NJ1XKj0En5jPtoLCSlQnUlrR69wKkh25o1XkgYPOlUweMt7NWaBeRhG/w7Z5jr/3xR8gtybi1y3GbbV2M6kGT9BG8Hu+tf1cTevyRxL7etTEcn7Z5gaIX/pcjvTzR5gsAmGtvzjKv9Wb1cFKjLMsmqKU1Qv6XybaMMRceUhRuYk4H5CvoANSrLf0hDFrFXL7V9Ue5NoUkqcGpzJS16HpFqwLJyy+WKKFZUPdo6kXXyyVcM6lYX1F5gkYZhJP1OOPBwGXJbsqYUgWzjwGkCq4iYJ1VK6uXh9PIKWwJHXgh7sE9ZYsJ55nXKnhmRpP1W0w3GPng8m+iWrOV65ltYPzAcu11S6Wk4l32Br5H2gR+rwZweMEGAYpg10P0HGeLefYuY31C1rT6ay2b26x3z6UGOQTMdbSG6jAA41SC8CkLIQVNcXavqG8R5FEWpi1/6L/vgcNuNRy3y4sidjamWrpfChMbCAyQqFpTreu1CBG6jd8F6FeQOCC+zkzR8QRFIYMyk4mdAG+hDNLIATyflNbDKot5sloj1g6kFDSGzuR00S7AtdNtXGANPdULggSkpWMGT44CSnahgJIYQ5Ei5b4023U1NlTRqJ7L0QnFIVXP7X1GkEN/N8siMI7VjR7xSIYNW3eCj9weItWKcDQ2n+A0nB2n+b8peqteVaswYwFqMS4S1eVZ9kAZy+gah1hUem7LUAQ/AbrPQfGxPd1WRFkf9m3lFXoKUCNonnOPjetmMA1oBaWY1P4WOuO4LS5RetkjJGOnNtUuPjCkVF2C3W4fZ79/0iOPn8PXeA69N+ahgJibvpxkU8hvvjcrnk/eGvzuRTA5kd8BoH2ZC1KG7YcYHttxH/B3jN5yAizzL3MBNXbA4kV1phPAi5WVBttybHHCCUlu+xzZ/cBdNsda3r+l0aRB5ZjcwyQPfkMfxlu+/fqHu3VwF+BzxZQ64bZvL5uvnf+B1EpBCCsQ2iMDs0zbdZ6NxtvO89Y64Jgh94RbkwkPGaZ30rNS80kb01z+GJwh9/mc7VWAXYwsyR6LQUCqbGNp0c8O2/60fXDeRBMOwciThEwi1/8eQyCR3eQGMk2Hh7DI69YU8/63X/kOb+hY9i54kmn2c9WebbQiyRbjUbq1rdZt4hcxmA44PygbQTq2nOChA/69v6aMtoxlrmL+yn825zZUTL4AxwbegbtQhdqQSklh/Y+q5C5MttpdSZ9VfcqjvYq6Kb1ulQulPojr2xCMX9aZxwrAGZ0mvuXTVPkqoiUlWB+fAZsbREXWPm+lvthdjiT5D30mTdiF5C5yEKQ5KjVc84czQPvOJB2qJy6ogF9aYzNG+Go4pF7bPvgzmfdgNQ/rEGT6PkVtAOg9ori7EN0Wh4kFC8Of9sAua1tdpjyRgX0oVn2n7zukxfjSHb/BicN1RVBSmfXlZb+9B1h3Ke89dvdftt5gC66jENBWem+DmxbVscyv5TOCZxgpvWH3fwYvclHZWkJY0c/D9lMpSUB57N/s+U2B14iM58A5LGukDX9jzNITgXlx8QAowDYOmsN/wL/4aB5W/HHaOcJXO/65yaEOglF+0O1jeO8WcB2JBlf28Uikafnj4oZm45BEuve9j/PyHqada6JKTJrtYqw/4OejqBtIizmwTuxz2P7/G9g==|1944

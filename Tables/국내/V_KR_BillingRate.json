@@ -1,0 +1,119 @@
+{
+  "Name": "V_KR_BillingRate",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Label",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SortNo",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SPNET",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SPJS",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SPCOM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "C1",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Wijmo",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "ARNET",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "ARJS",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Forguncy",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "DocSol",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "DataViewsJS",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Training",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Total",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_BillingRate",
+    "SourceViewName": "fgc6c5c855e54f74cabb344a3e2db3",
+    "CreateViewSql": "WITH w AS (SELECT * FROM \"V_KR_BillingTable\")\r\nSELECT a.\"FY\", '% (A/T)' AS \"Label\", 1 AS \"SortNo\",\r\n       ROUND(a.\"SPNET\" * 100.0 / NULLIF(t.\"SPNET\", 0)) AS \"SPNET\",\r\n       ROUND(a.\"SPJS\" * 100.0 / NULLIF(t.\"SPJS\", 0)) AS \"SPJS\",\r\n       ROUND(a.\"SPCOM\" * 100.0 / NULLIF(t.\"SPCOM\", 0)) AS \"SPCOM\",\r\n       ROUND(a.\"C1\" * 100.0 / NULLIF(t.\"C1\", 0)) AS \"C1\",\r\n       ROUND(a.\"Wijmo\" * 100.0 / NULLIF(t.\"Wijmo\", 0)) AS \"Wijmo\",\r\n       ROUND(a.\"ARNET\" * 100.0 / NULLIF(t.\"ARNET\", 0)) AS \"ARNET\",\r\n       ROUND(a.\"ARJS\" * 100.0 / NULLIF(t.\"ARJS\", 0)) AS \"ARJS\",\r\n       ROUND(a.\"Forguncy\" * 100.0 / NULLIF(t.\"Forguncy\", 0)) AS \"Forguncy\",\r\n       ROUND(a.\"DocSol\" * 100.0 / NULLIF(t.\"DocSol\", 0)) AS \"DocSol\",\r\n       ROUND(a.\"DataViewsJS\" * 100.0 / NULLIF(t.\"DataViewsJS\", 0)) AS \"DataViewsJS\",\r\n       ROUND(a.\"Training\" * 100.0 / NULLIF(t.\"Training\", 0)) AS \"Training\",\r\n       ROUND(a.\"Total\" * 100.0 / NULLIF(t.\"Total\", 0)) AS \"Total\"\r\nFROM w a JOIN w t ON t.\"FY\" = a.\"FY\" AND t.\"Kind\" = 'T'\r\nWHERE a.\"Kind\" = 'A'\r\nUNION ALL\r\nSELECT a.\"FY\", 'YoY', 2,\r\n       ROUND(a.\"SPNET\" * 100.0 / NULLIF(p.\"SPNET\", 0)),\r\n       ROUND(a.\"SPJS\" * 100.0 / NULLIF(p.\"SPJS\", 0)),\r\n       ROUND(a.\"SPCOM\" * 100.0 / NULLIF(p.\"SPCOM\", 0)),\r\n       ROUND(a.\"C1\" * 100.0 / NULLIF(p.\"C1\", 0)),\r\n       ROUND(a.\"Wijmo\" * 100.0 / NULLIF(p.\"Wijmo\", 0)),\r\n       ROUND(a.\"ARNET\" * 100.0 / NULLIF(p.\"ARNET\", 0)),\r\n       ROUND(a.\"ARJS\" * 100.0 / NULLIF(p.\"ARJS\", 0)),\r\n       ROUND(a.\"Forguncy\" * 100.0 / NULLIF(p.\"Forguncy\", 0)),\r\n       ROUND(a.\"DocSol\" * 100.0 / NULLIF(p.\"DocSol\", 0)),\r\n       ROUND(a.\"DataViewsJS\" * 100.0 / NULLIF(p.\"DataViewsJS\", 0)),\r\n       ROUND(a.\"Training\" * 100.0 / NULLIF(p.\"Training\", 0)),\r\n       ROUND(a.\"Total\" * 100.0 / NULLIF(p.\"Total\", 0))\r\nFROM w a JOIN w p ON p.\"FY\" = a.\"FY\" - 1 AND p.\"Kind\" IN ('H', 'A')\r\nWHERE a.\"Kind\" = 'A'"
+  },
+  "PrimaryKey": [
+    "FY"
+  ],
+  "Indexes": []
+}

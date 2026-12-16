@@ -1,0 +1,50 @@
+{
+  "Name": "V_KR_BillingYear",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Kind",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Label",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "ReportFamily",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Amount",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_BillingYear",
+    "SourceViewName": "fgc59eec7f0d43a4ba69900bc2f8ef",
+    "CreateViewSql": "WITH a AS (\r\n    SELECT b.\"FY\", b.\"ReportFamily\", SUM(b.\"Amount\") AS Amount\r\n    FROM \"V_KR_BillingProduct\" b\r\n    WHERE b.\"Closed\" = 1\r\n    GROUP BY b.\"FY\", b.\"ReportFamily\"\r\n)\r\nSELECT CAST(h.\"FiscalYear\" AS INTEGER) AS \"FY\", 'H' AS \"Kind\", CAST(CAST(h.\"FiscalYear\" AS INTEGER) AS TEXT) AS \"Label\",\r\n       CASE h.\"ReportFamily\" WHEN 'DsExcel' THEN 'DocSol' WHEN 'DataviewJS' THEN 'DataViewsJS' WHEN 'Service' THEN 'Training' ELSE h.\"ReportFamily\" END AS \"ReportFamily\",\r\n       SUM(h.\"Amount\") AS \"Amount\"\r\nFROM \"T_KR_HistSales\" h\r\nWHERE CAST(h.\"FiscalYear\" AS INTEGER) NOT IN (SELECT \"FY\" FROM a)\r\nGROUP BY 1, 2, 3, 4\r\nUNION ALL\r\nSELECT a.\"FY\", 'A', a.\"FY\" || '(A)', a.\"ReportFamily\", a.Amount\r\nFROM a\r\nUNION ALL\r\nSELECT t.\"FY\", 'T', t.\"FY\" || '(T)', t.\"ReportFamily\", SUM(t.\"Amount\")\r\nFROM \"V_KR_TargetLong\" t\r\nWHERE t.\"Measure\" = 'BILLING'\r\nGROUP BY t.\"FY\", t.\"ReportFamily\""
+  },
+  "PrimaryKey": [
+    "FY"
+  ],
+  "Indexes": []
+}

@@ -1,0 +1,479 @@
+[
+  {
+    "ModuleName": "Tables/국내",
+    "ModuleType": 22,
+    "IconType": 28
+  },
+  {
+    "ModuleName": "Table/M_KR_ProductMap",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/M_Period",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/T_KR_ImportBatch",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/STG_KR_SalesLine",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/T_KR_SalesLine",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/T_KR_RevSchedule",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/T_KR_Adjustment",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/T_KR_HistMonthly",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/T_AuditLog",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/T_KR_Target",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/M_KR_TargetVersion",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Table/T_KR_HistSales",
+    "ModuleType": 7,
+    "IconType": 24,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_StgClassified",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_RevSchedule",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_OpenMonth",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_StockFlow",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_FYSummary",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_AllocTable",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_BillingYear",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_AllocSummary",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_ProductMonthly",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_TargetLong",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_BillingProduct",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_BillingTable",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_BillingRate",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_BillingShareLong",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_BillingSharePivot",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_SalesLineList",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_BillingAll",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_FlowStockBA",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_FlowStockBA_FY",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "TableView/V_KR_MonthlyTrend",
+    "ModuleType": 23,
+    "IconType": 26,
+    "ExclusiveType": 0
+  },
+  {
+    "ModuleName": "Pages/기본 제공 페이지",
+    "ModuleType": 6,
+    "IconType": 7
+  },
+  {
+    "ModuleName": "PCPage/FGC_로그인",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_401_권한없음",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_비밀번호변경",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_연결끊김",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_비밀번호분실",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_이메일알림설정",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_임시점검중",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_2단계인증_인증코드",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_2단계인증_코드확인",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_사용자정보편집",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_비밀번호재설정",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/FGC_비밀번호재설정링크보내기",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "Pages/기본 제공 모바일 페이지",
+    "ModuleType": 6,
+    "IconType": 7
+  },
+  {
+    "ModuleName": "MobilePage/FGC_로그인_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_401_권한없음_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_비밀번호변경_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_연결끊김 (모바일)",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_비밀번호분실_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_이메일알림설정_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_임시점검중_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_2단계인증_인증코드_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_2단계인증_코드확인_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_사용자정보편집_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_비밀번호재설정링크보내기_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "MobilePage/FGC_비밀번호재설정_모바일",
+    "ModuleType": 2,
+    "IconType": 2
+  },
+  {
+    "ModuleName": "Pages/국내",
+    "ModuleType": 6,
+    "IconType": 7
+  },
+  {
+    "ModuleName": "PCPage/SalesUpload",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/SalesLines",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/AddProduct",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/StockvsFlow",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/DeferralSchedule",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/MonthlybyProduct",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/Targets",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "PCPage/Dashboard",
+    "ModuleType": 1,
+    "IconType": 1
+  },
+  {
+    "ModuleName": "MasterPCPage/FGC_유저마스터페이지",
+    "ModuleType": 3,
+    "IconType": 3
+  },
+  {
+    "ModuleName": "MasterPCPage/masterpage",
+    "ModuleType": 3,
+    "IconType": 3
+  },
+  {
+    "ModuleName": "ServerCommand/SC_KR_Check",
+    "ModuleType": 15,
+    "IconType": 15
+  },
+  {
+    "ModuleName": "ServerCommand/SC_KR_Apply",
+    "ModuleType": 15,
+    "IconType": 15
+  },
+  {
+    "ModuleName": "ServerCommand/SC_KR_AddProduct",
+    "ModuleType": 15,
+    "IconType": 15
+  },
+  {
+    "ModuleName": "ApplicationSetting",
+    "ModuleType": 8,
+    "IconType": 10
+  },
+  {
+    "ModuleName": "Theme",
+    "ModuleType": 9,
+    "IconType": 11
+  },
+  {
+    "ModuleName": "image/기본 제공 이미지",
+    "ModuleType": 37,
+    "IconType": 39
+  },
+  {
+    "ModuleName": "Image/fgc_built-in-page-401.png",
+    "ModuleType": 38,
+    "IconType": 41
+  },
+  {
+    "ModuleName": "Image/fgc_built-in-page-maintained.png",
+    "ModuleType": 38,
+    "IconType": 41
+  },
+  {
+    "ModuleName": "Image/fgc_built_in_page_disconnected.png",
+    "ModuleType": 38,
+    "IconType": 41
+  },
+  {
+    "ModuleName": "Image/fgc_loading.gif",
+    "ModuleType": 38,
+    "IconType": 41
+  },
+  {
+    "ModuleName": "Image/fgc_logo_dark.svg",
+    "ModuleType": 38,
+    "IconType": 41
+  },
+  {
+    "ModuleName": "UserService",
+    "ModuleType": 11,
+    "IconType": 12
+  },
+  {
+    "ModuleName": "CustomLibrary",
+    "ModuleType": 12,
+    "IconType": 13
+  },
+  {
+    "ModuleName": "MapJsonFile",
+    "ModuleType": 14,
+    "IconType": 14
+  },
+  {
+    "ModuleName": "DataContectionSet",
+    "ModuleType": 25,
+    "IconType": 31
+  },
+  {
+    "ModuleName": "Upload",
+    "ModuleType": 26,
+    "IconType": 30
+  },
+  {
+    "ModuleName": "PublishConfiguration",
+    "ModuleType": 39,
+    "IconType": 42
+  },
+  {
+    "ModuleName": "PublishSetting",
+    "ModuleType": 41,
+    "IconType": 44
+  },
+  {
+    "ModuleName": "PermissionGroupConfig",
+    "ModuleType": 44,
+    "IconType": 45
+  }
+]

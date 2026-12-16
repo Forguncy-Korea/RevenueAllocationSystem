@@ -1,0 +1,56 @@
+{
+  "Name": "V_KR_BillingShareLong",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Kind",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Label",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "ReportFamily",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Amount",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Share",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_BillingShareLong",
+    "SourceViewName": "fgc9ddafbfddca14350b55677a1be5",
+    "CreateViewSql": "SELECT y.\"FY\", y.\"Kind\", y.\"Label\", y.\"ReportFamily\", y.\"Amount\",\r\n       ROUND(y.\"Amount\" * 100.0 / NULLIF(t.Tot, 0), 1) AS \"Share\"\r\nFROM \"V_KR_BillingYear\" y\r\nJOIN (SELECT \"FY\", \"Kind\", SUM(\"Amount\") AS Tot FROM \"V_KR_BillingYear\" GROUP BY \"FY\", \"Kind\") t\r\n  ON t.\"FY\" = y.\"FY\" AND t.\"Kind\" = y.\"Kind\""
+  },
+  "PrimaryKey": [
+    "FY"
+  ],
+  "Indexes": []
+}

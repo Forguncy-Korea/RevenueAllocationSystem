@@ -1,0 +1,210 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "23": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "26": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "31": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 32
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 19
+  },
+  "Values": {
+    "13,2": "접근 오류",
+    "16,2": "로그인한 사용자가 필요한 권한을 가지고 있지 않습니다.",
+    "20,2": "해결 방법",
+    "22,2": "1.",
+    "22,3": "로그아웃 후 권한 있는 다른 계정으로 로그인하세요.",
+    "24,2": "2.",
+    "24,3": "페이지 뒤로가기 후 다른 링크를 선택하세요.",
+    "27,2": "3.",
+    "27,3": "웹사이트 관리자에게 문의하세요."
+  },
+  "AttachInfos": {
+    "3,4": {
+      "CellType": {
+        "$type": "Forguncy.ImageCellType, ServerDesignerCommon",
+        "ImagePath": "fgc_built-in-page-401.png"
+      }
+    },
+    "22,3": {
+      "CellType": {
+        "$type": "Forguncy.HyperlinkCellType, ServerDesignerCommon",
+        "Text": "로그아웃 후 권한 있는 다른 계정으로 로그인하세요.",
+        "TemplateKey": "_RS_Main",
+        "ForguncyAttribute": "401Login"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "Formatter": 3,
+        "HorizontalAlignment": 4
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333015441895,
+        "Foreground": 5,
+        "Formatter": 3,
+        "HorizontalAlignment": 6,
+        "VerticalAlignment": 7,
+        "WordWrap": true
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333333333332,
+        "Foreground": 5,
+        "HorizontalAlignment": 6,
+        "VerticalAlignment": 7,
+        "Underline": false,
+        "Strikethrough": false
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333015441895,
+        "Foreground": null,
+        "Formatter": 3,
+        "Underline": false
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333015441895,
+        "Foreground": 5,
+        "Formatter": 3,
+        "VerticalAlignment": 7,
+        "WordWrap": true
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333015441895,
+        "Foreground": 5,
+        "Formatter": 3
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "[AUTO]General",
+        "Center",
+        "Text 1 50",
+        "Left",
+        "Top",
+        "#FF000000"
+      ]
+    },
+    "CellStyles": {
+      "13,2": 0,
+      "16,2": 1,
+      "20,2": 2,
+      "22,2": 3,
+      "22,3": 4,
+      "24,2": 3,
+      "24,3": 5,
+      "27,2": 3,
+      "27,3": 6
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0,
+      "Foreground": 8
+    }
+  },
+  "Spans": [
+    "3,4,9,11",
+    "13,2,2,15",
+    "16,2,3,15",
+    "20,2,2,15",
+    "22,2,2,1",
+    "24,2,2,1",
+    "24,3,2,14",
+    "22,3,1,14"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "401페이지",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//1Vdtx4oSGYZZE/JsrqGBs6TZGcdvTcPDDRirHUatsh5Yt4BgTJb67jenCwND/U2OxFnDkT9zn4QS/EMsa+LCgWzpnwXgRiw3ocgnpsSM0m/o34DFNO9k345F9+V9C2BABLJt7xs41u0pIxDSKyi+zX27xjPBC5LhWE7qxdLDzIYqqgO7TujeWocnb+cstL11p1/Yt1XoDU20pzosrqHTanQS4CJCINZBwtOdgHN5lzPai+LLe6g0LzsVCgV4g1Gl3jQ2KN8CO8dWhDDsZGZn7clWs/oV/BnFc84SCS9Y+rLkajaFqVEVjz6rRckqNn5ICapaCuNyqqONb9/4xmJ/EueS/quhhGtT4Jhl9s+KN4t4LeewL3tlSvJLfCBhWZI8GzHCXD24JUHeYkO8nJ7409fIhfYXKpQi0qVzPwS8sOvyRU6++r5r56cV5whipgQa31RkVOiFsUX2IHQGK3qyL7P1xH9qKLvqkVQ7YFm+U0GE5IU8qheZ71/hPAUxKMoQB1SvpAcZj+UqcZtnJpNF+Of3uaT2duesNVVvCzFJaVCe8gDNz8K07wkId32wZYxbSveK0Hn1lwNjsvb+CasrVq8o/bQ240UvZwX6V9uYaSY00qK2jXljRfpAcA3uHDR3bkok6odYh2l23UDEGxW3iVtFRYRWnIXiCa166OxnzaO2bSgUtTdUXnr/G+kFB17nG7EdEqc6Y9cPEvDpeCFDLO/f9fs2DAqeZYZ/OO8LvYlQi3MqU1fEwQfmlSuLn0AJ1pdiL+D4htb60vs+tvsACi6L6x1nLSGlvzfxymWgS5OGMBEort+YmSd1hrBtcMk3nVh0+uAOkjMYDsTHvNEkQt65Uz5XgRW3pMjs9lbtj9gCaVk7XxOpeANEPmsPLECw/Wj8AW2UOjmS5jZ372kz8dnleK/xk0KKPJbdL/lamKMHQqn3YMxgYrThgK36NahDwEScbuykfCO7GvtSkfXrx+yWtAYbbo3tKkXhJBEUmynVUn0BGYdnwqgyRE/sxmSny9O4NUCdWlNKEnKYh1cvPl3gEYrRNJMEifeMacuvwe3YDLi1b7rf4aho1rrDG+eu20Jed1cxFhNeocdmhQjXZRdGWmoWzETgJBcLYJl0udTziGgVwgrHIW8vxc73Hckars3QCwxm0URyvmzcM8FsyQZmnFzAdySiczzuFqg+9tmsgQLLGq42XbR5Kx8nvMEiw6Vx2Mhu3DWNFbD02c8wpLw0cBdX9FJtsJmDZW7m40Fi1FdExlAsUicRIjUFw4wYeOQFIe9FfqZgmtXFwHUy71uOxgR8mDpcKr+rlDK4iapPpeK0QExu1eciNVgrHpvxGv2nZvyd4AuapTLGIPgSPaLqf0KajrR2zB5Ba0BHlp7qihVB1Uk8H+7YNWMUNROKuecPsxXmD5eof81covQYABXdDWP5lNK+9D/8tBCqr2bqKYIkbenaxkxqgtynwpEGSow7/oMrl9wBGMxyHbXqCFVjjncnKitPAEGFvfTXSrHBdnyFMO8so51TSU3wFqDF6VlMJkls7IKjb/xrBGcaYoUo74KJKsJt1uwOK9q2h5ki8VzIR6DGSg0p1TEm8YO6PmthD3tDIZQzYx9LFSgcKUhop3lKeMTZ0eg5ppRzaHRCkvs0ciREcWGFu3QGzgXCxKxzOpM1TCElebKRTlNDZh3ACeT2ZGk67RI/uuPtIeRF66142SozCrogBdbSQjwS8eBcLg8Ln5ZwCe9yghqZ/HBpNPviNKkFjP/VxDzlXDAEtXtiqztKQ1HlsLwYqyPGDJlIT4WIcw2Ao5OUtZYkj5BjCB9DgAzWtNCkH7Fa0brj9nBVycfifYWJawBiD8MUZ/0XxKlf2sBhUdkMcxSrBAtOLZDzlGszkvag1XNps6NjBWWMHD3zjpSgIz/8GtxA7S42dSWwV113jibnKRJFaw==|1944

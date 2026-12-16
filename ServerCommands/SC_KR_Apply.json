@@ -1,0 +1,914 @@
+{
+  "$type": "Forguncy.SaveLoad.ServerCommandSaveData, ServerDesignerCommon",
+  "Name": "SC_KR_Apply",
+  "Enabled": true,
+  "Triggers": {
+    "$type": "System.Collections.Generic.List`1[[Forguncy.SaveLoad.TriggerSaveDataBase, ServerDesignerCommon]], System.Private.CoreLib",
+    "$values": [
+      {
+        "$type": "Forguncy.SaveLoad.PostRequestTriggerSaveData, ServerDesignerCommon",
+        "Permission": {
+          "$type": "Forguncy.SaveLoad.ServerCommandPermissionSaveData, ServerDesignerCommon",
+          "PermissionData": {
+            "$type": "Forguncy.RbacPermission.Core.Impl.ServerCommand.ServerCommandPermissionData, Forguncy.RbacPermission.Core",
+            "permissionResource": {
+              "$type": "Forguncy.RbacPermission.Core.Impl.ServerCommand.ServerCommandPermissionResource, Forguncy.RbacPermission.Core"
+            },
+            "permissionBindings": {
+              "$type": "System.Collections.Generic.List`1[[Forguncy.RbacPermission.Core.Impl.ServerCommand.IServerCommandPermissionBinding, Forguncy.RbacPermission.Core]], System.Private.CoreLib",
+              "$values": [
+                {
+                  "$type": "Forguncy.RbacPermission.Core.Impl.ServerCommand.ServerCommandPermissionBinding, Forguncy.RbacPermission.Core",
+                  "roleNames": {
+                    "$type": "System.Collections.Generic.List`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib",
+                    "$values": [
+                      "FGC_LoginUser"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "Parameters": {
+          "$type": "System.Collections.Generic.List`1[[Forguncy.SaveLoad.PostRequestParameterSaveData, ServerDesignerCommon]], System.Private.CoreLib",
+          "$values": [
+            {
+              "$type": "Forguncy.SaveLoad.PostRequestParameterSaveData, ServerDesignerCommon",
+              "Name": "TargetMonth",
+              "DataValidationInfo": {
+                "$type": "Forguncy.SaveLoad.DataValidationInfoSaveData, ServerDesignerCommon"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Commands": {
+    "$type": "System.Collections.Generic.List`1[[GrapeCity.Forguncy.Commands.Command, Forguncy.Commands]], System.Private.CoreLib",
+    "$values": [
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "monthEnd",
+        "ParameterValue": {
+          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+          "SerializeProperty": "=EOMONTH(DATEVALUE(TargetMonth&\"-01\"),0)"
+        },
+        "ID": "59898ce334084141aa00b273a447c3fd",
+        "BreakpointIdentity": "4ea86603-c4b8-4ed0-a89c-4fb9e1739a8c"
+      },
+      {
+        "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+        "TableName": "T_KR_SalesLine",
+        "UpdateType": "delete",
+        "ShowConfirm": false,
+        "RowsToUpdate": 1,
+        "RowsToUpdateCondition": {
+          "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+          "CompareType": 2,
+          "ColumnBindingInfo": {
+            "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+            "TableName": "T_KR_SalesLine",
+            "ColumnName": "SlipNo",
+            "GUID": "dfe480cb-fe21-4426-a0ff-e4203b8d6a70"
+          },
+          "Value": {
+            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+            "SerializeProperty": "=MID(TargetMonth,3,2)&\"/\"&MID(TargetMonth,6,2)&\"/\""
+          }
+        },
+        "BreakpointIdentity": "8c43d1f9-699d-43eb-8231-640b7485148c"
+      },
+      {
+        "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+        "TableName": "T_KR_ImportBatch",
+        "RowsToUpdate": 1,
+        "RowsToUpdateCondition": {
+          "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+          "SubConditions": {
+            "$type": "System.Collections.Generic.List`1[[ForguncyDataAccess.ISqlCondition, ForguncyDataAccess]], System.Private.CoreLib",
+            "$values": [
+              {
+                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                "ColumnBindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "T_KR_ImportBatch",
+                  "ColumnName": "TargetMonth",
+                  "GUID": "4bd2c2b7-5944-46d3-a628-124d10c47a55"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=monthEnd"
+                }
+              },
+              {
+                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                "ColumnBindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "T_KR_ImportBatch",
+                  "ColumnName": "Status",
+                  "GUID": "e084e284-7b39-4181-89fa-da41283641cf"
+                },
+                "Value": "확정"
+              }
+            ]
+          }
+        },
+        "UpdateBindingValues": {
+          "$type": "System.Collections.Generic.List`1[[Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon]], System.Private.CoreLib",
+          "$values": [
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "Status",
+                "GUID": "1eeff1b6-7c8b-4406-ae7e-8719b0bc5975"
+              },
+              "Value": "교체됨"
+            }
+          ]
+        },
+        "BreakpointIdentity": "b714b7d5-a201-4b99-a135-bd3ff1f3ad9f"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "seq",
+        "TableValue": {
+          "$type": "Forguncy.Model.Commands.ParameterTableValue, ServerDesignerCommon",
+          "TableName": "T_KR_ImportBatch",
+          "TableValueType": 3,
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+            "CompareType": 2,
+            "ColumnBindingInfo": {
+              "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+              "TableName": "T_KR_ImportBatch",
+              "ColumnName": "BatchNo",
+              "GUID": "08f8b441-1da6-458d-8ba6-067b6e420692"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=\"KB-\"&TEXT(monthEnd,\"yyyymm\")"
+            }
+          }
+        },
+        "ID": "19a4ec846b84487eb7930a9314ac707c",
+        "BreakpointIdentity": "d593a767-bffd-4227-aa08-1677b257a4cc"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "batchNo",
+        "ParameterValue": {
+          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+          "SerializeProperty": "=\"KB-\"&TEXT(monthEnd,\"yyyymm\")&\"-L\"&TEXT(seq+1,\"00\")"
+        },
+        "ID": "14804ef6ce584c44ae65385320ae7262",
+        "BreakpointIdentity": "5c2eb99d-3561-470a-bdd9-0113c4a7a800"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "total",
+        "ParameterValue": "0",
+        "ID": "f67015e487824029a2bb35ae456121dc",
+        "BreakpointIdentity": "716ab5c8-ad19-4b51-9a8f-ceb277e266f7"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "rowCnt",
+        "TableValue": {
+          "$type": "Forguncy.Model.Commands.ParameterTableValue, ServerDesignerCommon",
+          "TableName": "V_KR_StgClassified",
+          "TableValueType": 3
+        },
+        "ID": "19bd86f6946f4271951ab3030bd00b67",
+        "BreakpointIdentity": "ec7f65f9-255e-43ac-88db-41a75e0b26f0"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "rows",
+        "TableValue": {
+          "$type": "Forguncy.Model.Commands.ParameterTableValue, ServerDesignerCommon",
+          "TableName": "V_KR_StgClassified",
+          "BindingInfos": {
+            "$type": "System.Collections.Generic.List`1[[Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon]], System.Private.CoreLib",
+            "$values": [
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "54374570-6c23-4a6d-bc0e-e72154290a4c",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "일자",
+                  "GUID": "3aa4dc14-b4d6-4486-b286-89e721cac72c"
+                },
+                "ColumnName": "일자"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "20d6b720-00d7-4a43-9af4-0bda7086e726",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "SlipNo",
+                  "GUID": "2a33175e-14ca-4c3d-b079-fe9a8b832b85"
+                },
+                "ColumnName": "SlipNo"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "c7603811-0140-4f36-99f7-757ede0ce098",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "SaleDate",
+                  "GUID": "78017b13-e37c-4515-8d0f-20f6937589bf"
+                },
+                "ColumnName": "SaleDate"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "82ecbc5d-f6cc-4f90-ba87-e27fcf63e06c",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "SaleMonth",
+                  "GUID": "dddbade5-0f61-4b25-854f-a5136cc784e0"
+                },
+                "ColumnName": "SaleMonth"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "b5b201cd-e931-4ea6-91f9-c694dc4986f9",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "거래처명",
+                  "GUID": "791a3d1a-8475-410c-b39d-a7d0f834d730"
+                },
+                "ColumnName": "거래처명"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "5fefd9df-0365-4409-a145-33fcb409d1cf",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "품명및규격",
+                  "GUID": "2f02fe2e-e41c-4c0a-b983-ab1e454cac97"
+                },
+                "ColumnName": "품명및규격"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "4e6e4ea9-3e91-4b16-a7fc-4ca45979499a",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "수량",
+                  "GUID": "afd082cb-9f6b-4a88-8656-1c8b4c8e098a"
+                },
+                "ColumnName": "수량"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "8296f3fc-e853-4a33-afda-d92a3c1f7686",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "단가",
+                  "GUID": "d83c323f-5d56-48b6-af42-8b62e72e4cc6"
+                },
+                "ColumnName": "단가"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "fb322bef-e4d1-4622-8802-09f1fe6bcabf",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "공급가액",
+                  "GUID": "927e1a15-e264-42dd-8a94-455dd2c01d6f"
+                },
+                "ColumnName": "공급가액"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "c5954ae2-b03a-4637-a688-611d1accfa04",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "부가세",
+                  "GUID": "514dddd1-f796-43bf-8ea7-5d1711a59efb"
+                },
+                "ColumnName": "부가세"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "c2c2af8f-f6b9-4c65-90f9-c33feb53e22d",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "합계",
+                  "GUID": "f51a561b-94b8-4751-a183-3cc9f9931b1f"
+                },
+                "ColumnName": "합계"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "785f86bb-2963-4825-a320-392c1fde49b9",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "참조",
+                  "GUID": "eb9790a2-bfc3-4829-bc79-23388d9d6520"
+                },
+                "ColumnName": "참조"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "213e0838-de3a-4668-92c2-3c3d840a491f",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "ProductFamily",
+                  "GUID": "8336246e-c59a-40e9-b25b-254ff7f5da89"
+                },
+                "ColumnName": "ProductFamily"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "80e7d83c-9889-4867-a1e6-3a08162777f4",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "ReportFamily",
+                  "GUID": "ea91a777-47bc-4a00-85f9-4362e8bef6b5"
+                },
+                "ColumnName": "ReportFamily"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "4f0c409c-8721-40f1-b48e-05f24199d713",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "Division",
+                  "GUID": "cd8cacee-d5f3-4744-bef2-7650a0317a9c"
+                },
+                "ColumnName": "Division"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "3fd38d4b-0af6-467b-90d9-9a46750b2421",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "RecogType",
+                  "GUID": "b1bbcfd1-01e3-4820-95fb-b2cf6c87b344"
+                },
+                "ColumnName": "RecogType"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "f88ffaf8-0fbe-417f-9f82-4ce71fa1552a",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "DeferMonths",
+                  "GUID": "44298c37-f372-46bf-8f20-2ca8d1be4639"
+                },
+                "ColumnName": "DeferMonths"
+              },
+              {
+                "$type": "Forguncy.Model.Commands.ParameterTableValueColumn, ServerDesignerCommon",
+                "GUID": "02914076-f11c-408c-bb52-7839ad84a5f5",
+                "BindingInfo": {
+                  "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                  "TableName": "V_KR_StgClassified",
+                  "ColumnName": "ErrCodes",
+                  "GUID": "ded76274-ce86-4e70-8c3f-aec7837d16be"
+                },
+                "ColumnName": "ErrCodes"
+              }
+            ]
+          },
+          "OrderBySqlCondition": {
+            "$type": "ForguncyDataAccess.OrderBySqlCondition, ForguncyDataAccess",
+            "OrderByColumns": {
+              "$type": "System.Collections.Generic.List`1[[ForguncyDataAccess.OrderBySqlConditionItem, ForguncyDataAccess]], System.Private.CoreLib",
+              "$values": [
+                {
+                  "$type": "ForguncyDataAccess.OrderBySqlConditionItem, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                    "TableName": "V_KR_StgClassified",
+                    "ColumnName": "ID",
+                    "GUID": "ee6eae29-a6cc-4759-a13d-bcca09b3ec06"
+                  },
+                  "Order": 0
+                }
+              ]
+            }
+          }
+        },
+        "ID": "e71da4534354464681cf9ca8f2e2bbd7",
+        "BreakpointIdentity": "e2a7f6fd-9ab8-42a8-abe2-32cf6f962617"
+      },
+      {
+        "$type": "Forguncy.Model.LoopCommand, ServerDesignerCommon",
+        "LoopInfo": {
+          "$type": "Forguncy.Model.CountLoopInfo, ServerDesignerCommon",
+          "LoopCount": {
+            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+            "SerializeProperty": "=rows"
+          },
+          "LoopIndexParamName": "i",
+          "LoopItemParamName": "row"
+        },
+        "CommandList": {
+          "$type": "System.Collections.Generic.List`1[[GrapeCity.Forguncy.Commands.Command, Forguncy.Commands]], System.Private.CoreLib",
+          "$values": [
+            {
+              "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+              "ParameterName": "lineKey",
+              "ParameterValue": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=\"KR-\"&MID(batchNo,4,99)&\"-\"&TEXT(i+1,\"000\")"
+              },
+              "ID": "6e5111b203b342ffaa3d592ea62798fe",
+              "BreakpointIdentity": "9e49b74e-9ac4-4709-9be7-5ac99b523b35"
+            },
+            {
+              "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+              "TableName": "T_KR_SalesLine",
+              "UpdateType": "add",
+              "UpdateBindingValues": {
+                "$type": "System.Collections.Generic.List`1[[Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon]], System.Private.CoreLib",
+                "$values": [
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "LineKey",
+                      "GUID": "19d4da98-8a40-47d4-8820-471048eed760"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=lineKey"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "BatchNo",
+                      "GUID": "8212b071-ec66-4fea-949b-6d13bfc0454c"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=batchNo"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "SlipNo",
+                      "GUID": "32aa152d-ae86-456e-a4e3-19a7e31a182e"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=MID(TargetMonth,3,2)&\"/\"&row.일자"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "SaleDate",
+                      "GUID": "315ef858-d37a-4e1b-9c25-9fe9a3ffbd47"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=DATE(VALUE(LEFT(TargetMonth,4)),VALUE(LEFT(row.일자,2)),VALUE(MID(row.일자,4,2)))"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "SaleMonth",
+                      "GUID": "cc8f2c33-e96f-4d13-9fdd-adb55f7c1285"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=monthEnd"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "CustomerName",
+                      "GUID": "1764e4fc-0f34-4397-8dc0-6fed9f43d521"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.거래처명"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "ProductName",
+                      "GUID": "f18063dd-e017-4d1b-ac28-75c016105a0a"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.품명및규격"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "ProductFamily",
+                      "GUID": "8bf46386-39b6-4346-a5b9-318422847851"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.ProductFamily"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "ReportFamily",
+                      "GUID": "d771c389-8391-4a6f-a62e-8e71e1eda3ed"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.ReportFamily"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "Division",
+                      "GUID": "65833134-cee2-4da7-be2f-1c463d22f60a"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.Division"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "Qty",
+                      "GUID": "eea84244-a49f-46d9-a178-8efc01ca2aa7"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.수량"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "UnitPrice",
+                      "GUID": "5c8f55cf-544a-4beb-98c4-b3c0f304bd24"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.단가"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "Amount",
+                      "GUID": "ed503de3-c7d5-4227-9081-516d71b07782"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.공급가액"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "RecogType",
+                      "GUID": "c7531cfa-13fa-432d-b4bf-00a240f20513"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.RecogType"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "DeferMonths",
+                      "GUID": "77f95b0a-35f2-4ceb-ba85-ef02f624c16a"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.DeferMonths"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "StartDate",
+                      "GUID": "32b6aa1b-bdaf-4ca0-8c93-921524f67cb2"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=DATE(VALUE(LEFT(TargetMonth,4)),VALUE(LEFT(row.일자,2)),VALUE(MID(row.일자,4,2)))"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "EndDate",
+                      "GUID": "150bdcbe-727b-4c9f-8369-473030a65f03"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=IF(row.RecogType=\"안분\",EOMONTH(monthEnd,row.DeferMonths-1),\"\")"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "Status",
+                      "GUID": "ad8907ea-f1c8-48da-b445-cd1a385fc822"
+                    },
+                    "Value": "정상"
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "EndUser",
+                      "GUID": "8f102ea5-5839-434d-a8cb-b4fba5f01e1e"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.참조"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "Vat",
+                      "GUID": "340beb56-9dc1-48e0-ac54-e02f1a166c46"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.부가세"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+                    "BindingInfo": {
+                      "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                      "TableName": "T_KR_SalesLine",
+                      "ColumnName": "TotalAmount",
+                      "GUID": "5e01f71f-b84a-45f1-ad1d-29015f6d0d81"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=row.합계"
+                    }
+                  }
+                ]
+              },
+              "BreakpointIdentity": "cda448d3-06bf-4fb3-a331-4379c3826ae4"
+            },
+            {
+              "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+              "ParameterName": "total",
+              "ParameterValue": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=total+row.공급가액"
+              },
+              "ID": "d10de7842f094ca6aef5f8f0bdebfa68",
+              "BreakpointIdentity": "3300d502-99dd-4528-bb86-25a4fcbd348d"
+            }
+          ]
+        },
+        "BreakpointIdentity": "9140f5e3-caf9-4b70-aaf2-f845c76b7742"
+      },
+      {
+        "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+        "TableName": "T_KR_ImportBatch",
+        "UpdateType": "add",
+        "UpdateBindingValues": {
+          "$type": "System.Collections.Generic.List`1[[Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon]], System.Private.CoreLib",
+          "$values": [
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "BatchNo",
+                "GUID": "c9189520-674a-4c6a-aa20-edf0d9dd0cf3"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=batchNo"
+              }
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "FileType",
+                "GUID": "74113fb0-5159-467e-86b3-d8529958dac5"
+              },
+              "Value": "SALES_LINE"
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "TargetMonth",
+                "GUID": "e7a93a72-4093-40d7-8586-368b6d53540a"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=monthEnd"
+              }
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "RowCount",
+                "GUID": "b7c7721a-3020-4ce9-b0c7-2f6186030590"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=rowCnt"
+              }
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "TotalSupply",
+                "GUID": "1c7463e4-938f-4f81-b4a5-52e63588eec8"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=total"
+              }
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "CheckResult",
+                "GUID": "f7c1b7a6-40b9-4ad2-9cf1-b24aebf72639"
+              },
+              "Value": "일치"
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "ErrorCount",
+                "GUID": "7cc86175-0b11-4bf7-8a14-bec838f2f9c5"
+              },
+              "Value": "0"
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "Status",
+                "GUID": "3ac2fa6e-e46a-48f6-869a-ba8729859de0"
+              },
+              "Value": "확정"
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "UploadedAt",
+                "GUID": "bd309acf-1ae2-45ae-b78a-623e9c13b227"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=NOW()"
+              }
+            },
+            {
+              "$type": "Forguncy.Model.UpdateBindingValueItem, ServerDesignerCommon",
+              "BindingInfo": {
+                "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+                "TableName": "T_KR_ImportBatch",
+                "ColumnName": "ConfirmedBy",
+                "GUID": "89ce974f-1d18-49b0-87ac-8c1b0f88db09"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=NOW()"
+              }
+            }
+          ]
+        },
+        "BreakpointIdentity": "4c153016-0859-4560-a1f0-aebc5a35080d"
+      },
+      {
+        "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+        "TableName": "STG_KR_SalesLine",
+        "UpdateType": "delete",
+        "ShowConfirm": false,
+        "RowsToUpdate": 1,
+        "RowsToUpdateCondition": {
+          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+          "CompareType": 1,
+          "ColumnBindingInfo": {
+            "$type": "ForguncyDataAccess.BindingInfo, ForguncyDataAccess",
+            "TableName": "STG_KR_SalesLine",
+            "ColumnName": "ID",
+            "GUID": "43dc1046-4ae6-48f2-a391-b8c7e0f99877"
+          },
+          "Value": "%Null%"
+        },
+        "BreakpointIdentity": "7372549f-5686-4693-b7ce-632e855f2aa1"
+      },
+      {
+        "$type": "Forguncy.Model.ReturnCommand, ServerDesignerCommon",
+        "CustomReturns": {
+          "$type": "System.Collections.Generic.List`1[[Forguncy.Model.CustomReturns, ServerDesignerCommon]], System.Private.CoreLib",
+          "$values": [
+            {
+              "$type": "Forguncy.Model.CustomReturns, ServerDesignerCommon",
+              "ReturnPropertyName": "result",
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=\"반영 완료: \"&rowCnt&\"건 · 합계 \"&TEXT(total,\"#,##0\")&\" (\"&batchNo&\")\""
+              }
+            }
+          ]
+        },
+        "BreakpointIdentity": "a1a6fcde-f9c1-4af4-8320-7c7d4d0edcc8"
+      }
+    ]
+  },
+  "ReturnProperties": {
+    "$type": "System.Collections.Generic.List`1[[Forguncy.SaveLoad.ReturnPropertySaveData, ServerDesignerCommon]], System.Private.CoreLib",
+    "$values": [
+      {
+        "$type": "Forguncy.SaveLoad.ReturnPropertySaveData, ServerDesignerCommon",
+        "Name": "result"
+      }
+    ]
+  }
+}

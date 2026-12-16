@@ -1,0 +1,66 @@
+{
+  "Name": "V_KR_StockFlow",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "YM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "MonthLabel",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Division",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Sales",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Stock",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Flow",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_StockFlow",
+    "SourceViewName": "fgc0cf3a68a66d54636a6bb052a94d",
+    "CreateViewSql": "WITH RECURSIVE mo(d) AS (\r\n    SELECT DATE('2024-04-01')\r\n    UNION ALL SELECT DATE(d, '+1 month') FROM mo WHERE d < '2028-03-01'\r\n),\r\ndv(Division) AS (SELECT 'DS' UNION ALL SELECT 'ES'),\r\ns AS (\r\n    SELECT STRFTIME('%Y-%m', r.\"RecogMonth\") AS YM, r.\"Division\",\r\n           SUM(CASE WHEN r.\"Kind\" = 'Stock' THEN r.\"AmountKRW\" ELSE 0 END) AS Stock,\r\n           SUM(CASE WHEN r.\"Kind\" = 'Flow'  THEN r.\"AmountKRW\" ELSE 0 END) AS Flow\r\n    FROM \"V_KR_RevSchedule\" r\r\n    GROUP BY STRFTIME('%Y-%m', r.\"RecogMonth\"), r.\"Division\"\r\n)\r\nSELECT STRFTIME('%Y-%m', mo.d) AS \"YM\",\r\n       CAST(STRFTIME('%Y', mo.d) AS INTEGER)\r\n         - CASE WHEN CAST(STRFTIME('%m', mo.d) AS INTEGER) < 4 THEN 1 ELSE 0 END AS \"FY\",\r\n       CAST(STRFTIME('%m', mo.d) AS INTEGER) || '월' AS \"MonthLabel\",\r\n       dv.\"Division\",\r\n       COALESCE(s.Stock, 0) + COALESCE(s.Flow, 0) AS \"Sales\",\r\n       COALESCE(s.Stock, 0) AS \"Stock\",\r\n       COALESCE(s.Flow, 0)  AS \"Flow\"\r\nFROM mo\r\nCROSS JOIN dv\r\nLEFT JOIN s ON s.YM = STRFTIME('%Y-%m', mo.d) AND s.\"Division\" = dv.\"Division\"\r\nORDER BY \"YM\", dv.\"Division\""
+  },
+  "PrimaryKey": [
+    "YM"
+  ],
+  "Indexes": []
+}

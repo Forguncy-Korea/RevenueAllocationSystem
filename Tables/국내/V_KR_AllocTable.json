@@ -1,0 +1,252 @@
+{
+  "Name": "V_KR_AllocTable",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "LineKey",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "SlipNo",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SaleYM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SaleFY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "CustomerName",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "EndUser",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "ProductName",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "ProductFamily",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "ReportFamily",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "Division",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Double",
+      "MaxLength": -1,
+      "Name": "Qty",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Double",
+      "MaxLength": -1,
+      "Name": "UnitPrice",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Double",
+      "MaxLength": -1,
+      "Name": "Amount",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Int64",
+      "MaxLength": -1,
+      "Name": "Vat",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Int64",
+      "MaxLength": -1,
+      "Name": "TotalAmount",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Double",
+      "MaxLength": -1,
+      "Name": "DeferMonths",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "StartYM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "EndYM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "PriorRecog",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M04",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M05",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M06",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M07",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M08",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M09",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M10",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M11",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M12",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M01",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M02",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M03",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FYRecog",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "EndBalance",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_AllocTable",
+    "SourceViewName": "fgc54682ece0e2d4828af570f4bd5c",
+    "CreateViewSql": "WITH l AS (\r\n    SELECT s.*,\r\n      CASE WHEN TYPEOF(s.\"SaleDate\") IN ('integer','real') THEN DATE(s.\"SaleDate\" + 2415018.5) ELSE DATE(s.\"SaleDate\") END AS sd,\r\n      CASE WHEN TYPEOF(s.\"StartDate\") IN ('integer','real') THEN DATE(s.\"StartDate\" + 2415018.5) ELSE DATE(s.\"StartDate\") END AS st\r\n    FROM \"T_KR_SalesLine\" s\r\n    WHERE s.\"RecogType\" = '안분' AND COALESCE(s.\"Status\",'') <> '취소'\r\n),\r\nr AS (\r\n    SELECT v.\"LineKey\", v.\"AmountKRW\" AS amt,\r\n      CAST(STRFTIME('%Y', v.\"RecogMonth\") AS INTEGER)\r\n        - CASE WHEN CAST(STRFTIME('%m', v.\"RecogMonth\") AS INTEGER) < 4 THEN 1 ELSE 0 END AS fy,\r\n      (CAST(STRFTIME('%m', v.\"RecogMonth\") AS INTEGER) + 8) % 12 + 1 AS fm\r\n    FROM \"V_KR_RevSchedule\" v\r\n    WHERE v.\"Kind\" = 'Stock'\r\n),\r\ng AS (\r\n    SELECT r.\"LineKey\", r.fy,\r\n      SUM(CASE WHEN fm = 1  THEN amt ELSE 0 END) AS M04,\r\n      SUM(CASE WHEN fm = 2  THEN amt ELSE 0 END) AS M05,\r\n      SUM(CASE WHEN fm = 3  THEN amt ELSE 0 END) AS M06,\r\n      SUM(CASE WHEN fm = 4  THEN amt ELSE 0 END) AS M07,\r\n      SUM(CASE WHEN fm = 5  THEN amt ELSE 0 END) AS M08,\r\n      SUM(CASE WHEN fm = 6  THEN amt ELSE 0 END) AS M09,\r\n      SUM(CASE WHEN fm = 7  THEN amt ELSE 0 END) AS M10,\r\n      SUM(CASE WHEN fm = 8  THEN amt ELSE 0 END) AS M11,\r\n      SUM(CASE WHEN fm = 9  THEN amt ELSE 0 END) AS M12,\r\n      SUM(CASE WHEN fm = 10 THEN amt ELSE 0 END) AS M01,\r\n      SUM(CASE WHEN fm = 11 THEN amt ELSE 0 END) AS M02,\r\n      SUM(CASE WHEN fm = 12 THEN amt ELSE 0 END) AS M03,\r\n      SUM(amt) AS FYRecog,\r\n      COALESCE((SELECT SUM(r2.amt) FROM r r2 WHERE r2.\"LineKey\" = r.\"LineKey\" AND r2.fy < r.fy), 0) AS PriorRecog\r\n    FROM r\r\n    GROUP BY r.\"LineKey\", r.fy\r\n)\r\nSELECT g.fy AS \"FY\",\r\n    l.\"LineKey\" AS \"LineKey\",\r\n    l.\"SlipNo\" AS \"SlipNo\",\r\n    STRFTIME('%Y-%m', l.sd) AS \"SaleYM\",\r\n    CAST(STRFTIME('%Y', l.sd) AS INTEGER)\r\n      - CASE WHEN CAST(STRFTIME('%m', l.sd) AS INTEGER) < 4 THEN 1 ELSE 0 END AS \"SaleFY\",\r\n    l.\"CustomerName\" AS \"CustomerName\",\r\n    l.\"EndUser\" AS \"EndUser\",\r\n    l.\"ProductName\" AS \"ProductName\",\r\n    l.\"ProductFamily\" AS \"ProductFamily\",\r\n    l.\"ReportFamily\" AS \"ReportFamily\",\r\n    l.\"Division\" AS \"Division\",\r\n    l.\"Qty\" AS \"Qty\",\r\n    l.\"UnitPrice\" AS \"UnitPrice\",\r\n    l.\"Amount\" AS \"Amount\",\r\n    l.\"Vat\" AS \"Vat\",\r\n    l.\"TotalAmount\" AS \"TotalAmount\",\r\n    l.\"DeferMonths\" AS \"DeferMonths\",\r\n    STRFTIME('%Y-%m', l.st) AS \"StartYM\",\r\n    STRFTIME('%Y-%m', DATE(l.st, 'start of month', '+' || l.\"DeferMonths\" || ' month', '-1 day')) AS \"EndYM\",\r\n    g.PriorRecog AS \"PriorRecog\",\r\n    g.M04 AS \"M04\", g.M05 AS \"M05\", g.M06 AS \"M06\", g.M07 AS \"M07\", g.M08 AS \"M08\", g.M09 AS \"M09\",\r\n    g.M10 AS \"M10\", g.M11 AS \"M11\", g.M12 AS \"M12\", g.M01 AS \"M01\", g.M02 AS \"M02\", g.M03 AS \"M03\",\r\n    g.FYRecog AS \"FYRecog\",\r\n    l.\"Amount\" - g.PriorRecog - g.FYRecog AS \"EndBalance\"\r\nFROM g\r\nJOIN l ON l.\"LineKey\" = g.\"LineKey\"\r\nORDER BY \"FY\", \"SaleYM\", l.\"LineKey\""
+  },
+  "PrimaryKey": [
+    "FY"
+  ],
+  "Indexes": []
+}

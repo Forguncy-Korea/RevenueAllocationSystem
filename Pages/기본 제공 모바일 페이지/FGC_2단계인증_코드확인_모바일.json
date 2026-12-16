@@ -1,0 +1,218 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 19
+  },
+  "Values": {
+    "0,0": "  ",
+    "6,3": "2단계 보안인증 확인",
+    "9,3": "인증앱에 표시된 6자리 인증코드를 입력하세요.",
+    "16,3": "인증코드",
+    "22,3": "확인"
+  },
+  "AttachInfos": {
+    "17,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "WaterMark": "",
+        "ForguncyAttribute": "MFA_VerifyCode_Inputbox"
+      },
+      "DataValidationInfo": {
+        "NumberType": 6,
+        "CompareParamType": 2,
+        "FirstParamValue": "6",
+        "IgnoreBlank": false,
+        "ErrorMessage": "6자리 인증코드를 입력하세요."
+      }
+    },
+    "20,3": {
+      "CellType": {
+        "$type": "Forguncy.CheckBoxCellType, ServerDesignerCommon",
+        "Caption": "이 장치에서 다시 묻지 않음",
+        "Style": 1,
+        "ForguncyAttribute": "MFA_VerifyCode_TrustDevice"
+      }
+    },
+    "22,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "확인",
+        "AutoExecute": true,
+        "TemplateKey": "_RS_Main1",
+        "ForguncyAttribute": "MFA_VerifyCode_SubmitButton"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "HorizontalAlignment": 3,
+        "VerticalAlignment": 4
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333333333332,
+        "Foreground": 5,
+        "VerticalAlignment": 6,
+        "WordWrap": true
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666666666666,
+        "Foreground": 5,
+        "Formatter": 7
+      },
+      {
+        "FontFamily": 0,
+        "Foreground": 8,
+        "Formatter": 9
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333333333332,
+        "Foreground": 5,
+        "WordWrap": true
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Formatter": 7
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "Left",
+        "Bottom",
+        "Text 1 50",
+        "Top",
+        "[AUTO]General",
+        "Text 1 15",
+        "@"
+      ]
+    },
+    "CellStyles": {
+      "6,3": 0,
+      "9,3": 1,
+      "16,3": 2,
+      "17,3": 3,
+      "20,3": 4,
+      "22,3": 5
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0
+    }
+  },
+  "Spans": [
+    "6,3,2,13",
+    "9,3,3,13",
+    "22,3,2,13",
+    "17,3,2,13",
+    "20,3,1,13"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "2단계 보안인증 확인",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "Name": "0285f038-53e6-4cbd-a7f0-bd34cb6eb9ad.jpg",
+      "ForguncyPictureName": "PCLoginBackground",
+      "ForguncyPictureSourceType": 2,
+      "StyleInfo": {
+        "Fill": null
+      },
+      "IsAutomaticFill": false,
+      "Size": "380,620"
+    },
+    {
+      "Name": "446553e5-ddca-4ba5-bc1c-58b8cf3d8b8a.png",
+      "StyleInfo": {
+        "CornerRadius": 20.0,
+        "Fill": "Background 1 0"
+      },
+      "IsAutomaticFill": false,
+      "Location": "20,80",
+      "Size": "340,440"
+    }
+  ]
+}//eD5Gn7XCWW1a7IvyPGQw+HyP5Guxg6dkKRwxzyJiWbVpE3RRdKrYWTBw3kFtn96kdA6SlfmxBh7U/aR+VwtyNSgLHmxtg8GLXXI48omaiMN70R5X0fi75odEtoyZ9QE1IRGF4XukJK6QkI+xeByuKYqSbi5kVAhX0qhOM90MxqUzLnsJzD7YaecKBrP+CJhFOQEPUUXEGCki7RxT4wMlUa+eNdMQ3ZtxPJF1826UbFo5aei+ruKyhohNavZUmGqCCMzcQha3Z2BYnVPNvSScASaBV2BPm8PB6WBo2HBv8bMDQcyBCkD0i5t9k3skwcxdZ9selx58BF1rZvz7Mp7BoR7M0KVzynMpO3zwMrDbsEl39tOmSF+ZsqGxFl1tf6EJWZnrrFLaNG5PQbHPqhybSbo2IwHq2g3qDlSkjwi2VTyXVYOVKjzR5xbg54kjmzGJydKisSZwbsz/No88E3s7Wzmq0eooKCdixjNHnet+ONPYxJ11QwSpTQi2XeM0aB7GRAteHQ/oi+qRUxoQWLLwsYS8TdGpvthBbuTIlTHvra3NuC+0cBNhkvcOzr1wzC9wCjk4OuhYH+d5Uc9z/hIPeaUWnBSbP/9Dp3yZy1uNgrUM2DUg6nrXld9hc3mSQqE1qxdTquiBzWn9v+OXY9P6Es/kp6ok7A8Xam0pYlyOLKbkEDP9iI4ZTBFAeEpkRM+t4DJKXGC7MtBIVl+GRF3jWvPzABz0rA5d4iMPG4/HKvpfktN8oGHmr8PgZ4zqTNnH4Rg80vQWR45ZQtrtkDXuoDSHVEevnBsi0xtTCb2H6pBENQVurD4Fm/3UFINLj+d1esChFuTIyCuuthE71TXz8KNvPNvmJW/ZTzimmF2lswVvAvwQOw+ATNTjrC4+lPtoFwShcx92mwszbLYgjpGHPudS4MmXb86CtVSXE7HSPnxbVbzDDgocEa6l4zk3l8S7Mzl+hLrrmVTiNt5pMptYGZad6Yr3wwC0eQfS1JAILdTBmwJI/5Q2UpSluouvNKQA2eSAPyR1GbIQURntw7bA6DXM1FqzBl2SwAsjiGiRqOxTH+EK95ski7dsmTRithX5lLnJEQEzh0AgW8ABvxg6H3zUeJWFD0Dpfd3Xi3/f1+x5/0NRXBkpmDrB2BMzB9ekYJpu0d+z5CLD4o5NDCQWuxiwxv7/RqNl+6B6khJ03o0SRke9Cw8/FZVVc+RABgp0uaB7h880qOF+Fbgc9jM1n9j1hvtLvI+6EdsEuke2TvsSNTQ+hCntDGd/DkbFkD6PbOdPyTxxS6B7w881FJuSgGx3ohCi9+2Y4ZfsoiF3C7EtGm63Y1ZZ9frRAj2KPV2fsELS9runFiOnpHt+CbIRPW8QWQALe73GtcAArDlmqslpXxb2ko7E6TA8rddc0KdMqXYqCJ2q6+2IlSROcvpbex+HllzF3Z3emvDbc4T3gkXOF5QoiqOf83m9D6r4yXUoLEvkzgtC8P7Iw1TnPtTrkN8sTBHzvqCqjwOhDfph+6YnNaTncrLKTUKgnnVQtP99MUXB+JsK4wN7PCc7ggHsxInsmkTazzpnFgQq+b2al0IFTvQeYhukafyEK7ul3ISvwY3tefSHoS271xuHhnUJNTTBSDYkXqMoGsHQOag4zfaVqZbPIN+gA1Zr7ZRmBBL2oiqAl66Eaab51HfXqY8vkZBUM+yP6dXwQEmc8lEYpHoZdSyLuAoQ0iIb+ciqGNVC4OM05wPhRbVnMOUtjoTb6bYlm+cHwp91SoqveaS8NFHek0KCUw46yDKEy+7ryZJr7gxAIQ66FFnAKFZFdX2z582GJJMU90XXvrRMBl9vTd87KO2FQdi9PFDVPE7bY3zn5EirJpJwiMQyzSpEndKVsvPbcrQ5wvTPaoZNaHdQNckG9lS38G3RJvt8rf6BgTJbheoWALIVmAA2uwq3yokTqw==|1944

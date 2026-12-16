@@ -1,0 +1,174 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 19
+  },
+  "Values": {
+    "0,0": "  ",
+    "6,3": "2단계 보안인증",
+    "9,3": "휴대폰의 인증앱을 이용하여 위 QR코드 이미지를 스캔하십시오.",
+    "22,3": "다음"
+  },
+  "AttachInfos": {
+    "12,5": {
+      "CellType": {
+        "$type": "Forguncy.BarcodeCellType, ServerDesignerCommon",
+        "CodeType": "QRCode",
+        "ForguncyAttribute": "MFA_Secret_Barcode"
+      }
+    },
+    "22,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "다음",
+        "AutoExecute": true,
+        "TemplateKey": "_RS_Main1",
+        "ForguncyAttribute": "MFA_Secret_Next_Button"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "HorizontalAlignment": 3,
+        "VerticalAlignment": 4
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333333333332,
+        "Foreground": 5,
+        "VerticalAlignment": 6,
+        "WordWrap": true
+      },
+      {
+        "FontSize": 13.333333333333332
+      },
+      {
+        "FontSize": 16.0
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "Left",
+        "Bottom",
+        "Text 1 50",
+        "Top"
+      ]
+    },
+    "CellStyles": {
+      "6,3": 0,
+      "9,3": 1,
+      "12,5": 2,
+      "22,3": 3
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0
+    }
+  },
+  "Spans": [
+    "22,3,2,13",
+    "12,5,9,9",
+    "6,3,2,13",
+    "9,3,3,13"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "2단계 보안인증",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "Name": "b35031c0-04e0-4981-ac25-4f456a2c8361.jpg",
+      "ForguncyPictureName": "PCLoginBackground",
+      "ForguncyPictureSourceType": 2,
+      "StyleInfo": {
+        "Fill": null
+      },
+      "IsAutomaticFill": false,
+      "Size": "380,620"
+    },
+    {
+      "Name": "1a4f13fc-91c6-4c36-9ab6-63b98e9a7783.png",
+      "StyleInfo": {
+        "CornerRadius": 20.0,
+        "Fill": "Background 1 0"
+      },
+      "IsAutomaticFill": false,
+      "Location": "20,80",
+      "Size": "340,440"
+    }
+  ]
+}//Ix7FHjHj0lNwUsTge2KfaRKBuo9aPD0ke5HjXtlY4jk9iTHGG5SG1zxcJZIRkc+nXo0p3aps+sZ10U+9Au1Zv9WoXznBZGz84OdKsWU1RGyBKNBH9A9B8l68eEfUOwxg8C7tOb9mWusq2vxPCN6dy2gNHhvdssBur0yDY6a7gUd58WtiTpiudXQC4SVNuMNyc7qg/iwz8WZR2hZ0LDP54WyFVftimpMdZY3FhPK1bldzXE+JaUGKej6L/OrO029CYeCgft58SOffDg4Aym8XAtmDWfoPKAk0Db49HGArrZeGZikgL9RJFY1pAfW7GgUqQhHQ0MpPlF2wtT4QDjJjHO9lzJq9dh4T9L2PYm2hP34m+jkeRLOedMEXJpZBja6noaP5D0j7kuRHacn7I6k1z0fd5tJTdcWv+uuAzj0OvdEOzeG1pxJwIV/n64HV+0qugZRvd4KCRFeIHqqRZpMR/Qck19sBuOD43ra98Plc7fHwmQbOLbZkivvTvXdQzDxhzRg/kbc7bqbBAD1i0VOZauvGqTN5WsP6M/01JNA1bz0LJroqwh+wNwqR1Wf6n3TgWMoGLBvma6JwOGlIS0/iYiIHFZDlrN9jiqL4DCF8O3Avc0/pgI1Z+ui9EVziTADEXSSydMiKATPruK9YuSDyyvjYbNRxCzMS1IaHUH9kEKJxmiYUTuUnIV4ZGpjzgwocqiivn2ecEPmOTmm+JutlJUavU8jNV6vx4lhrWaUjaYjK88NxoVFcOf/XBX1cVJ4GSepZkTxvZjYIAoc3U+Lw8FoQ5M/R8ORV1M2DHfnjP+5zGxgtegPwDZRs7K3Q/yE7E9nHgKpcR5k6QvMj6HZ33AP8fMb1mTp1wI5aO8EH0vSlgdUFDaUXORd12gcBdhdLKfvY2ttsgeqlPAsw9q8Ikm4cWZuTav4txEmLPF/xAbxNVlNUiisnLBwaL8K/Pe6F7ej7zx9A5z0x8pBcLbKY788VjM7gglx5mJsgXvnpze90l0fl8dB1iU/m7C4UQR8O1LTWkr15cfBTjv5LWyu3vGF9EJmy3jgIiBOVHkv3Yvja9Wu0FxTQzkzb2pI0rPmlLtiOxNr774waEOu9ZeVMCGCpATXvsj7ZTMykzWexEINa0aGYUEV5TMKtyknuAUV831qo+rKSqtDZdpJztD0DM2JdDjgblUe4tVm3dK/CGowt4LeTTY7Etx3YCU95Z0WtkNBUYeYJKsh6f0kmMAowcvTWKQHwyaNsiLNRj22+wTc3zN/glQCpX5CoyHJl3bEDH8K2kxfIoUCfWfeerQN6negjxt2E0PPPQoeLWL0pUvu5U69pzXJKwgpGUwFDUF7Rl8+0PkXg3QfDwQAMgomqWIGle+35ep0wvSl++qpLVwXve2TseSpCqGqiiytjji1sANGWF0L+sTDPEP2edDbNHUgvEK/ythLukh2whNQoUn2vBf0kl9M3g5f2JjzwbLjU8wVbQWxMluBvUjf2hzBmdGFOD6mQPyLb4+F11KCM1TbIo3aoWM0E2M8PderLd+qRnnouTHlmfV/1DcetptkWOiYsqfeNZEIyIlQkJNHWen6L6Ud1yNR6SprqbWEi7NLWpWyyLwqEUDDGo+42b+s8BYgFCAqvI49eMiP6c+cdbzdTXrMdVFgvCiTboWteTZTNOkHlETEstKtSmtVZtxD0OvV1yrBjWn35LfwJcwW5oKu9k7GJkdeBYFfc0cwEAsDlZySEBlByN6xNmU82P9WPbg37qJ1fpEUwzt8nUR3PVsjm5It6DcLFqSbWwK6X9dfboQbbjY0fJiDikanGKmQkym0IRvHqNVyOy7+1HlKQBTL82xQA9QCbkglbsZdbydlwHhAWI82iTj2wwxQqqRGFPB4vAtoKNZRhiGdosb3m5tf7GcxyyKng8VWprI58n18WcX+uj+pSaCtfvngHWTWugw==|1944

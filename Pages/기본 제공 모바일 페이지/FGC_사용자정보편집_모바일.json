@@ -1,0 +1,281 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "11": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "19": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 20
+  },
+  "Values": {
+    "4,3": "사용자 정보 편집",
+    "14,3": "*",
+    "14,4": "표시 이름",
+    "18,3": "*",
+    "18,4": "이메일",
+    "23,3": "저장",
+    "26,3": "취소"
+  },
+  "AttachInfos": {
+    "8,8": {
+      "CellType": {
+        "$type": "Forguncy.UploadImageCellType, ServerDesignerCommon",
+        "TemplateKey": "_RS_Shadow_EmptyText",
+        "UploadImageLimit": {
+          "IsCompressImage": true,
+          "MaxWidth": 300.0,
+          "MaxHeight": 300.0,
+          "AllowExtensions": ".png, .jpeg, .jpg, .bmp, .gif, .ico"
+        },
+        "ImagePath": "Navigation/238_user_8.svg",
+        "BuiltIn": true,
+        "Color": "Accent 1 40",
+        "ForguncyAttribute": "ChangeProfile_Picture"
+      }
+    },
+    "15,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "ForguncyAttribute": "ChangeProfile_FullName"
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
+      }
+    },
+    "19,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "ForguncyAttribute": "ChangeProfile_Email"
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
+      }
+    },
+    "23,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "저장",
+        "AutoExecute": true,
+        "TemplateKey": "_RS_Main1",
+        "ForguncyAttribute": "ChangeProfile_Button"
+      }
+    },
+    "26,3": {
+      "CellType": {
+        "$type": "Forguncy.HyperlinkCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+            "NavigateType": "back",
+            "BreakpointIdentity": "dadb98cc-356c-4ddc-81e5-5a4f7cd0e361"
+          }
+        ],
+        "Text": "취소",
+        "ClickMode": 1,
+        "TemplateKey": "_RS_Main"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "Formatter": 3,
+        "HorizontalAlignment": 4,
+        "VerticalAlignment": 5
+      },
+      {
+        "FontFamily": 0,
+        "Foreground": 6,
+        "HorizontalAlignment": 4,
+        "Underline": false,
+        "Strikethrough": false
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666984558105,
+        "Foreground": 7,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666666666666,
+        "Foreground": 8,
+        "Formatter": 9
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3,
+        "HorizontalAlignment": 10,
+        "Underline": false
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "[AUTO]General",
+        "Left",
+        "Bottom",
+        "#FFFF0000",
+        "#FF7F7F7F",
+        "Text 1 15",
+        "@",
+        "Center",
+        "#FF000000"
+      ]
+    },
+    "CellStyles": {
+      "4,3": 0,
+      "14,3": 1,
+      "14,4": 2,
+      "15,3": 3,
+      "18,3": 1,
+      "18,4": 2,
+      "19,3": 3,
+      "23,3": 4,
+      "26,3": 5
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0,
+      "Foreground": 11
+    }
+  },
+  "Spans": [
+    "15,3,2,14",
+    "19,3,2,14",
+    "23,3,2,14",
+    "26,3,1,14",
+    "8,8,5,5",
+    "4,3,2,14"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "사용자 정보 편집",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "Name": "daf919ca-2e76-4b75-a162-f69340598f0f.png",
+      "StyleInfo": {
+        "CornerRadius": 20.0,
+        "Fill": "#FFF6F6F8",
+        "StrokeDashType": 8,
+        "Stroke": "black",
+        "StrokeThickness": 0.0
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Location": "20,40",
+      "Size": "340,540"
+    }
+  ]
+}//qRE/6Tb+LWpYOgd91LosRuYiRVdDDvVxmlo0hBt9spHAKu++AyH3ntguSZL2oPb+ZX/0pLITS8vwIUXu+S+wJh+wJo9ncKFmZzV+qCq2FU2AK0Wco/cO1nFTz/d8GkTW/x/xKXyU6qF7AvAfrRbghn5smfAUAhAkeFuu1OZDdnEAqYOt3tzPqh66lO2Sc9UWOBSlVrQqEmkWs4n9EHYEBlFYtlswKxOfuxkpHH+1hwrQnaGrJKYi6rXBths9YAAVqtxGerjs81JPzQIZNCLZl6JzPE8JEyplFOxZI77EMe3OqyRXnLmi942pR1GdkQqhHxXoi8xnz4M19tUmoBu/Gc+sp13nhQSccOqKLFs8tOVEJ+C5jWVJmdL7SULbgqg6N0YLLlWhjxLRDOFnDgy70DYOtPWRHKChreCRf1z1qg6qdVWvlxj7kjf+42Spggvf51rrtl6S7c8tCW5Gq+v2dxX5wb4GwBqSgYJkJq0SJ1nTHXR51hUUjoVF5Z7IZEUIjZsl4diEBATzgdprz6TopTTMwvizvieAJrJymNF4twp+eN5jepSk4L1LlEvnu2Ob0lSZ+vSKSC+Bm3mjXTscMRmcxC69rSke9ZwOMahgrW2JnGrzXE8XUo5fL2I1ukbMsO8RQIqXDJE11RemUWnfGC713MhLACf9rpJp3ufbL933WcTB6yUtbgHtObeOAiHy/UhNMX08VGrbx0TWoDzmBe+qjrFEGbb7O37BjQnMeUrNxqbTudXTR+Q6cQemKKK9BrLtSAHNCsTAAPGpnRRhmYqC9xwLkF3SxXkxeaqtJ8mn3mY4mkNAvV8xq+58F4utXK0DOthK4ZlCJAiysMOLkHlGQUeKCl6c8kWL9DmZf8OkJNO1TjA5wThGMNNZHTDDbrnOnBabHPpgU883UWm6VtrcR5FBGWHsXRzmJjHF6RIGt2NtAnOyZ2yGqqjPg2+QRca/VZ/PAxYZPZKs5L+mmhsuj+2ji270lqvWUkuEaoCgz4iSR2C9XsBLTjN4NwyP/E4pvxsnT725a5VaMHS+fRbO7+aUvf1JQjrlpX8C60Rwcb3Rt/B/9tUCUiEdZYoQCjvTbedPvm12Wjhoz+NrOzEvPx+abV0M1/aTQcc3odb8694WTrYpv8oj/Vg99s2HIjuie5D8ip35jsmam8AvNjNShcwc11xOCAME1kEBG57yxVLA/xuo5taN/fgfEgnNtKklX5S/ywIRW5iQR0Ipg/1ezByuDrPK1SBiT530SLsXWYkGUwxqR4cKcCht52AoeAu2JUph9uveYEgKtuOrotmiaNGiwzCRMphIOT9OSKOkzuqayNPL47aaUH6ZVphI1NEFQ6NgO5oIGBybwtZQPf5xKdU/oFo7vpJ+PdA/u8xudkWa+x85nTCr6Og1hx+60D0KxuD3YKqcr89ocXXXac6xuX0/VauGwDwSDureaBDwK/6lxEpRQofYnXakWgDQyRmCrcW/RXHDCvPQs+9YrpM/ukR182g6AwYsykrcK/pycACUgBlBHFrFhaybSVhfdiFIPMvchrISW6TrupC63ZnwPLw6ofMce6+bWDZSKMKOiNzERcEgZ6hMbU7jQlnbZqQXDHDX/zOh/F92XMFSWPWZSon7E7++OJG01b6hO46lP1zv/4EMeJnMrQo94tkTvUhuc3xoJa8A2kwHa74Wtfo6l5XLSi7Fw62VFXg5Xsk3ogF7hmjmvNs45xTsgGjvASjd3HXw4WcPTrZ5rcLQE5xWvQDjEtXr+MqVPcAfkoKDPgvnn8/zRh2FWMQgfFi1d08ECIrBgIasYE7/KGvrSD0TosOM840TYunq/bRiDOVgYVMlUprjMuTFDpk8aTf0Kx8XzsgebYSW6iWH2psQ1rDmYolf+sXWPvuLYUWjJDL0PFQqgBU7No/4mPqH4juPd2uw+dziYVD7tEMQUxZo6A==|1944

@@ -1,0 +1,228 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 19
+  },
+  "Values": {
+    "5,3": "이메일 알림 설정",
+    "8,3": "알림 설정 유형을 선택 하세요",
+    "22,3": "저장",
+    "25,3": "취소"
+  },
+  "AttachInfos": {
+    "10,3": {
+      "CellType": {
+        "$type": "Forguncy.RadioGroupCellType, ServerDesignerCommon",
+        "Style": 1,
+        "LayoutMode": 1,
+        "ItemSpace": 14,
+        "Items": [
+          {
+            "Value": "0",
+            "DisplayValue": "알림 없음"
+          },
+          {
+            "Value": "1",
+            "DisplayValue": "모든 변경 사항 알림"
+          },
+          {
+            "Value": "2",
+            "DisplayValue": "나를 제외한 다른 사용자가 변경을 발생 시키면 알림"
+          },
+          {
+            "Value": "3",
+            "DisplayValue": "본인이 만든 데이터 변경 시에만 알림"
+          },
+          {
+            "Value": "4",
+            "DisplayValue": "본인이 담당자로 할당된 데이터 변경 시에만 알림"
+          }
+        ],
+        "ForguncyAttribute": "MailSubscription_Choice"
+      }
+    },
+    "22,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "저장",
+        "AutoExecute": true,
+        "TemplateKey": "_RS_Main1",
+        "ForguncyAttribute": "MailSubscription_Button"
+      }
+    },
+    "25,3": {
+      "CellType": {
+        "$type": "Forguncy.HyperlinkCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+            "NavigateType": "back",
+            "BreakpointIdentity": "93983e31-7ca8-4139-80c3-bf41b8627042"
+          }
+        ],
+        "Text": "취소",
+        "ClickMode": 1,
+        "TemplateKey": "_RS_Main"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "Formatter": 3,
+        "HorizontalAlignment": 4,
+        "VerticalAlignment": 5
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666984558105,
+        "Foreground": 6,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333015441895,
+        "Foreground": 7,
+        "VerticalAlignment": 8,
+        "WordWrap": true
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3,
+        "HorizontalAlignment": 9,
+        "Underline": false
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "[AUTO]General",
+        "Left",
+        "Bottom",
+        "Text 1 50",
+        "Text 1 15",
+        "Top",
+        "Center",
+        "#FF000000"
+      ]
+    },
+    "CellStyles": {
+      "5,3": 0,
+      "8,3": 1,
+      "10,3": 2,
+      "22,3": 3,
+      "25,3": 4
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0,
+      "Foreground": 10
+    }
+  },
+  "Spans": [
+    "5,3,2,13",
+    "22,3,2,13",
+    "25,3,1,13",
+    "10,3,10,13"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "이메일 구독",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "Name": "63ba2154-003b-4f81-8694-d97ea891135b.png",
+      "StyleInfo": {
+        "CornerRadius": 20.0,
+        "Fill": "#FFF6F6F8",
+        "StrokeDashType": 8,
+        "Stroke": "black",
+        "StrokeThickness": 0.0
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Location": "20,60",
+      "Size": "340,500"
+    }
+  ]
+}//u1uN1c/8ndmy5Rt2jHFfhqg+HzYiLPds4y9Tu0Nj2dFgmMGIfejQz0ZJtqtQx7HV08/R6vTYVKIaw6ypdcSbVzjv2/MVg43pmhZdjp+RR4W0ItJsrnqoUMfN+5uhWQyocg2/zHb/pNL0j9LJv6wq/uTEKXrKLGQnfCKm/Pbq5n/eemjpMckXLHTPy/kdp5qnTj8IdsYLtbJR9eu52bknwr+Ewh1P+MX5sQ77X+aMT3hfW/oh5/XzNmpV0OmS+RxR7eN6V0HBrnCmPd+Ej9JGIHqs+rVo+s0Rpt1rf87cUFQO506o3oC0+7fYoVETFXN5GLICG3j0h56FDMtmvNGtgjZ2iA5klQ5vtZ1X8A0ancBoqqkzNCGy87jgzrsh3IoVicqmRbjHM0V7JsJNKigj4xv8SO9OGzIyhyI0Vs6sYyjqq+7yCDK7fdSwDWTpqkrtysO5gASY6+uY4N8bcJqaV/bKYjanqxOc0lnMyIb4gWPHM2c0rA+85zqDVM+uK3x8axHJ+DudCSzWuCaVQoxzyxa7A4868sYB0ojmLw0+LQkNE/IbwZ+nfGul9rIrSDQQpAClO+AXNZvxW54Slb8xd1c+sFFM4KifsRaVj0yadWajp6WZ4Gs95nCEossxRSjjuwXCCpMo12LHsLJW8/oNRJQsuffAPsJLShQkeUoPCsDXRfsit3xHZRcA6zgdZScnp9FjlxIaBNLReg1Rsvcs4tCp8BkDttDpUNzqe59X9bCHHFrZ7lC34yHeoPekYNemK6H85og8qKMi3KldJLg3s+3rpthpkkYC9DsNXdSgEFHbMXwwLJjrgH6RA0Jvcvuv3TM1+TITBxzZhVwR85g0NCX4RCQABNXdGA1ozo86P89kiRSybWczElx4xJs0BZjvArdyEMCbb2w9AOQ9TZeyDw9bViPqougLBvkq5MbQdPYPTEUEEJYqEJlRYjtmAoAu32rwwQb+iAuQJjue7vSW3fK3raoTVPSRc8fkJC/8RO9t3tXk86CDqHydkyY+ZUsP9MzpswO6Z26V1bio+itdYeLThAUBK5XQ/w4XpP4ukcvAuD/A2WcX5tjhw5gsI9SuU1ezywhzmKkeS6kAof1OHvbaaJwCAHkMyzXYrXPuw4rKdopr6uqF4ZLnU4nmFlauLAhIDKtxK4+1cJ91Tcwx+iZYpGqzMMUaifDpbnPjOS54Ph5+HWhR2i7Cp56nufvrrfGi8ub14bvLx1PDM3ClzrulJ2re7XqVElDfid1hVVCi6IQh38MGF3D5/pg9u1bBS/dHwsc3l+CPHeKF1DFfk/4S+PfQ4rVYAb0tMyjy1M7hJx/+Lfa4QQj9lbxzsNyU1aYPkU5+P2DtVhyXfkUaVvi81jIDxIGVgAqJzjdC5ZtRGHNoG2hxPftc9d4DN4QaorcQhomkYmxyWlT/Hf/qk4/WFFCxeCR1JUdksHmBlk4w6JfzZgA3m58gQdRg4PCVVUynqdDcmraeYw9I018edy8YJ9/4HAzzH9LYmquUu+v9O7F9hPKDrWecfeyn4vRRGJBj5bGsoKSTLIm7yD5s9KrdchII6LLy94PbshcfyXKZR8BSRtsxdnFf5bNAG75L+BKV9XWBl5rJBNwM0B86yKwirg2UvEBKvBsSl5taJsSpu4Q5jr3RrLlw+p6KEZp4ng1yf+uqTY4XE7MtaO53kr91jt8On8DXq2bkPxuv68WtYr1yC0DLbMuGDBlkaLr1kfkfw99wsNEF0hrKEJx+OxPlbuhw/JvSKUyxJYtpju7hW4BCfcIiD6wJvmptpV1s2ZtyI6pw1EQnMFcNjGgDJbA6k38AViByC5s5ADTyYToJtbCnbcWz/Fjn/IjCRw0Y06mAkANWCwzEeWf+atguJvIeyeQmgXNARkAjSV2G/F1fMXqDkRR6/bd4He6/G0QJGnBfnjwPLcQlRAM5DMo+dw==|1944

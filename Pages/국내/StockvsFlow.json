@@ -1,0 +1,1292 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "2": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 19.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 19.0
+        }
+      },
+      "6": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 22.0
+        }
+      },
+      "7": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 22.0
+        }
+      },
+      "8": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 23.0
+        }
+      },
+      "9": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 19.0
+        }
+      }
+    },
+    "Count": 37,
+    "DefaultSize": 32.0
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "6": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 36.0
+        }
+      },
+      "7": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "8": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "9": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "10": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      }
+    },
+    "Count": 40,
+    "DefaultSize": 32.0
+  },
+  "Values": {
+    "1,1": "Stock vs Flow (최종결과)",
+    "3,1": "회계연도",
+    "3,8": "Excel 다운로드",
+    "10,1": "년-월",
+    "10,6": "사업부문",
+    "10,14": "FLOW Sales",
+    "10,21": "STOCK Sales",
+    "10,27": "매출금액"
+  },
+  "Formulas": {
+    "3,4": "YEAR(TODAY())-IF(MONTH(TODAY())<4,1,0)"
+  },
+  "AttachInfos": {
+    "3,4": {
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+        "IsBounding": true,
+        "DataSource": "M_Period",
+        "ValueColumnBindingInfo": {
+          "TableName": "M_Period",
+          "ColumnName": "FiscalYear",
+          "GUID": "5dcecaee-e008-4178-86a8-eae6fecd305e"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "M_Period",
+          "ColumnName": "FiscalYear",
+          "GUID": "80ee6844-d98a-4f6c-9d06-a8b67f7e8d48"
+        },
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_StockFlow",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_StockFlow",
+                "ColumnName": "FY",
+                "GUID": "972e0bd6-5fca-4aac-be59-5facff762321"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=StockvsFlow!E4"
+              }
+            },
+            "ID": "e8e2a8dae81041ac8e25a7add975ba4e",
+            "BreakpointIdentity": "9f255fa2-46a9-42d4-9940-7d3d9d2ab4be"
+          },
+          {
+            "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+            "ParameterName": "FYSales",
+            "TableValue": {
+              "TableName": "V_KR_FYSummary",
+              "OnlyGetValue": true,
+              "TableValueType": 0,
+              "BindingInfos": [
+                {
+                  "GUID": "5391058e-c109-4ed8-aaaa-0381b54d473f",
+                  "BindingInfo": {
+                    "TableName": "V_KR_FYSummary",
+                    "ColumnName": "Sales",
+                    "GUID": "96db00d2-617a-4b98-b161-1ea9aefd1dce"
+                  },
+                  "ColumnName": "Sales"
+                }
+              ],
+              "SqlCondition": {
+                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                "ColumnBindingInfo": {
+                  "TableName": "V_KR_FYSummary",
+                  "ColumnName": "FY",
+                  "GUID": "8eb62785-4bd3-4bcb-947a-30b4fefcfd03"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!E4"
+                }
+              }
+            },
+            "ID": "db3893b0b75342c188d2653f18ab4ce0",
+            "BreakpointIdentity": "0be6396c-44cf-4743-9673-5279e284a48e"
+          },
+          {
+            "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+            "ParameterName": "Stock",
+            "TableValue": {
+              "TableName": "V_KR_FYSummary",
+              "OnlyGetValue": true,
+              "TableValueType": 0,
+              "BindingInfos": [
+                {
+                  "GUID": "d3ad97a2-e215-4669-b4ba-8e0ce897f5b4",
+                  "BindingInfo": {
+                    "TableName": "V_KR_FYSummary",
+                    "ColumnName": "Stock",
+                    "GUID": "d616b67c-5a62-4cb1-b57b-590b5cb180fd"
+                  },
+                  "ColumnName": "Stock"
+                }
+              ],
+              "SqlCondition": {
+                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                "ColumnBindingInfo": {
+                  "TableName": "V_KR_FYSummary",
+                  "ColumnName": "FY",
+                  "GUID": "9103542f-d4b3-483c-ad63-a470d0ac74ec"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!E4"
+                }
+              }
+            },
+            "ID": "8790f77f6b0b46ae81984cd1528a65cb",
+            "BreakpointIdentity": "ec26715e-a924-43e2-af37-ae08d6154876"
+          },
+          {
+            "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+            "ParameterName": "FLOW",
+            "TableValue": {
+              "TableName": "V_KR_FYSummary",
+              "OnlyGetValue": true,
+              "TableValueType": 0,
+              "BindingInfos": [
+                {
+                  "GUID": "ae430b95-453e-44ce-ba39-77dd2da2bbfe",
+                  "BindingInfo": {
+                    "TableName": "V_KR_FYSummary",
+                    "ColumnName": "Flow",
+                    "GUID": "d2d34e33-92a7-4ad1-8946-35e8f101d5f3"
+                  },
+                  "ColumnName": "Flow"
+                }
+              ],
+              "SqlCondition": {
+                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                "ColumnBindingInfo": {
+                  "TableName": "V_KR_FYSummary",
+                  "ColumnName": "FY",
+                  "GUID": "203b1a98-9708-4b55-a96a-24f923de0f0c"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!E4"
+                }
+              }
+            },
+            "ID": "1a23b5707f24488092e26b28251add73",
+            "BreakpointIdentity": "b75774b7-bf70-443d-b5cd-4104014d31ed"
+          },
+          {
+            "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+            "ParameterName": "DS",
+            "TableValue": {
+              "TableName": "V_KR_FYSummary",
+              "OnlyGetValue": true,
+              "TableValueType": 0,
+              "BindingInfos": [
+                {
+                  "GUID": "d390d574-55f3-44d7-b910-6e11545da1a9",
+                  "BindingInfo": {
+                    "TableName": "V_KR_FYSummary",
+                    "ColumnName": "DS_Sales",
+                    "GUID": "09304778-15b5-48ea-a2b4-f8c65692173a"
+                  },
+                  "ColumnName": "DS_Sales"
+                }
+              ],
+              "SqlCondition": {
+                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                "ColumnBindingInfo": {
+                  "TableName": "V_KR_FYSummary",
+                  "ColumnName": "FY",
+                  "GUID": "87fad993-6148-424d-846e-b2292737e590"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!E4"
+                }
+              }
+            },
+            "ID": "e43621d766b547bdaa8830986b65c8ff",
+            "BreakpointIdentity": "59c5d25e-7321-4381-be93-8d4902cca464"
+          },
+          {
+            "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+            "ParameterName": "ES",
+            "TableValue": {
+              "TableName": "V_KR_FYSummary",
+              "OnlyGetValue": true,
+              "TableValueType": 0,
+              "BindingInfos": [
+                {
+                  "GUID": "b8f923c4-dbf2-4b7d-aecc-1fc1585f3162",
+                  "BindingInfo": {
+                    "TableName": "V_KR_FYSummary",
+                    "ColumnName": "ES_Sales",
+                    "GUID": "1b9675e2-8a6c-4ce9-81f0-841d92d96332"
+                  },
+                  "ColumnName": "ES_Sales"
+                }
+              ],
+              "SqlCondition": {
+                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                "ColumnBindingInfo": {
+                  "TableName": "V_KR_FYSummary",
+                  "ColumnName": "FY",
+                  "GUID": "e9a75112-67be-4cff-831e-9e6a371b244b"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!E4"
+                }
+              }
+            },
+            "ID": "202456139cc04288aa5f11f40bd5c92f",
+            "BreakpointIdentity": "e25574f2-1862-4ce2-a6ef-d9663f24a553"
+          },
+          {
+            "$type": "Forguncy.Model.SetCellPropertyCommand, ServerDesignerCommon",
+            "PropertyItemsList": [
+              {
+                "TargetCells": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!Container1.Label3"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!FYSales"
+                }
+              },
+              {
+                "TargetCells": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!Container1.Label5"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!Stock"
+                }
+              },
+              {
+                "TargetCells": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!Container1.Label8"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!FLOW"
+                }
+              },
+              {
+                "TargetCells": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!Container1.Label11"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!DS"
+                }
+              },
+              {
+                "TargetCells": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!Container1.Label12"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=StockvsFlow!ES"
+                }
+              }
+            ],
+            "BreakpointIdentity": "be484a6c-9097-4532-881d-4afc20f1dde4"
+          }
+        ]
+      }
+    },
+    "3,8": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.ExportListViewToExcelCommand, ServerDesignerCommon",
+            "BreakpointIdentity": "736f1fa1-66c7-4b32-b43c-72092172cef5",
+            "ListViewName": "stack_flow",
+            "NewOtherName": "",
+            "IsOnlyExportValue": false
+          }
+        ],
+        "Text": "Excel 다운로드",
+        "TemplateKey": "_RS_Success3"
+      }
+    },
+    "5,1": {
+      "CellType": {
+        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+        "JustifyContent": "space-between",
+        "AlignItems": "stretch",
+        "AlignContent": "stretch",
+        "RowGap": 8,
+        "ColumnGap": 8,
+        "UIPermissions": [
+          {
+            "Scope": 2,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 1,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 4,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          }
+        ],
+        "Name": "Container1",
+        "Children": [
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 213.0,
+            "Height": 65.0,
+            "Name": "FlexLayoutContainer1",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 36.0,
+                    "Name": "Label1",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "\")=CONCATENATE(\"FY\",E4,\" 매출금액",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 13.333333333333332,
+                      "HorizontalAlignment": 0,
+                      "VerticalAlignment": 2,
+                      "TextIndent": 10,
+                      "Foreground": "Background 1 -35",
+                      "Formatter": "@"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=CONCATENATE(\"FY\",StockvsFlow!E4,\" 매출금액\")"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 32.0,
+                    "Name": "Label3",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 16.0,
+                      "FontWeight": "Bold",
+                      "HorizontalAlignment": 0,
+                      "TextIndent": 10,
+                      "Formatter": " ₩#,##0_);[Red] ₩(#,##0)"
+                    },
+                    "Value": ""
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 41.0,
+                    "Name": "Label2",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 16.0,
+                      "FontWeight": "Bold",
+                      "Formatter": "#,##0"
+                    },
+                    "Value": ""
+                  }
+                ],
+                "TemplateKey": "_RS_Outline"
+              }
+            }
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 213.0,
+            "Height": 65.0,
+            "Name": "FlexLayoutContainer2",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 36.0,
+                    "Name": "Label4",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "STOCK",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 13.333333333333332,
+                      "HorizontalAlignment": 0,
+                      "VerticalAlignment": 2,
+                      "TextIndent": 10,
+                      "Foreground": "Background 1 -35",
+                      "Formatter": "@"
+                    },
+                    "Value": "STOCK"
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 32.0,
+                    "Name": "Label5",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 16.0,
+                      "FontWeight": "Bold",
+                      "HorizontalAlignment": 0,
+                      "TextIndent": 10,
+                      "Formatter": " ₩#,##0_);[Red] ₩(#,##0)"
+                    },
+                    "Value": ""
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 41.0,
+                    "Name": "Label6",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 16.0,
+                      "FontWeight": "Bold",
+                      "Formatter": "#,##0"
+                    },
+                    "Value": ""
+                  }
+                ],
+                "TemplateKey": "_RS_Outline"
+              }
+            }
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 213.0,
+            "Height": 65.0,
+            "Name": "FlexLayoutContainer3",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 36.0,
+                    "Name": "Label7",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "FLOW",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 13.333333333333332,
+                      "HorizontalAlignment": 0,
+                      "VerticalAlignment": 2,
+                      "TextIndent": 10,
+                      "Foreground": "Background 1 -35",
+                      "Formatter": "@"
+                    },
+                    "Value": "FLOW"
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 32.0,
+                    "Name": "Label8",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 16.0,
+                      "FontWeight": "Bold",
+                      "HorizontalAlignment": 0,
+                      "TextIndent": 10,
+                      "Formatter": " ₩#,##0_);[Red] ₩(#,##0)"
+                    },
+                    "Value": ""
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 41.0,
+                    "Name": "Label9",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 16.0,
+                      "FontWeight": "Bold",
+                      "Formatter": "#,##0"
+                    },
+                    "Value": ""
+                  }
+                ],
+                "TemplateKey": "_RS_Outline"
+              }
+            }
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 234.0,
+            "Height": 65.0,
+            "Name": "FlexLayoutContainer4",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 36.0,
+                    "Name": "Label10",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "DS / ES",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": 13.333333333333332,
+                      "HorizontalAlignment": 0,
+                      "VerticalAlignment": 2,
+                      "TextIndent": 10,
+                      "Foreground": "Background 1 -35",
+                      "Formatter": "@"
+                    },
+                    "Value": "DS / ES"
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 139.0,
+                    "Height": 41.0,
+                    "Name": "FlexLayoutContainer5",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                        "AlignItems": "stretch",
+                        "AlignContent": "stretch",
+                        "RowGap": 8,
+                        "ColumnGap": 8,
+                        "UIPermissions": [
+                          {
+                            "Scope": 2,
+                            "AllowRoles": [
+                              "FGC_Anonymous"
+                            ]
+                          },
+                          {
+                            "Scope": 1,
+                            "AllowRoles": [
+                              "FGC_Anonymous"
+                            ]
+                          },
+                          {
+                            "Scope": 4,
+                            "AllowRoles": [
+                              "FGC_Anonymous"
+                            ]
+                          }
+                        ],
+                        "Children": [
+                          {
+                            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                            "Width": 117.0,
+                            "Height": 24.0,
+                            "Name": "Label11",
+                            "AttachedInfo": {
+                              "CellType": {
+                                "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                                "Text": "",
+                                "TemplateKey": "_RS_BodyText"
+                              }
+                            },
+                            "StyleInfo": {
+                              "FontSize": 12.0,
+                              "FontWeight": "Bold",
+                              "HorizontalAlignment": 0,
+                              "TextIndent": 10,
+                              "Formatter": " ₩#,##0_);[Red] ₩(#,##0)",
+                              "FontStyle": "Normal"
+                            },
+                            "Value": ""
+                          },
+                          {
+                            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                            "Width": 7.0,
+                            "Height": 22.0,
+                            "Name": "Label13",
+                            "AttachedInfo": {
+                              "CellType": {
+                                "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                                "Text": "/",
+                                "TemplateKey": "_RS_BodyText"
+                              }
+                            },
+                            "StyleInfo": {
+                              "FontSize": 13.333333333333332,
+                              "FontWeight": "Bold",
+                              "Formatter": "@",
+                              "FontStyle": "Normal"
+                            },
+                            "Value": "/"
+                          },
+                          {
+                            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                            "Width": 93.0,
+                            "Height": 29.0,
+                            "Name": "Label12",
+                            "AttachedInfo": {
+                              "CellType": {
+                                "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                                "Text": "",
+                                "TemplateKey": "_RS_BodyText"
+                              }
+                            },
+                            "StyleInfo": {
+                              "FontSize": 12.0,
+                              "FontWeight": "Bold",
+                              "Formatter": " ₩#,##0_);[Red] ₩(#,##0)",
+                              "FontStyle": "Normal"
+                            },
+                            "Value": ""
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "TemplateKey": "_RS_Outline"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "10,1": {
+      "ListViewInfo": {
+        "Name": "stack_flow",
+        "TableName": "V_KR_StockFlow",
+        "RowIndex": 10,
+        "ColumnIndex": 1,
+        "RowCount": 26,
+        "ColumnCount": 32,
+        "TopCondition": null,
+        "ListViewStyleName": "_RS_NewFashionListStyle2",
+        "ShowColumnHeaderInDesigner": true,
+        "ShowEditStatusIcon": true,
+        "UseSimpleBar": true,
+        "ColumnOperation": 2
+      }
+    },
+    "11,1": {
+      "NameUsedInJavaScript": "YM",
+      "IsAutoMergeInListview": true,
+      "BindingInfo": {
+        "TableName": "V_KR_StockFlow",
+        "ColumnName": "YM",
+        "GUID": "ac759023-6a8a-45d8-ae5f-1acec4ddf0d1"
+      }
+    },
+    "11,6": {
+      "NameUsedInJavaScript": "Division",
+      "IsAutoMergeInListview": true,
+      "BindingInfo": {
+        "TableName": "V_KR_StockFlow",
+        "ColumnName": "Division",
+        "GUID": "1fa15939-6b27-4fab-9b07-a671ff9cfb9d"
+      }
+    },
+    "11,14": {
+      "NameUsedInJavaScript": "Flow",
+      "IsAutoMergeInListview": true,
+      "BindingInfo": {
+        "TableName": "V_KR_StockFlow",
+        "ColumnName": "Flow",
+        "GUID": "87b8495b-8a97-4524-99a6-2dd905479f17"
+      }
+    },
+    "11,21": {
+      "NameUsedInJavaScript": "Stock",
+      "IsAutoMergeInListview": true,
+      "BindingInfo": {
+        "TableName": "V_KR_StockFlow",
+        "ColumnName": "Stock",
+        "GUID": "caa7cb92-ebad-4fad-b7db-2f97eed34814"
+      }
+    },
+    "11,27": {
+      "NameUsedInJavaScript": "Total",
+      "IsAutoMergeInListview": true,
+      "BindingInfo": {
+        "TableName": "V_KR_StockFlow",
+        "ColumnName": "Sales",
+        "GUID": "9c5a897c-548a-4bfa-b222-2761ca9b537c"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontSize": 18.666666666666664,
+        "FontWeight": 0
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "HorizontalAlignment": 2
+      },
+      {
+        "HorizontalAlignment": 2
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "Formatter": 3,
+        "HorizontalAlignment": 2
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Bold",
+        "Body",
+        "Right",
+        " ₩#,##0_);[Red] ₩(#,##0)"
+      ]
+    },
+    "CellStyles": {
+      "1,1": 0,
+      "3,4": 1,
+      "3,5": 1,
+      "3,6": 1,
+      "3,8": 1,
+      "10,6": 1,
+      "10,17": 2,
+      "10,24": 3,
+      "10,30": 3,
+      "11,6": 1,
+      "11,14": 4,
+      "11,15": 1,
+      "11,16": 1,
+      "11,17": 1,
+      "11,18": 1,
+      "11,19": 1,
+      "11,20": 1,
+      "11,21": 4,
+      "11,22": 1,
+      "11,23": 1,
+      "11,24": 1,
+      "11,25": 1,
+      "11,26": 1,
+      "11,27": 4,
+      "11,28": 1,
+      "11,29": 1,
+      "11,30": 1,
+      "11,31": 1,
+      "11,32": 1
+    },
+    "SheetStyle": {
+      "FontFamily": 1,
+      "FontSize": -999.0
+    }
+  },
+  "Spans": [
+    "3,4,1,3",
+    "3,8,1,5",
+    "5,1,4,32",
+    "10,1,1,5",
+    "11,1,1,5",
+    "10,6,1,8",
+    "11,6,1,8",
+    "10,14,1,7",
+    "11,14,1,7",
+    "10,21,1,6",
+    "11,21,1,6",
+    "10,27,1,6",
+    "11,27,1,6",
+    "12,1,24,32"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "MasterPageName": "masterpage",
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [
+      {
+        "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+        "TargetTableName": "V_KR_StockFlow",
+        "SqlCondition": {
+          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+          "ColumnBindingInfo": {
+            "TableName": "V_KR_StockFlow",
+            "ColumnName": "FY",
+            "GUID": "16f97463-8e06-49b6-8d44-da2ee1857d50"
+          },
+          "Value": {
+            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+            "SerializeProperty": "=StockvsFlow!E4"
+          }
+        },
+        "ID": "3141063d15664931a233f4a34eb6c6c5",
+        "BreakpointIdentity": "e04831bb-c8ed-4185-bbda-ab7e6248e8ef"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "FYSales",
+        "TableValue": {
+          "TableName": "V_KR_FYSummary",
+          "OnlyGetValue": true,
+          "TableValueType": 0,
+          "BindingInfos": [
+            {
+              "GUID": "20a43966-5b91-4fa7-bc68-d464601edabf",
+              "BindingInfo": {
+                "TableName": "V_KR_FYSummary",
+                "ColumnName": "Sales",
+                "GUID": "e0426b43-70a4-40d0-8a7e-6c46937e57d1"
+              },
+              "ColumnName": "Sales"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_FYSummary",
+              "ColumnName": "FY",
+              "GUID": "28630842-7ed2-4525-989c-04b8402b71a0"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!E4"
+            }
+          }
+        },
+        "ID": "86011e7621ae4ce48a2b4202c7d34d5a",
+        "BreakpointIdentity": "4298558f-9817-4c81-8589-031993a9b6e4"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "Stock",
+        "TableValue": {
+          "TableName": "V_KR_FYSummary",
+          "OnlyGetValue": true,
+          "TableValueType": 0,
+          "BindingInfos": [
+            {
+              "GUID": "fcce5edc-7a28-47d5-b96a-aba5559eb2a2",
+              "BindingInfo": {
+                "TableName": "V_KR_FYSummary",
+                "ColumnName": "Stock",
+                "GUID": "ff0590c5-8ced-4c06-b408-b540e689502e"
+              },
+              "ColumnName": "Stock"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_FYSummary",
+              "ColumnName": "FY",
+              "GUID": "8eb62785-4bd3-4bcb-947a-30b4fefcfd03"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!E4"
+            }
+          }
+        },
+        "ID": "5c047e86c6ce4ccaaa5d91ebf0833f5f",
+        "BreakpointIdentity": "c527fe39-011e-4057-8855-569f3056fde6"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "FLOW",
+        "TableValue": {
+          "TableName": "V_KR_FYSummary",
+          "OnlyGetValue": true,
+          "TableValueType": 0,
+          "BindingInfos": [
+            {
+              "GUID": "ae430b95-453e-44ce-ba39-77dd2da2bbfe",
+              "BindingInfo": {
+                "TableName": "V_KR_FYSummary",
+                "ColumnName": "Flow",
+                "GUID": "a56ac9ea-f1cc-49a4-9173-7c25e811fe6d"
+              },
+              "ColumnName": "Flow"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_FYSummary",
+              "ColumnName": "FY",
+              "GUID": "d6f8fbee-a358-40e1-b50a-7b0920eca303"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!E4"
+            }
+          }
+        },
+        "ID": "57195b24e7e5457e8036eebfb3f511a5",
+        "BreakpointIdentity": "ec1bb1d5-dc54-42d6-9ea7-870c2535ffe5"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "DS",
+        "TableValue": {
+          "TableName": "V_KR_FYSummary",
+          "OnlyGetValue": true,
+          "TableValueType": 0,
+          "BindingInfos": [
+            {
+              "GUID": "d390d574-55f3-44d7-b910-6e11545da1a9",
+              "BindingInfo": {
+                "TableName": "V_KR_FYSummary",
+                "ColumnName": "DS_Sales",
+                "GUID": "b9df4042-89ef-4834-8b88-051ae49ea840"
+              },
+              "ColumnName": "DS_Sales"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_FYSummary",
+              "ColumnName": "FY",
+              "GUID": "d6f8fbee-a358-40e1-b50a-7b0920eca303"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!E4"
+            }
+          }
+        },
+        "ID": "3eb71450aec34a91914a87b75ad9f592",
+        "BreakpointIdentity": "561e93f6-4f35-43e9-b9ba-890082b82c47"
+      },
+      {
+        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+        "ParameterName": "ES",
+        "TableValue": {
+          "TableName": "V_KR_FYSummary",
+          "OnlyGetValue": true,
+          "TableValueType": 0,
+          "BindingInfos": [
+            {
+              "GUID": "b8f923c4-dbf2-4b7d-aecc-1fc1585f3162",
+              "BindingInfo": {
+                "TableName": "V_KR_FYSummary",
+                "ColumnName": "ES_Sales",
+                "GUID": "3897814d-2362-47fe-b679-ed68f579044a"
+              },
+              "ColumnName": "ES_Sales"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_FYSummary",
+              "ColumnName": "FY",
+              "GUID": "23817541-53b9-4d2f-8300-1830a04ae8e3"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!E4"
+            }
+          }
+        },
+        "ID": "031f37736d4246c38ccee130b867fb34",
+        "BreakpointIdentity": "50ef9ebe-5d2e-408f-b6f8-40b0dbb30f1a"
+      },
+      {
+        "$type": "Forguncy.Model.SetCellPropertyCommand, ServerDesignerCommon",
+        "PropertyItemsList": [
+          {
+            "TargetCells": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!Container1.Label3"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!FYSales"
+            }
+          },
+          {
+            "TargetCells": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!Container1.Label5"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!Stock"
+            }
+          },
+          {
+            "TargetCells": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!Container1.Label8"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!FLOW"
+            }
+          },
+          {
+            "TargetCells": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!Container1.Label11"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!DS"
+            }
+          },
+          {
+            "TargetCells": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!Container1.Label12"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=StockvsFlow!ES"
+            }
+          }
+        ],
+        "BreakpointIdentity": "30361e9e-49e5-4a85-b517-cda49c30f4d1"
+      }
+    ]
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//skwXaoIGl1gs1cFW7WYNminQcsxbB7et3kDlKzBUlXlAwADPizM92bZi1rxXkJkRKmlVmlKQQVWw1dNPv3iaWPAcfB4G3QeIT9zqSnhbwjg7BWOI/IXJoK7PInH8QQ5KzsMbJt8P/NLnkjKttk3wI1iO8iGhBImQ1BxE7W6s9U/dBO9YW0JmqWooeoM5Vly9bk3Frf4YNe0hhyj3iLSUWn4DKvQ4oYgehrIGa0+ZG5D20Mp9cgDJoWSJ6JWDr0NUJArKqWaXPQ6P+y+S/8fnlJ8KwZ7q6OXVSIyjifqlLGWn/9uf7Apded7ZiWwBqq57eDhCb3dsdjOVe2Yoq/hGcrIpkF0k518Q0KCXSKSEeINwHGEzSamxFJ0P3Azc+E4QAV6Dhr0P4S/MsMzCPpn0ABJrbj7v7AhU3DTobKiuD1okwn6Z3qFqnU7dPySRPZoVYiHnt5mYBqdRcZ/3ijEekUx+UTDaDrrcIZFybcpHUNaOsQA8gb040L/CViwJO9J8T0rdSF4WI7Rt4o8BlHjXsF6x5KyApnlWDnIiBCUnjsC2HYvWBhOQ0vAJsLpVDb5TUVLXX8WMDIHvPoz2wLatgpuJo702qm6ybFAYM3FiBEHdm2IM9XuFnWeua9yAOQa9akqN45W+NWfXdIVb0G7Np9qJRqhDoBtC/GjhYf84q8I7DFKahKIgPKPLwjYiP4iU7Ovd5uclBcBH4yOnuHS1BdGksi1fmPxHI5ldVO7o4paL2/TpqJHEu9OlwZaXpjziV8zchqYeydMIyCk9+j48Vffql6P53ohUzotpaDrEQg4tnXiqWGcIv0PPY9pNAIgtXY3Zeu9A7hRKzgLqRugUQbZO8OW0VcKMACBAvGPLzYmKWI4FWJLKxfeL5s1Xj2zMxX+/c+gI7Or2V56GU36XSY5M09N3cVmIeC3ijgqAZroxHK1G8AqbLtP6tuA58Htyo5vTtuLqM3KE1uW3ZPKu0Cma3ktUHrDvtbGce8ET2sIMfr1XpbfM2/le+OpEVarQpEQTXH5EynPdu4Hs/SzR1LG+6roAJ3GAGd7YwWU5POf33yAPbwrp15KntvPP2wTJqmm8NfrJLoy16sRM+l4RayMt8pYyVoZyIjcvgmJQMTAn4IUXIfaIP91O7UaSnN97vxyEAahkfRoekhQ5vPRqZn/zn+ViEq4REYmwyRcykp5GFPnAJyNnyPiRny63a0Cz54rTRp6SbHf1zA8nSxU14QsctyjpiRodfXdoGuqVg/JDCrl98ir2+s7xTog/kCkdFIit4+2A7Skab0+z+eJJAvQkCUDLcPhdoNWJMrzc7Qz1RYt8NhjqR2L6gqg92GiFv1TnzEBkmpvV7seqpIVwkqZ5JJhWPZRxACXhaA6hxWMR/EZj2i8tAFwf7222P3DQXFTFoaBErTNpw/gge59EGdYaxtjATivpo++HCvvFXDyneu62sx9+NDAH9+aVamYuCtHJRkiOPfXss3e+UfxHTkxUPE/iwpyRnLbMgh2S7+f8dF/JHokflFwvIMJjdNLSDMzXreDGzhjlrotX0OQnbOdyC9AzBShnqjgwKzSvk5VaKoy4PJofmS9myhtgjTCzALpm0oVlVp4QDPsyuqFT0lRm10L0xjZm4izlXjr/zCWziAhUWeM7OC1kqXZLcRyU+R2H0EmMDwkjPXmG28OE+tauMwlKqCbaGZXPzmDYjtNVWRJ5Km+hoOHJfxEjdhZg1DgumVju5RSTrw9Pr3105CjtFXGFeyQFeJOQ01s3lPVv5yctr27qw6NfDoy7OUpaKY9Lk2fKhYeHaw902hJ+cRxwwX9xcUvNgFmZhOGh3LGgyVSVZQWBM1Qt0CxeA5uVMWx+TuxLQX0CPd2Kn8ba0t7ftFyqASgO3VY5+u/Hka0VNq8nDkOcsKduALRf9qy3BbGuwLuXVvNtvpu8NdULiA==|1944

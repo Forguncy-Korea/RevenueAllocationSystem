@@ -1,0 +1,72 @@
+{
+  "Name": "V_KR_MonthlyTrend",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SortNo",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "MonthLabel",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Sales2023",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Sales2024",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Sales2025",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Target",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Actual",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_MonthlyTrend",
+    "SourceViewName": "fgce01db4b563584b469ed175b37e4",
+    "CreateViewSql": "WITH mo(M, SortNo, MonthLabel) AS (\r\n  VALUES (4,1,'Apr'),(5,2,'May'),(6,3,'Jun'),(7,4,'Jul'),(8,5,'Aug'),(9,6,'Sep'),\r\n         (10,7,'Oct'),(11,8,'Nov'),(12,9,'Dec'),(1,10,'Jan'),(2,11,'Feb'),(3,12,'Mar')\r\n),\r\nsys AS (\r\n  SELECT \"FY\", CAST(SUBSTR(\"YM\", 6, 2) AS INTEGER) AS M, SUM(\"Sales\") AS Amt\r\n  FROM \"V_KR_StockFlow\"\r\n  WHERE \"YM\" <= STRFTIME('%Y-%m', 'now', 'localtime', 'start of month', '-1 month')\r\n  GROUP BY \"FY\", CAST(SUBSTR(\"YM\", 6, 2) AS INTEGER)\r\n),\r\ns AS (\r\n  SELECT \"FY\", M, Amt FROM sys\r\n  UNION ALL\r\n  SELECT CAST(h.\"FiscalYear\" AS INTEGER), CAST(h.\"Month\" AS INTEGER), h.\"Amount\"\r\n  FROM \"T_KR_HistMonthly\" h\r\n  WHERE CAST(h.\"FiscalYear\" AS INTEGER) NOT IN (SELECT \"FY\" FROM sys WHERE Amt <> 0)\r\n),\r\nt AS (\r\n  SELECT \"FY\", CAST(SUBSTR(\"YM\", 6, 2) AS INTEGER) AS M, SUM(\"Amount\") AS Amt\r\n  FROM \"V_KR_TargetLong\"\r\n  WHERE \"Measure\" = 'BILLING'\r\n  GROUP BY \"FY\", CAST(SUBSTR(\"YM\", 6, 2) AS INTEGER)\r\n)\r\nSELECT 2026 AS \"FY\", mo.SortNo AS \"SortNo\", mo.MonthLabel AS \"MonthLabel\",\r\n  ROUND((SELECT SUM(Amt) FROM s WHERE s.\"FY\" = 2023 AND s.M = mo.M) / 1000.0) AS \"Sales2023\",\r\n  ROUND((SELECT SUM(Amt) FROM s WHERE s.\"FY\" = 2024 AND s.M = mo.M) / 1000.0) AS \"Sales2024\",\r\n  ROUND((SELECT SUM(Amt) FROM s WHERE s.\"FY\" = 2025 AND s.M = mo.M) / 1000.0) AS \"Sales2025\",\r\n  ROUND((SELECT SUM(Amt) FROM t WHERE t.\"FY\" = 2026 AND t.M = mo.M) / 1000.0) AS \"Target\",\r\n  ROUND((SELECT SUM(Amt) FROM s WHERE s.\"FY\" = 2026 AND s.M = mo.M) / 1000.0) AS \"Actual\"\r\nFROM mo"
+  },
+  "Indexes": []
+}

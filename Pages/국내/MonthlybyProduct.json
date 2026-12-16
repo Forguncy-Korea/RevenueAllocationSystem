@@ -1,0 +1,1324 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "1": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 25.0
+        }
+      },
+      "2": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 30.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "5": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 29.0
+        }
+      },
+      "6": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 27.0
+        }
+      },
+      "7": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "8": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "9": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "10": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "11": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "12": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "13": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "14": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "15": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "16": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "17": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "19": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "20": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "21": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "22": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "23": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      }
+    },
+    "Count": 36
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "1": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "2": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 27.0
+        }
+      },
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "5": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "6": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "7": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "8": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "9": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "10": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "11": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "12": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "13": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "14": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "15": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "16": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 16.0
+        }
+      },
+      "17": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "19": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "20": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "21": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "22": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "23": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "24": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "25": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "26": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "27": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "28": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "29": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "31": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "32": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "33": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "34": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "35": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "36": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "37": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "38": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "39": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "40": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "41": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "42": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "43": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "44": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "45": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "46": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "47": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "48": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "49": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "50": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "51": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "52": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "53": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "54": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "55": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "56": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "57": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      },
+      "58": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 38.0
+        }
+      },
+      "59": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 81.0
+        }
+      },
+      "60": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "61": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "62": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      }
+    },
+    "Count": 63,
+    "DefaultSize": 32.0
+  },
+  "Values": {
+    "1,1": "월별 제품별 합계",
+    "3,1": "회계연도",
+    "3,10": "부문",
+    "3,16": "Excel 다운로드",
+    "5,1": "부문",
+    "5,3": "보고제품군",
+    "5,7": "4월",
+    "5,10": "4월",
+    "5,13": "5월",
+    "5,15": "5월",
+    "5,18": "6월",
+    "5,20": "6월",
+    "5,22": "7월",
+    "5,24": "7월",
+    "5,26": "8월",
+    "5,28": "8월",
+    "5,30": "9월",
+    "5,32": "9월",
+    "5,34": "10월",
+    "5,36": "10월",
+    "5,38": "11월",
+    "5,40": "11월",
+    "5,42": "12월",
+    "5,44": "12월",
+    "5,46": "1월",
+    "5,48": "1월",
+    "5,50": "2월",
+    "5,52": "2월",
+    "5,54": "3월",
+    "5,56": "3월"
+  },
+  "Formulas": {
+    "18,26": "SUM(AA7)",
+    "18,38": "SUM(AM7)",
+    "18,42": "SUM(AQ7)",
+    "18,46": "SUM(AU7)",
+    "18,50": "SUM(AY7)",
+    "18,54": "SUM(BC7)",
+    "18,58": "SUM(BG7)",
+    "18,13": "SUM(N7)",
+    "18,7": "SUM(H7)",
+    "18,18": "SUM(S7)",
+    "18,22": "SUM(W7)",
+    "18,30": "SUM(AE7)",
+    "18,34": "SUM(AI7)"
+  },
+  "AttachInfos": {
+    "3,5": {
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+        "IsBounding": true,
+        "DataSource": "M_Period",
+        "ValueColumnBindingInfo": {
+          "TableName": "M_Period",
+          "ColumnName": "FiscalYear",
+          "GUID": "cac49c0b-7019-4fbe-bf2c-ae153552d8bd"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "M_Period",
+          "ColumnName": "FiscalYear",
+          "GUID": "3bb679d3-b45d-42bf-928d-9d11090e80d3"
+        },
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_ProductMonthly",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+              "SubConditions": [
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_ProductMonthly",
+                    "ColumnName": "FY",
+                    "GUID": "00f7c1af-7fbe-4a4b-a95e-49eed7f31d7e"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=MonthlybyProduct!F4"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_ProductMonthly",
+                    "ColumnName": "Division",
+                    "GUID": "2c1f2736-c7af-4c9a-8bca-c9c5ea227635"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=MonthlybyProduct!M4"
+                  }
+                }
+              ]
+            },
+            "ID": "cff764bd21e544daa9f56cb9d56438da",
+            "BreakpointIdentity": "f506a521-9ddd-4aed-8c06-14f5382c40db"
+          }
+        ],
+        "CellDefaultValue": {
+          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+          "SerializeProperty": "=YEAR(TODAY())-IF(MONTH(TODAY())<4,1,0)"
+        }
+      }
+    },
+    "3,12": {
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+        "IsBounding": true,
+        "DataSource": "M_KR_ProductMap",
+        "ValueColumnBindingInfo": {
+          "TableName": "M_KR_ProductMap",
+          "ColumnName": "Division",
+          "GUID": "57392b37-e9b1-4f38-9252-86a27b59b0a7"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "M_KR_ProductMap",
+          "ColumnName": "Division",
+          "GUID": "ff572cb0-4981-4619-b24b-730c5c2e79d5"
+        },
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_ProductMonthly",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+              "SubConditions": [
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_ProductMonthly",
+                    "ColumnName": "FY",
+                    "GUID": "34addbe6-bca9-4a93-a8be-07e606c9e41d"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=MonthlybyProduct!F4"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_ProductMonthly",
+                    "ColumnName": "Division",
+                    "GUID": "21f29f32-4790-4e7b-8c87-524eff35500e"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=MonthlybyProduct!M4"
+                  }
+                }
+              ]
+            },
+            "ID": "39a85361b6a941c48aeb0ed784173a92",
+            "BreakpointIdentity": "9f407b4a-3df4-4fff-ac4d-5daf30985c0f"
+          }
+        ],
+        "AddNullItemWhenBinding": true,
+        "NoneItemText": "전체"
+      }
+    },
+    "3,16": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.ExportListViewToExcelCommand, ServerDesignerCommon",
+            "BreakpointIdentity": "64f1db1e-40b3-41bd-9fe8-a2949cfd8b70",
+            "ListViewName": "월별제품별합계",
+            "NewOtherName": "",
+            "IsOnlyExportValue": false
+          }
+        ],
+        "Text": "Excel 다운로드",
+        "TemplateKey": "_RS_Success3"
+      }
+    },
+    "5,1": {
+      "ListViewInfo": {
+        "Name": "월별제품별합계",
+        "TableName": "V_KR_ProductMonthly",
+        "RowIndex": 5,
+        "ColumnIndex": 1,
+        "RowCount": 13,
+        "ColumnCount": 59,
+        "TopCondition": null,
+        "ListViewStyleName": "_RS_NewFashionListStyle2",
+        "ShowColumnHeaderInDesigner": true,
+        "ShowEditStatusIcon": true,
+        "UseSimpleBar": true,
+        "ColumnOperation": 2
+      }
+    },
+    "6,1": {
+      "NameUsedInJavaScript": "Division",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "Division",
+        "GUID": "d301c7cd-7033-4f40-87ce-0d83d2c94c51"
+      }
+    },
+    "6,3": {
+      "NameUsedInJavaScript": "ReportFamily",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "ReportFamily",
+        "GUID": "aa45fa3d-ee00-4f81-9922-b1dc6607b659"
+      }
+    },
+    "6,7": {
+      "NameUsedInJavaScript": "_M04",
+      "TotalRowSetting": {},
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M04",
+        "GUID": "e70d3554-7155-4f26-88d0-398c2343dac1"
+      }
+    },
+    "6,13": {
+      "NameUsedInJavaScript": "_M05",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M05",
+        "GUID": "c00f9e36-9a00-4d96-81c0-1dcb74784a53"
+      }
+    },
+    "6,18": {
+      "NameUsedInJavaScript": "_M06",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M06",
+        "GUID": "effd18d9-a295-462c-be2f-b10851493a1e"
+      }
+    },
+    "6,22": {
+      "NameUsedInJavaScript": "_M07",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M07",
+        "GUID": "9bdc87b9-27ac-465d-9713-2456071335d6"
+      }
+    },
+    "6,26": {
+      "NameUsedInJavaScript": "_M08",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M08",
+        "GUID": "e805588d-deed-44db-973c-df3315f7dca9"
+      }
+    },
+    "6,30": {
+      "NameUsedInJavaScript": "_M09",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M09",
+        "GUID": "0ce27634-35dc-4456-a357-8fe417c65b5e"
+      }
+    },
+    "6,34": {
+      "NameUsedInJavaScript": "_M10",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M10",
+        "GUID": "2abcc15a-22b7-45e6-99f4-a50ce30e4048"
+      }
+    },
+    "6,38": {
+      "NameUsedInJavaScript": "_M11",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M11",
+        "GUID": "8874bc73-49b4-41fd-9565-83c687d1a70c"
+      }
+    },
+    "6,42": {
+      "NameUsedInJavaScript": "_M12",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M12",
+        "GUID": "ebd8e7c6-1ce2-4ad8-8676-8a287297f018"
+      }
+    },
+    "6,46": {
+      "NameUsedInJavaScript": "_M01",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M01",
+        "GUID": "60407aa2-d2ab-4cfb-ba20-e66390d8dbae"
+      }
+    },
+    "6,50": {
+      "NameUsedInJavaScript": "_M02",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M02",
+        "GUID": "161f2b45-81fa-4eb6-bbd4-a3ab0bd191dc"
+      }
+    },
+    "6,54": {
+      "NameUsedInJavaScript": "_M03",
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "M03",
+        "GUID": "0cbdcc90-d971-4347-a4ad-b97c3664b32a"
+      }
+    },
+    "6,58": {
+      "BindingInfo": {
+        "TableName": "V_KR_ProductMonthly",
+        "ColumnName": "Total",
+        "GUID": "dc4ac541-5c8a-4afd-8f1b-62c7a77dcab6"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontSize": 18.666666666666664,
+        "FontWeight": 0
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "Formatter": 2
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "Formatter": 3,
+        "HorizontalAlignment": 4
+      },
+      {
+        "Formatter": 3,
+        "HorizontalAlignment": 4
+      },
+      {
+        "Background": 5
+      },
+      {
+        "Background": 5,
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "Formatter": 3,
+        "HorizontalAlignment": 4
+      },
+      {
+        "Background": 5,
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "Formatter": 6
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Bold",
+        "Body",
+        "[AUTO]General",
+        " ₩#,##0_);[Red] ₩(#,##0)",
+        "Right",
+        "Background 1 -5",
+        "#,##0"
+      ]
+    },
+    "CellStyles": {
+      "1,1": 0,
+      "3,10": 1,
+      "3,12": 2,
+      "3,15": 2,
+      "3,16": 1,
+      "6,3": 2,
+      "6,4": 2,
+      "6,5": 2,
+      "6,6": 2,
+      "6,7": 3,
+      "6,8": 2,
+      "6,9": 2,
+      "6,10": 2,
+      "6,11": 2,
+      "6,12": 2,
+      "6,13": 3,
+      "6,14": 2,
+      "6,15": 2,
+      "6,16": 2,
+      "6,17": 2,
+      "6,18": 3,
+      "6,19": 2,
+      "6,20": 2,
+      "6,21": 2,
+      "6,22": 3,
+      "6,23": 2,
+      "6,24": 2,
+      "6,25": 2,
+      "6,26": 3,
+      "6,27": 2,
+      "6,28": 2,
+      "6,29": 2,
+      "6,30": 3,
+      "6,31": 2,
+      "6,32": 2,
+      "6,33": 2,
+      "6,34": 3,
+      "6,35": 2,
+      "6,36": 2,
+      "6,37": 2,
+      "6,38": 3,
+      "6,39": 2,
+      "6,40": 2,
+      "6,41": 2,
+      "6,42": 3,
+      "6,43": 2,
+      "6,44": 2,
+      "6,45": 2,
+      "6,46": 3,
+      "6,47": 2,
+      "6,48": 2,
+      "6,49": 2,
+      "6,50": 3,
+      "6,51": 2,
+      "6,52": 2,
+      "6,53": 2,
+      "6,54": 3,
+      "6,55": 2,
+      "6,56": 2,
+      "6,57": 2,
+      "6,58": 4,
+      "18,1": 5,
+      "18,2": 5,
+      "18,3": 5,
+      "18,4": 5,
+      "18,5": 5,
+      "18,6": 5,
+      "18,7": 6,
+      "18,8": 2,
+      "18,10": 2,
+      "18,11": 2,
+      "18,12": 7,
+      "18,13": 6,
+      "18,14": 2,
+      "18,15": 2,
+      "18,17": 2,
+      "18,18": 6,
+      "18,19": 2,
+      "18,20": 2,
+      "18,21": 2,
+      "18,22": 6,
+      "18,23": 2,
+      "18,24": 2,
+      "18,25": 2,
+      "18,26": 6,
+      "18,27": 2,
+      "18,28": 2,
+      "18,29": 2,
+      "18,30": 6,
+      "18,31": 2,
+      "18,32": 2,
+      "18,33": 2,
+      "18,34": 6,
+      "18,35": 2,
+      "18,36": 2,
+      "18,37": 2,
+      "18,38": 6,
+      "18,39": 2,
+      "18,40": 2,
+      "18,41": 2,
+      "18,42": 6,
+      "18,43": 2,
+      "18,44": 2,
+      "18,45": 2,
+      "18,46": 6,
+      "18,47": 2,
+      "18,48": 2,
+      "18,49": 2,
+      "18,50": 6,
+      "18,51": 2,
+      "18,52": 2,
+      "18,53": 2,
+      "18,54": 6,
+      "18,55": 2,
+      "18,56": 2,
+      "18,57": 2,
+      "18,58": 6,
+      "18,60": 2,
+      "18,61": 2
+    },
+    "SheetStyle": {
+      "FontFamily": 1,
+      "FontSize": -999.0
+    }
+  },
+  "Spans": [
+    "5,1,1,2",
+    "6,1,1,2",
+    "6,3,1,4",
+    "5,3,1,4",
+    "6,7,1,6",
+    "6,13,1,5",
+    "6,18,1,4",
+    "6,22,1,4",
+    "6,26,1,4",
+    "6,30,1,4",
+    "6,34,1,4",
+    "6,38,1,4",
+    "6,42,1,4",
+    "6,46,1,4",
+    "6,50,1,4",
+    "6,54,1,4",
+    "5,13,1,5",
+    "5,18,1,4",
+    "5,22,1,4",
+    "5,26,1,4",
+    "5,30,1,4",
+    "5,34,1,4",
+    "5,38,1,4",
+    "5,42,1,4",
+    "5,46,1,4",
+    "5,50,1,4",
+    "5,54,1,4",
+    "5,7,1,6",
+    "6,58,1,2",
+    "5,58,1,2",
+    "18,7,1,6",
+    "18,13,1,5",
+    "18,18,1,4",
+    "18,22,1,4",
+    "18,26,1,4",
+    "18,30,1,4",
+    "18,34,1,4",
+    "18,38,1,4",
+    "18,42,1,4",
+    "18,46,1,4",
+    "18,50,1,4",
+    "18,54,1,4",
+    "18,58,1,2",
+    "3,5,1,4",
+    "3,12,1,3",
+    "3,16,1,4",
+    "7,1,11,59"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "MasterPageName": "masterpage",
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [
+      {
+        "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+        "TargetTableName": "V_KR_ProductMonthly",
+        "SqlCondition": {
+          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+          "ColumnBindingInfo": {
+            "TableName": "V_KR_ProductMonthly",
+            "ColumnName": "FY",
+            "GUID": "6f444fae-b35b-4c89-a12e-c455d4301664"
+          },
+          "Value": {
+            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+            "SerializeProperty": "=MonthlybyProduct!F4"
+          }
+        },
+        "ID": "b67b1fbb7ba640d39f2846d70a5a3224",
+        "BreakpointIdentity": "c2445bdf-00fd-4597-92e9-d5034e795672"
+      }
+    ]
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "Charts": [
+    {
+      "ChartType": 1,
+      "DataOrientation": 1,
+      "Tag": {
+        "$type": "Forguncy.Model.ChartDataMapping, ServerDesignerCommon",
+        "DataSeriesMapping": [
+          {
+            "ListViewColumnFormula": "Total"
+          }
+        ],
+        "ItemsMapping": {
+          "ListViewColumnFormula": "ReportFamily"
+        },
+        "IsDataSourceEnabled": true,
+        "DataSource": {
+          "$type": "ServerDesignerCommon.Model.BindingDataSourceModel, ServerDesignerCommon",
+          "TableName": "V_KR_ProductMonthly",
+          "BindingInfos": [
+            {
+              "GUID": "ee9ad014-7388-40d4-a3d9-5c7e2cc8f2ec",
+              "BindingInfo": {
+                "TableName": "V_KR_ProductMonthly",
+                "ColumnName": "ReportFamily",
+                "GUID": "33208ca0-f3a1-4290-bea7-3fc5d7ccfac8"
+              },
+              "ColumnName": "ReportFamily"
+            },
+            {
+              "GUID": "5b770a0d-a4de-4d5c-aa63-d7c104074930",
+              "BindingInfo": {
+                "TableName": "V_KR_ProductMonthly",
+                "ColumnName": "Total",
+                "GUID": "0c801aa7-15ce-47ba-9835-6c0c16a3dd1a"
+              },
+              "ColumnName": "Total"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_ProductMonthly",
+              "ColumnName": "FY",
+              "GUID": "23a1ea20-c2ac-494d-a15d-27df466ac856"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=MonthlybyProduct!F4"
+            }
+          },
+          "AutoReloadSetting": {},
+          "IsListviewDataSource": true,
+          "CustomColumns": [
+            "ReportFamily",
+            "Total"
+          ]
+        },
+        "DataSourceListviewName": "b4948b67-17d3-4216-bafb-02257845e0c5"
+      },
+      "DisplayEmptyCellsAs": 1,
+      "DisplayHidden": true,
+      "ChartColorPalette": {
+        "RepeatAlgorithmTint": [
+          0.0,
+          -40.0,
+          20.0,
+          -20.0,
+          40.0,
+          -50.0,
+          30.0,
+          -30.0,
+          50.0
+        ],
+        "ColorList": [
+          "Accent 1",
+          "Accent 2",
+          "Accent 3",
+          "Accent 4",
+          "Accent 5",
+          "Accent 6"
+        ]
+      },
+      "XAxises": [
+        {
+          "Items": [
+            -658531.0,
+            99341469.0,
+            199341469.0,
+            299341469.0,
+            399341469.0,
+            499341469.0,
+            599341469.0,
+            699341469.0,
+            799341469.0
+          ],
+          "DisplayUnit": 1.0,
+          "MajorTickPosition": 0,
+          "LabelFormatter": "#,##0",
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "transparent",
+            "FontFamily": "Body",
+            "FontSize": 12.0,
+            "FontStretch": "Normal",
+            "FontStyle": "Normal",
+            "FontWeight": "Normal",
+            "Foreground": "Text 1 35",
+            "StrokeDashType": 0,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.0
+          }
+        }
+      ],
+      "YAxises": [
+        {
+          "Orientation": 1,
+          "Items": [
+            "AR.NET",
+            "ARJS",
+            "C1",
+            "DataViewsJS",
+            "Discount",
+            "DocSol",
+            "SP.NET",
+            "SPCOM",
+            "SPJS",
+            "Wijmo",
+            "Forguncy",
+            "AR.NET",
+            "ARJS",
+            "C1",
+            "DocSol",
+            "SP.NET",
+            "SPCOM",
+            "SPJS",
+            "Wijmo",
+            "Forguncy"
+          ],
+          "UseCustomItems": true,
+          "MajorTickPosition": 0,
+          "LabelFormatter": "#,##0",
+          "ShowMajorGridlines": false,
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "transparent",
+            "FontFamily": "Body",
+            "FontSize": 12.0,
+            "FontStretch": "Normal",
+            "FontStyle": "Normal",
+            "FontWeight": "Normal",
+            "Foreground": "Text 1 35",
+            "StrokeDashType": 8,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.8
+          }
+        },
+        {
+          "Visible": false,
+          "Orientation": 1,
+          "AxisPosition": 1,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false
+        }
+      ],
+      "DataSeries": [
+        {
+          "ChartType": 1,
+          "Values": [
+            58714000.0,
+            75932100.0,
+            150678000.0,
+            3200000.0,
+            -658530.0,
+            39018000.0,
+            348590728.0,
+            15942000.0,
+            727691319.0,
+            286996000.0,
+            115248000.0,
+            112786000.0,
+            78176996.0,
+            143448000.0,
+            42735500.0,
+            392611000.0,
+            19350000.0,
+            790627750.0,
+            214053531.0,
+            144344632.0
+          ],
+          "Name": "Total",
+          "DataLabelSettings": {
+            "ShowBubbleSize": false,
+            "ShowCategoryName": false,
+            "ShowPercent": false,
+            "ShowSeriesName": false,
+            "ShowValue": false
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStretch": "Normal",
+              "FontStyle": "Normal",
+              "FontWeight": "Normal",
+              "Foreground": "Text 1 35",
+              "Formatter": " ₩#,##0_);[Red] ₩(#,##0)",
+              "StrokeDashType": 8,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "ConditionalFormatCollection": {
+            "Rules": [
+              {
+                "Conditions": [
+                  {
+                    "$type": "Forguncy.Model.Charts.ChartCategoryCondition, ServerDesignerCommon",
+                    "Value": "Forguncy"
+                  }
+                ],
+                "StyleInfo": {
+                  "Background": "#FF83CFA5",
+                  "EnableStroke": true,
+                  "Stroke": "black",
+                  "MarkerSize": "7,7"
+                }
+              },
+              {
+                "Conditions": [
+                  {
+                    "$type": "Forguncy.Model.Charts.ChartCategoryCondition, ServerDesignerCommon",
+                    "CompareType": 1,
+                    "Value": "Forguncy"
+                  }
+                ],
+                "StyleInfo": {
+                  "Background": "#FF9EB4F5",
+                  "EnableStroke": true,
+                  "Stroke": "black",
+                  "MarkerSize": "7,7"
+                }
+              }
+            ]
+          },
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Accent 1",
+            "StrokeDashType": 8,
+            "Stroke": "Accent 1",
+            "StrokeThickness": 0.0
+          }
+        }
+      ],
+      "PlotArea": {
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent"
+        }
+      },
+      "StyleInfo": {
+        "Fill": "Background 1",
+        "Foreground": "Text 1 35",
+        "StrokeDashType": 8,
+        "Stroke": "Background 1 -15",
+        "StrokeThickness": 0.0
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Name": "Chart1",
+      "Location": "19.800000000000068,415",
+      "Size": "1760,307"
+    }
+  ]
+}//em0HCgNZVLOF0y8PP3iL1JjmDTJwGy/wNPXQHCYFNRjdRO1+vHK3kPe/3OfDhAYUcAehxYUbro14qZKIVJKVc35R43KPmHXiQlIO5TQLJPzB5Hwm/fipVKpbKfXcDY/PStjy0uN9kBVCoJjn9NAXaFC4Q48UAAby6ZLQUVY981odWZ1FOPWyv1vrdAZRNwQFeOOcflpVWT+4j1wtGmMVfIle54sPh4dZv8sESlsul83w1epD6vLwdKLUYF+y8MMP1ukrW+/NcjhYkTNUDih67q7C6057bpxrv9iy8hiK9zZnT53/m3MHQJfNeGl6g6Ku3NQlmG6gfRLEQolsyUVgxlJyJLz1cadm+g9i7RWMhoWf3Rp6ty9tnZ+6lWxeUSqnowg9naeV8tDisgwbkV2u6njGxTYv6lzqvS4ybAGue9IHUt32BLx7xhAYvuLQtuPETpSBIe3FeIDrIgo/pjuDjrStiFfd+T0S/cq5ZCk3bIkvyn5o/5Qv4+6cFvW5N1qNgDcnon1w2OMdDN6T4qAWwUAjqnFrziVGjJb90e8MH4+68WFCjWo5K9yBLMC3nHVdEmxgj00oOqZ8HBPSuzBX/Dux1SeuZ77RcwN+xLNscWp+zJltVUHWDydQWOJn2IZ4M12JCNdAOaOd4a6a5fwazpuow4HoItkaoDFuIa9O4MTW2NZvVQ3kn+xzIOKR5NqkOlhH4c9c56PS/L4H7LSsUz2dbW8Pfu3TEfTORe2QdiJaPs1dNMc+r9mr8R0YKaJprl/rttDr3aaCETfXxrQAYqtVWInCvDwd49Pa76n/OZP147LTmPcCSSy7MYO9MoOBDCsYWdAmhZYbTNZqf7rvAhwprPFmqWumIfiQA2mYU1EEoW5/bj0X+lY52Y5NbqUn6SaIduaa9DQuUe6QLTX1K/bu/YSNFkEhJDvUGY9AE3SkSADqLo4okmk0gzU1ao5E+Ki6hsdSzXaYMWCq7XDgy6eCFPkSP2wSpj4V8UrQwYXPd8DdhkWuOvVQ4rmFMBOekows8oAQuLaL3th8nmliaWTTyyIVav/1QN6JU0WsxteeQIATsTMutN3DXhJeSM2CJtxVf5brj2LIPmHxGyxA1Y8YcKqXW6DcNvT5L2t4GvOCAMP9w6sdWrgwz1XRffL5ZTuOimKegiExsD0rGHXRxfotzMbrPaFmYFBQksA3DSCOsiJSO6KBhKW5bE1MbrnrH1miOEeWsc4Imfzg8ClWwBMFFeLJ7PgA16VXMFHfVLulKua+QLqMxk5ORZehK9xpbUsHlmXDeSDAnjyUK+6jYJSqNdNknCNvhfbFr7cJeuhu1Q0qKNszq5E+atknDhIcqhCCPHDkjJs700NfMgMVCTNOgE9KcCRs61aWYiV52e5D1Rfo1QJ15F2losX1a1EvNSFqIWl3RXWaOoHZqcM4dRybyzxmzpkhRV3PtUd5QQqJY4L3JDwWNvuTBFwjK1QPI/twmgjl6tv0qNjtxz1hr32k1kPcRQ6uyRvBLWlchfHnuUkBkuB4/1ZcB94uuYrv1l3+/+OvnFK0l5juAH/dD7mEagbri9Yyp6Xv/1PjS9OtLAo32psR5cBBoZ0fPfRtitQc0Fi4xEKXDjtMlMOIEGEwYzzOqdkYjSUkJwRWa0rM0uO3Ga81DSqH2YBYX1UL2EZHAxrt3TZvu1aYGXuF6shknXhesWNCtXZM+lakt1BaOftn1GLe+P+86UANJxXF685aRBRA2zjHeE+mN4x27TxMy0eoJT24ySJOLHPV1zltYtcGZp0CzhMDYgBKAO8qfLr65/5x8TO8kTOmr12UOsFuZZrdjwmwKlPpvir7WcGCWJNXv1l6lGKDOMZI+NH50eKwh27nxZ5OXlKY5HJvUdhOUawLyu5UU/N/GlinuFulpjZATcZGXtKa7uea+464NsjsQd/utqCBkW6Z6+kQ8g==|1944

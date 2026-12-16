@@ -1,0 +1,169 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 19
+  },
+  "Values": {
+    "8,3": "비밀번호 이메일 재설정이 성공적으로 완료되었습니다.",
+    "11,3": "비밀번호 재설정 이메일이 귀하의 이메일 주소로 발송되었습니다. 이메일을 받으면 이메일의 링크를 클릭하십시오. 그런 다음 팝업 페이지에 새 암호를 입력하십시오. 메시지가 배달되지 않으면 관리자에게 문의하십시오.",
+    "20,3": "FGC_로그인"
+  },
+  "AttachInfos": {
+    "20,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+            "PageName": "FGC_로그인_모바일",
+            "BreakpointIdentity": "ffae2d87-5a27-45e1-a7f5-5528186307c5"
+          }
+        ],
+        "Text": "FGC_로그인",
+        "AutoExecute": true,
+        "TemplateKey": "_RS_Main1"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "Formatter": 3,
+        "HorizontalAlignment": 4,
+        "VerticalAlignment": 5
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333333333332,
+        "Foreground": 6,
+        "Formatter": 3,
+        "VerticalAlignment": 7,
+        "WordWrap": true
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "[AUTO]General",
+        "Left",
+        "Bottom",
+        "Text 1 50",
+        "Top",
+        "#FF000000"
+      ]
+    },
+    "CellStyles": {
+      "8,3": 0,
+      "11,3": 1,
+      "20,3": 2
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0,
+      "Foreground": 8
+    }
+  },
+  "Spans": [
+    "8,3,2,13",
+    "11,3,6,13",
+    "20,3,2,13"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "비밀번호 이메일 재설정이 성공적으로 완료되었습니다.",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "Name": "cd1e2a47-c776-4505-bf77-dea6447289f9.png",
+      "StyleInfo": {
+        "CornerRadius": 20.0,
+        "Fill": "#FFF6F6F8",
+        "StrokeDashType": 8,
+        "Stroke": "black",
+        "StrokeThickness": 0.0
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Location": "20,120",
+      "Size": "340,360"
+    }
+  ]
+}//RJwB0U+jJ0g+YkCBWuaemFAwqo8sPcYeF8Zq3JY73u4tlGTqksrbPztlXX50YWHwpnAyOZIdJfZspxwvZl1yB/zP0BxIs5r2chHktSGLMkoKkexdszYvg55XDnt0XAlaiRhJqoc+nf+04tFTPrMbv1yV0vveQ8hm4C+/y1A9k5ZTbGEqH4lkMaTNqsEPWarh8RVDxfltC6sQyyp1gOqA8ZCQyaI2g9jhiZ3wbzL0o5Zyjo9+Woa9hUjKzc1bVa5fFHXyz42erTgZv0GNdUwZc9z0JEUpH5i5ZCq32kT+zFJrVhcuKlFR9jmgrxsDormCSiBoTHlfh1zaR1DW972TWEqaHW0vvL3fZvccVvKwLsuXxLGyg1t4m6Amtm+slRNYJ7vKZ5AkEJjYvadM9QfmmVMaM2XKU/hy52imLczrSkeKPbqbtL3qAfLxDejqYgt+40nT1dwjR4OydUqGI8ThM9Ojow9A8rA6dfshELoOqU7zUrtP5BQzM98r4+mTeY/lbz4Cqr4Lu9/aUNKRp2nZwmtrHS3NbjDoFOp/3MgZByuq0gd1a76GYywt9turr8qMew7FGMU20gvlpe6TZlSSJtYl1Y1w/mvzXyJHb8hjIufHVH94aaagM+ImvUayBPUwQMPzFZoyzQ8O/G41z2G2uY12s8Pyxbr40mGuFcUnqWEf4yWC1h+XOhlN/lzhb+/X3DDWNismsDj4iYbVvtyDR/3orzcl29/U14R+yyGDJWcaIQGtE/P4uXqYgsND2icZkcsKoNWovNegReVDJSra2poVTOio8dw5XGIG0NFOLAOFAkEw6RALvo2GUMQ/1rZ/wi2ChNarLCTFdXbQKQXn6Dw6YykbYB2z8LdY9lGlBAvoY3KEIfyYJprQ85S1QwhaORal75riN8+8z5GE3NK+qDH/LoZOARJ5gGEhb/ltp0qKoa2QRrEW89l6/Z4YIkD7HRVeFOxWKuQH6tk0LFWDpFfn3GXDcq1ZD1YxgtpY1L6ZTwsgPxuFttH8hZjNE4fKQ88dFK3xb1x49D5ZnmasjzSQmSz7BEBCnhMJSaq+OSh5ayA7uqdz8z/gA3FP/cReu1GlnhyCXSnH9doVDYjENhX02QPflT26NRk4mjsII5f4war43f9Rc9UUnLmEz2d1iE97afWK+1Uj0V//RfwxpK5boLjRtHuHYipJ7+bJTwo1szjjr1SCAGxrpr4/03cOGCvMWzBqhfhjveQlvgT1Gfru1Yw1061E+CM/n4GpFEGQNoFB+XGhRwiMwCp9eeDxAMhPDy6Nhi1Ztvej4P4ggx8gZha9idg71fJCs3LMqwQQuHxQuVkIusXtxk+8Qq3Q3WytMyv1zuMdN5IAayqQl0JCAnHBTNviJORWOeqwzoDOdU7YrrXEQddhdD+YJezvERyd+kviQFs/OV+O7mU2WfLrTpWiqSEjyUgElSACu/4hMCo75LQyhEGwFpaeIep5eVS8nh391c4masD8vMNhnVddAB7WInQZZZUaXM3bTtS947a6E8MY7wsiH0dqlUXL6PXHj9wYmIrxWNNbNcdKN7+VkeBvdgYqsmiEdBt806I0OUAO3Bh6IfrIZPvq1VY/BXqIOw03kGjclQvt6slhA2SCi7zxVDErsA/LShO2AKwo0f/WNLuy96g/fqwGQxkgcjT3MjzB/1p/mhfjsgsBAny2HsyrKO1nZ988nbdTck5COwWvnD2wMw6q3NZuydrtiMdEzKJTQFcx3p+Ml8CMcN1EzoF2Y/CSooCtrBXcJvAh14Cj3YlthjFRfWnYJ/6pQJeb/wtoP4SioW0w2gBKFUcBMEikhSXJVWxJoy9ZbNmWDwA5/JS9GWL46TjYJiTYXTwDXcIiA7xAtB/PXznXT2/FutbzfMAjV1n8Ay6z5hMxNGqxopP9l5QKZJljwXwNVhgeNUizK8PRZWR0alDn0g==|1944

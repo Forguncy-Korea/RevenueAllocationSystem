@@ -1,0 +1,126 @@
+{
+  "Name": "V_KR_ProductMonthly",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "Division",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "ReportFamily",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M04",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M05",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M06",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M07",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M08",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M09",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M10",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M11",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M12",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M01",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M02",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "M03",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Total",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_ProductMonthly",
+    "SourceViewName": "fgc4508235c5d9141049bfb9fb3d83",
+    "CreateViewSql": "WITH r AS (\r\n    SELECT v.\"Division\",\r\n           COALESCE(NULLIF(v.\"ReportFamily\", ''), v.\"ProductFamily\") AS RF,\r\n           v.\"AmountKRW\" AS amt,\r\n           CAST(STRFTIME('%Y', v.\"RecogMonth\") AS INTEGER)\r\n             - CASE WHEN CAST(STRFTIME('%m', v.\"RecogMonth\") AS INTEGER) < 4 THEN 1 ELSE 0 END AS fy,\r\n           (CAST(STRFTIME('%m', v.\"RecogMonth\") AS INTEGER) + 8) % 12 + 1 AS fm\r\n    FROM \"V_KR_RevSchedule\" v\r\n    WHERE v.\"Division\" IN ('DS', 'ES')\r\n)\r\nSELECT fy AS \"FY\", \"Division\", RF AS \"ReportFamily\",\r\n    SUM(CASE WHEN fm = 1  THEN amt ELSE 0 END) AS \"M04\",\r\n    SUM(CASE WHEN fm = 2  THEN amt ELSE 0 END) AS \"M05\",\r\n    SUM(CASE WHEN fm = 3  THEN amt ELSE 0 END) AS \"M06\",\r\n    SUM(CASE WHEN fm = 4  THEN amt ELSE 0 END) AS \"M07\",\r\n    SUM(CASE WHEN fm = 5  THEN amt ELSE 0 END) AS \"M08\",\r\n    SUM(CASE WHEN fm = 6  THEN amt ELSE 0 END) AS \"M09\",\r\n    SUM(CASE WHEN fm = 7  THEN amt ELSE 0 END) AS \"M10\",\r\n    SUM(CASE WHEN fm = 8  THEN amt ELSE 0 END) AS \"M11\",\r\n    SUM(CASE WHEN fm = 9  THEN amt ELSE 0 END) AS \"M12\",\r\n    SUM(CASE WHEN fm = 10 THEN amt ELSE 0 END) AS \"M01\",\r\n    SUM(CASE WHEN fm = 11 THEN amt ELSE 0 END) AS \"M02\",\r\n    SUM(CASE WHEN fm = 12 THEN amt ELSE 0 END) AS \"M03\",\r\n    SUM(amt) AS \"Total\"\r\nFROM r\r\nGROUP BY fy, \"Division\", RF\r\nORDER BY fy, \"Division\", RF"
+  },
+  "PrimaryKey": [
+    "FY"
+  ],
+  "Indexes": []
+}

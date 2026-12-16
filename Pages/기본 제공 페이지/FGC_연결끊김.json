@@ -1,0 +1,153 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "1": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 32
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "1": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "52": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 54
+  },
+  "Values": {
+    "15,16": "페이지 연결이 끊어졌습니다",
+    "18,16": "페이지의 오랜 유휴 시간으로 인해 애플리케이션 연결이 종료되었습니다. 계속 사용하려면 페이지를 새로고침하세요.",
+    "22,21": "페이지 새로고침"
+  },
+  "AttachInfos": {
+    "4,16": {
+      "CellType": {
+        "$type": "Forguncy.ImageCellType, ServerDesignerCommon",
+        "ImageSizeMode": 0,
+        "ImagePath": "fgc_built_in_page_disconnected.png"
+      }
+    },
+    "22,21": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "페이지 새로고침",
+        "TemplateKey": "_RS_Main1",
+        "ForguncyAttribute": "ReloadPage_Button"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "Underline": false,
+        "Strikethrough": false
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 34.666666666666664,
+        "Foreground": 1,
+        "HorizontalAlignment": 2,
+        "VerticalAlignment": 3,
+        "Underline": false,
+        "Strikethrough": false
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333333333332,
+        "Foreground": 4,
+        "Formatter": 5,
+        "HorizontalAlignment": 2,
+        "VerticalAlignment": 3,
+        "WordWrap": true,
+        "Underline": false,
+        "Strikethrough": false
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Text 1 25",
+        "Center",
+        "Top",
+        "Text 1 50",
+        "[AUTO]General"
+      ]
+    },
+    "CellStyles": {
+      "4,16": 0,
+      "15,16": 1,
+      "18,16": 2,
+      "22,21": 0
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0
+    }
+  },
+  "Spans": [
+    "4,16,10,22",
+    "15,16,3,22",
+    "18,16,3,22",
+    "22,21,2,12"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "MobilePageName": "FGC_연결끊김 (모바일)",
+    "Title": "연결이 끊김",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//B4OhZpVTiyrjqovZMj9iYgWtaud7i3C3zFjPnMVFV6YlU0NXE426uP3bN69h/LBT3LF/zJwol+7JSyq0O7Bu4MvzIYDY7AYXsYRifYZu1/QnQdJOoz3fwq1DuOMaeDEFH8jK1+S6zlJ/wGuMJMOL4REyXTfgTMGLLAZdY4OmC0NWmksqyvJkv5A7CGDySCbMmUqru63aXV2eMnF582LixC7fzxylsK3T6KFhu0L7NFryWfHY9at3PHltuy7lknPn88qBCepEgnUGwrWTH+k/SwBl3tOYx779AoNKReLAm30hIsCZ4gVMNLgCq2bKAGlIWZzDnQp/JsUXxYyc//vngWpvdw9QMn7V3IQ9i8kjaWrXpWltx6osMB3C3Kr3QHtUv1SDwYrTsmbdt/0PFGhzpk4bN/hnCAsU/kD8q53+Vh1Xdc8+JMYg1cQl5Hm4HlmnSIYqLsvEqDtL2io2Ex3pZwpi82f1tzpWjA2hqEOanokApWUJsknzx21mRxfJmla8+fAoE+YQDLc/0pPYE2HvhQafsSCHjw15tgvN2Cjn+IDU618O6FId40d5HJURlHuYfdhoYvaEBQ7ijMVQML52yKBeFuTxy9h+KqRPt92yLn3/nnVddeIc1aO7ewkKNH89XAZbK5JWuT4WpC9gxUoPt986CwcyjKLR3UBNBz/R5vqKhjkikwRIsICATQM9xPQwcdaVCQVZ9c5bjTAod20E3V23zXwULzRNo9knRtop93kHB0PgVrCpC0Nh1iQwyVm0wW0HaKlSWG60zoesOGmegt8RMXiHVteIGwABWTz3vnXS0cxRT7xriER6jxpl34l39G2BDuaOT3hLc9qXQjX/a1D6O0rBBNu+NX1xmCO3npglEgcbIsqn8wHFjOi93D+0F3tn/7cGIIGBSQ/B0aGqOOx35HEWxiEY3ZVWvTPLTQllLDxUMaKrSGtubtKlQY5i/93zQ/OrvDp5P4oBDi5T0ayktaQkK96ZEDdcnlzkbgTlU8PwCDx9I54yNbCj/3y3IRot4Cw+z+6Q0LfP7dmCKfOMSUhouZarppJxsI2DT88CDhBq+7H1iXxZucpBbgsr0GdAPQ39+skV1oI0an9bFFg/HInLSIQNh8d27MzhZKtw624isfLrjHAkLCWMFGvzPggFHClCAMF2Mbyn3zM/45CFhX/Px0E9kZIVc6Q0Yc3OlsoSQNiL3wnOgO08FQZePzmRdrS2qMG1cv4lMuT7FvROyWopbIQ5RcRrjOh07TagxrP1V//D5AoXh5CujXYHP2fycHwX13akEHxuHiaP1L4mjHQoCtoPWHML8/FaGL+tlFhCmc6TeHjrSCVHU7ZxVoU1xb+5xpaW6QW8wlHSVe3qgiuj4Gdgv8NjY6hZ3BPBti0WEXhESLW1CQiuks4BNYjGaKvWUjH+2Uoy8r+qj6YAUxSy5tvV/oewfgEWgbFYxzsco9xlAzRFKebm2xsz58Oir+XDMRwkRpN8C1LA719xE3VdqN3X0eBN8oiTJzvh+/sdKNrV5ra9qqwvq1zSTaHRt82MrdCAlmE/R28lzsuWEENP96nRLNypoItpJ1WDZg2smuzsqz9rJP3atW14Mw8zospxaBhFPE3nW2qGIq8GjUfgwIpzekHM1g7so0tEW675mxQOs1VtdlNnrHCO+nmK3BvVdBIc4PgfkTBzJc2hJp/iijPKVUbKG9lmlkubi4xXthrqsYzwbobEDk875YNPV6YTL9LqBsSrYxUsb554UPYKSDTANRp4Sjn4zZzfSW6r9qYahocFlnif6nRfQJrfSVIycCpAEnH8V+4QmazY61nQQh0PAu3SHBUAvc0tYh8IEMVWOx4lPrDgGMB+00PpE1VlaGsGl0LmmyBTx8iqUA9Qpn4ucenHDr5KAEzDVQCoQQ27xRlLrc0uh5SrWiO3bIEjBrLAu9jk6RGkpg==|1944

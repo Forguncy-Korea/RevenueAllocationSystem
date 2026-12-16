@@ -1,0 +1,623 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "1": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 22.0
+        }
+      },
+      "2": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 28.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "5": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 23.0
+        }
+      },
+      "6": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 23.0
+        }
+      },
+      "7": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "8": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "9": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "10": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "11": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "12": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "13": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "14": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "15": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "16": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "17": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "19": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "20": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "21": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "22": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "23": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "24": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "25": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "26": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "39": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 32.0
+        }
+      }
+    },
+    "Count": 42
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "1": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "2": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "5": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "6": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "7": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "8": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "9": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "10": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "11": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "12": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "13": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "14": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "15": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 28.0
+        }
+      },
+      "16": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "17": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "19": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 30.0
+        }
+      },
+      "20": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 26.0
+        }
+      },
+      "21": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 15.0
+        }
+      },
+      "22": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 14.0
+        }
+      },
+      "23": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 14.0
+        }
+      },
+      "24": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 14.0
+        }
+      },
+      "25": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 18.0
+        }
+      },
+      "26": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 28.0
+        }
+      },
+      "27": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "28": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 28.0
+        }
+      },
+      "29": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 57.0
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 13.0
+        }
+      },
+      "31": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "32": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 26.0
+        }
+      },
+      "33": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "34": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "35": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 75.0
+        }
+      },
+      "36": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 22.0
+        }
+      },
+      "37": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 21.0
+        }
+      },
+      "38": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "39": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 2.0
+        }
+      },
+      "40": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "41": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "42": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "43": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "44": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "45": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "46": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "47": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "48": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "49": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "54": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 30.0
+        }
+      },
+      "62": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 35.0
+        }
+      }
+    },
+    "Count": 73
+  },
+  "Values": {
+    "1,1": "국내 계약라인"
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontSize": 18.666666666666664,
+        "FontWeight": 0
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0,
+        "Formatter": 2
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": -999.0
+      },
+      {
+        "FontSize": 13.333333333333332
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": 13.333333333333332
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": 13.333333333333332,
+        "Formatter": 2,
+        "HorizontalAlignment": 3
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": 13.333333333333332,
+        "Formatter": 2
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": 13.333333333333332,
+        "Formatter": 4
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Bold",
+        "Body",
+        "[AUTO]General",
+        "Center",
+        "@"
+      ]
+    },
+    "CellStyles": {
+      "1,1": 0,
+      "2,21": 1,
+      "2,22": 1,
+      "2,23": 1,
+      "2,24": 1,
+      "2,25": 1,
+      "2,26": 1,
+      "2,27": 1,
+      "2,28": 1,
+      "2,29": 1,
+      "2,30": 1,
+      "2,31": 2,
+      "2,40": 2,
+      "3,5": 3,
+      "3,9": 3,
+      "3,10": 3,
+      "3,11": 3,
+      "3,12": 4,
+      "3,13": 4,
+      "3,18": 5,
+      "3,19": 4,
+      "3,26": 6,
+      "3,27": 4,
+      "3,28": 4,
+      "3,29": 2,
+      "3,30": 6,
+      "3,31": 6,
+      "3,32": 6,
+      "3,33": 6,
+      "3,34": 6,
+      "3,36": 2,
+      "3,37": 7
+    },
+    "SheetStyle": {
+      "FontFamily": 1,
+      "FontSize": -999.0
+    }
+  },
+  "Spans": [
+    "3,64,1,3",
+    "3,5,1,4",
+    "3,13,1,5",
+    "3,19,1,6",
+    "3,28,1,2",
+    "3,34,1,2",
+    "3,37,1,16",
+    "3,54,1,7",
+    "39,1,1,22"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "MasterPageName": "masterpage",
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [
+      {
+        "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+        "TargetTableName": "V_KR_SalesLineList",
+        "SqlCondition": {
+          "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+          "SubConditions": [
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "FY",
+                "GUID": "12a92ce7-cf6e-4876-9959-81c75de7e4e3"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=SalesLines!F4"
+              }
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "CompareType": 3,
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "SaleYM",
+                "GUID": "3855ae12-ca78-4d79-880e-63a1cc1ba67f"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=SalesLines!N4"
+              }
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "CompareType": 5,
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "SaleYM",
+                "GUID": "31a5cc87-dde5-462e-9097-dbf08f44c6a9"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=SalesLines!T4"
+              }
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "LineKey",
+                "GUID": "2290e0fd-03fc-4705-9d7c-5671a5237f70"
+              }
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "Division",
+                "GUID": "c7c53667-85c2-465a-8c35-6c1264818e9e"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=SalesLines!AC4"
+              }
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "RecogType",
+                "GUID": "34466e69-0c82-45a3-b19f-c0404a624cc4"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=SalesLines!AI4"
+              }
+            }
+          ]
+        },
+        "ID": "5390c49b8071467eb21b7a53eb47b12e",
+        "BreakpointIdentity": "77a60f49-2e84-4435-9cfe-03ae9bed9264"
+      }
+    ]
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//5I8XGjoOy+wdleWc/TE71GHNjfnbgOhrQFtzZsSnrCvM7yDvng6ht17OrJSiewhB9Sy4qK11U294SppfmAcFk3YOK1s1jYeqPVBq6VTdEN11PNcC1vR5m0c3j16zp+POQYnQ+9kabMApUKD0759UdJYqj7LvUiJfwokQMV4ZuBvqUSN3+1gWGz9hBx7jUHmB0zherwNoy6OQDmKyhABvfr4daoU1iZg+dPm8P6cR5q62To2QOBb+bcwveaNitKkayWlqNLcUym0N7eJIPQaY+5Ng2/aZ3+y5l4Wvx9VnbXsDGu1oFMPGC9qiXUz4Cyc2qk0wGrP7nIDkYpSTHbb4c8dwv7u5YbGUl4YA18f3H65CuiErvmyKCf2Lzg/NSsV/c82FNDySQ1kvCq4vYLAnTVltGqj+vNHtkgDayoE1t7fOWLucn27zs30sk6QaD59rt3XZiAOGNBZj1QpnYKawXHw4MWj7I1urvvxQL2I11zgpkozRXhPFioB8Rh40XdYNE/kW9t4P+OSF9Wt6OJc7FD1/O5cvqqW3nH8HIEJ+VpK2gu6urDxvRKDcWtbzbDOhNsLTZBR9TnWi8qQBnzoNr0XzYVjV1j07Lcxzv52p/cfHUsHc7Z+IJ8nao2p8tvtqd/da4fuFCUsjTCCkq1Me6135lyOHrF2jh75n3oP/cL3Q9UeREotpJrqx/kSt/3U9PVHT0gtshecij76YY+yvZuOpnqSbbxoNW+LMDVMX0iSUlBCsPCb29ZGn/hHDz9ILblpDbas4dUWe/vkCVLq5azc8E+12izGnTz67aDvewTKb9EG2nUObmp53/8NUEsAqMmlLvwKc4dZeh+bV9iNdMglnwncbbHKzlqWGlf5uJcaGUwj7WjJoYEYBEbNJgGon4V13kxg7nl3NXwLXdxp50fnhx7FJ7FW2/Nnp4OJdPbHmEm+dviaEDdltJjQnexx33v5SiqXVUQJCR1RWDEB89f/t2Lp573hHt6qOc8KQel8OmeZuib5Uz9uTK7OwlcbhEWYRR9igmmEG5RGNtAy+V72Puuzgn1RmK5vuNrfzBbzHQzNuOmqDeSvoIaPilZyHvsDSpJRVx9iJ5TXQipDonuTlfsJra+HbUTNnK0h8Wv01UfXl1LsWO3begR59zVTFDgEWxLmATzuCQL7HTUmW0iwSZ1pxiF8e6i0BtmVQzJHf41x2AlIDRV2wV2WFcZDDPJrLGfAShQEMw5msY9ECydK7Vr8Ly3Y2bBDxr5rUnM58nrxDEg0nbSfslg5Biakp2+o33c/GyZqBwx+VmBsSOpUT9kzAuehFjoP8bOfBqMMoEH8M4kkxdDJEwQZyekLd+tFE9INcoTWD6mpTzzrUur+gBqCcZOxXdH7Nf8eULdDuKHg9B4bxHYjwZNsjyaC2oqC5wkDmZJ1kb8NXmMcL/YRXysBUlUMdGZMRV+2K5o1PvNVdDG8+SWoHSxGQh+Hc9YYHTGeeoDggpV++K7jSqlP06i+tdekUDAmI9hWYh8uTATY8bju9U44FpzrAB8ZFblGeKaIiitCWANcEUPRUNcRZu5mo2bTkxVj5Dx5ENfK7t7dCC/CrZ1UIMHUbl5vVI870b5ZV21wmv4N0fErzp5aJBbseJqOrQ6FF001YF1HqzASzqMYm5Qv+Ga1bqj0t+Y+Lv0BMupHd+9vVCxCC2CWWRReIHfC/hDvm9kZONr5n/X2vQ1ouvuNK+ES+c3+5F2wyva1eE8b05nwkvRXF85I/8rydhHZywiOgRlGeIWI6oAcLhpCWt3eAZpcAnLFqEttuACX3e6LJKMcTC716c7Z2aYq+AYSicfed2aJcMgDbtSXRalCcwIslbLa0lvmsnzMWog4KfSpHDBji9iAi1s640Wx7vtqZrHZ0avhClc3zZjNJf0+mAFETVpcGplxMEuo7GCCFRyHdq0RGxQvshQ==|1944

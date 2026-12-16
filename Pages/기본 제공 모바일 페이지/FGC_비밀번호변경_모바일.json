@@ -1,0 +1,269 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "19": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 20
+  },
+  "Values": {
+    "5,3": "비밀번호 변경",
+    "9,3": "*",
+    "9,4": "현재 비밀번호",
+    "13,3": "*",
+    "13,4": "새 비밀번호",
+    "17,3": "*",
+    "17,4": "새 암호를 확인하십시오.",
+    "22,3": "비밀번호 변경",
+    "25,3": "취소"
+  },
+  "AttachInfos": {
+    "10,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "ShowPassword": true,
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "ForguncyAttribute": "ChangePassword_OldPassword"
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
+      }
+    },
+    "14,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "ShowPassword": true,
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "ForguncyAttribute": "ChangePassword_NewPassword"
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
+      }
+    },
+    "18,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "ShowPassword": true,
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "ForguncyAttribute": "ChangePassword_ConfirmPassword"
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
+      }
+    },
+    "22,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "비밀번호 변경",
+        "AutoExecute": true,
+        "TemplateKey": "_RS_Main1",
+        "ForguncyAttribute": "ChangePassword_Button"
+      }
+    },
+    "25,3": {
+      "CellType": {
+        "$type": "Forguncy.HyperlinkCellType, ServerDesignerCommon",
+        "Text": "취소",
+        "ClickMode": 1,
+        "TemplateKey": "_RS_Main",
+        "ForguncyAttribute": "CancelChangePassword_Button"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "Formatter": 3,
+        "HorizontalAlignment": 4,
+        "VerticalAlignment": 5
+      },
+      {
+        "FontFamily": 0,
+        "Foreground": 6,
+        "Underline": false,
+        "Strikethrough": false
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666984558105,
+        "Foreground": 7,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666666666666,
+        "Foreground": 8,
+        "Formatter": 9
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3,
+        "HorizontalAlignment": 10,
+        "Underline": false
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "[AUTO]General",
+        "Left",
+        "Bottom",
+        "#FFFF0000",
+        "#FF7F7F7F",
+        "Text 1 15",
+        "@",
+        "Center",
+        "#FF000000"
+      ]
+    },
+    "CellStyles": {
+      "5,3": 0,
+      "9,3": 1,
+      "9,4": 2,
+      "10,3": 3,
+      "13,3": 1,
+      "13,4": 2,
+      "14,3": 3,
+      "17,3": 1,
+      "17,4": 2,
+      "18,3": 3,
+      "22,3": 4,
+      "25,3": 5
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0,
+      "Foreground": 11
+    }
+  },
+  "Spans": [
+    "5,3,2,14",
+    "22,3,2,14",
+    "25,3,1,14",
+    "18,3,2,14",
+    "14,3,2,14",
+    "10,3,2,14"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "비밀번호 변경",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "Name": "469b2a00-3c73-4c59-bcf4-8ed45845ba8b.png",
+      "StyleInfo": {
+        "CornerRadius": 20.0,
+        "Fill": "#FFF6F6F8",
+        "StrokeDashType": 8,
+        "Stroke": "black",
+        "StrokeThickness": 0.0
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Location": "20,60",
+      "Size": "340,500"
+    }
+  ]
+}//TROaVDjKBqQNfMqiKTzoVF1pXkIBLAQn5RL+QRsY2xkCmy6bpTXVZgXPsh7tLNQJ2ZkyL0tuuLrU75m5eUQow25vi4b1Y80xSgu1b8RCp7aWOUz38YRtxYwDkSAUNTlcs14Ltw1PKit4EU0a+/QzSqvMfVVa6kmJHquxZGVeeVlkkMAzih5zs+emw5soijUqbRzGHeqpi8ox75j1BEsfRXRU3GgHpGn/iNeUq+yZpv5Sr9HZSrwD5jfjfV4TiT2QTUWBfYNQrpryn45i2JNHOBiFTfqm5pZj8MGcQED56wj3FG9LzoaIsrRkXrxH/dhCzR4tRRKD8Ql4NRuHDeJvwYphBbioWWcceIpPd00S4e/IdPpoB/i8W9tCkmOChRTiMc+BNT2knhePXxNAUUf/FqHCPnLdEXgBuHoNAItvQHlUj+tVYAGMRWz4QjzJk+DcDVIoLY1+UM1izvWLQvOc80FlsrzRdn1WXgw5nUJ+YB9d5SvTPiAB1ufcCFHyF5XRjNl8HZJKvogKfwgJLseEQMhLlm3QiSP+xkb9lL+b+2Ga/08hFBdnkZckSuw++QqB6RrG3Rdh6+EdSD/gS4jKes0/yvJunaGK0yBnFevosL3KYG/0YBKpz71tHIT0MvIrjKxS/m4mS1rGnPU6YvhC7LFNJvmUmVyzS9afJzFswc7/xYgs4t/2s0LrU6FeZmEZQHbEXpIYr1p8OHy4VdYfLjiK19m2axRcwFlgBgE/isnfVKq4TKjirR39hIYWLrzUU8/czElze0Yt3r9Xd1PgqM+dc/hKYwpSUB6+f+k7z/hCKw/qXtY7STBBsW53StBQd3EWzksD/ZWV3HNWK9esoExMQ+KoIwsh2b+lawuLV2WzFOQHm0U9nhq3dpQFldf8CaOPUM2sb9/zCLjP6qN56ML9yo5M3bnw6OjfXKyau/YdUAQd8LiPqfU/CnoRXddSkLWqBg0zmQbzXXYQQvmzj5M6NF0ibOuTCLLPQJueVxPdERNtxhzYetM3YMhsfUVAAH49a6GtoiJ9czMgnMvBRqaHi8AdU83fJplmvRe79OlATBO/j3wdS36EuY3F6Gas31m6tIk56kS4c1jwVO4L3mvkfHvaUOAA5w5mTUidOnldbRo86g4gCZA30SlltGTA5tJz8q1mdRor8/YIyYgtzliTnRvOgexfabO7EboUk5PchV6iNAkBTiwzZwSV3qJ0+XwEq7cnRxkCKdd98J10Ldm/aneoKAMlUNK5iVFhhcpibn5XVUwsM4Hjxl9CZ7zouI4UPs2R8U+QC85sq/QLe8fW8U6mwTI8jrESmaiz9RFQEo1Y1/nd5k1Ug49Mu+1YbvXnpq1fmiT+i9YiF44AwLcJ9/z250tYU7tioQLfQ6MoWLXVBVm+GwkkIecGwx1/iOVTM438uxzqyE2B5GDSBa6SfUbsn4Y55PVFcCnAR6LBN8hlXBlJPUVYDnUZvXT4HRfbOizs25RhnsTUVhmco4T41BJUCBvThzShTO/iWS8NAUTwH0ZvU5PgUVzEPsytBLWkV8T6EPAPfJ5uqqT6cFd5DBMTOJGdW08URbDpaaQo5nuKt61uUB8fBK5d5M/IVX8mV7IHO4q5x5Jso7CJLyX0ldp5HMMGqArAKJd6YrkjesLHISvVCTlizq2N1O/O3fBtUfNpm3R3o0u+NNZVbQJ4A1Lk8qtRz9KXhXsPCTDehuPj63Yg31V/tjR1U0jzfgFcdz0H7hVRn14YfCalNJ5Rt9EqTwcGJbcfL2dji1K66RCccjaMaraQE2OeZri5rYS1CD2YfAYDymnAfLMTpA6UCoiuBVQcX1Wtl6JqLJzj3J/uJEXwbm96Bhjv5yGAEwrBu1RsAS+OKqB2zj8m8kn3hWKPvqEexlKVLBTdWlGrMFvtNzOBwoGPZonz4+eZpkWOf9HHIyjeSITdR3aWCQ==|1944

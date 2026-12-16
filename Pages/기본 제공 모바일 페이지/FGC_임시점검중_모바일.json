@@ -1,0 +1,141 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "18": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 19
+  },
+  "Values": {
+    "13,2": "웹사이트 임시 점검 중입니다. 나중에 다시 방문하여 주십시오.",
+    "16,2": "현재 사이트 업데이트 관계로 접속하실 수 없습니다. 잠시 후 다시 시도하여 주십시오."
+  },
+  "AttachInfos": {
+    "3,4": {
+      "CellType": {
+        "$type": "Forguncy.ImageCellType, ServerDesignerCommon",
+        "ImagePath": "fgc_built-in-page-maintained.png"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333015441895,
+        "Foreground": 1
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 2,
+        "Foreground": 3,
+        "Formatter": 4,
+        "HorizontalAlignment": 5
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333333333332,
+        "Foreground": 6,
+        "Formatter": 7,
+        "VerticalAlignment": 8,
+        "WordWrap": true
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "#FF000000",
+        "Bold",
+        "Text 1 25",
+        "General",
+        "Center",
+        "#FF7F7F7F",
+        "[AUTO]General",
+        "Top"
+      ]
+    },
+    "CellStyles": {
+      "3,4": 0,
+      "13,2": 1,
+      "16,2": 2
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0,
+      "Foreground": 1
+    }
+  },
+  "Spans": [
+    "13,2,2,15",
+    "3,4,9,11",
+    "16,2,6,15"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "유지보수",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//iTrRCVqm34kwm4/JF1MXdy8f+u2aDMVn21g/MSLWgFjHnt9Y6RBRtsld80n7jfwcs0UtUTnkxd1h2assVegMN3xo1m0e9fftyH+14SgeewT/zNrbP1sBXkiUFjIHeTQFxQNfCsU9ElqWxbjCg3kqNbJK7NB6I4gcrcHUhNhMy3dYbWm6fOc3clxU5o3e3FGVz5XmeCehrGEsnb7o9AVrUAdCKqtXVkk4qS/qT7obTTpMqBMncaDoGpZLM/LdbzoPgktph7e1Bmf9vpHep79EaUvuM3+M6My8pEPLKu/vlbn1QYBh9Af+kLnDiUtMSuko43soGH4Z1scqYRFAbuHTzNeXtDxYkEIHKPrx9wJbJOKo342zlGdJBqHZkHV+ZpEJ0nLdDK4vwIkt1hHtFD6BSyYyUZ0umruPW3VM105gQt5NKkZxaperZ5STZ9JtZUrEJ6YmoCXR4YyFwyNNX/3mpzHAraJ8j/lyYrUg6vntkuZPHUWyM7qamdCEDh2ahYhyReRFmCz5yyfe3xdjCAVzD8PS6nqoRvEMFM3RlRfoTZBI/IKXZtGQr4EhOzSaBlrOxJ2w4u44Sbb9ViHF8uSQJEa/Bc5QI5RGTI/P8i63wmrQonaq44KsHDqO3XQzp0pY4B3lr9cXQMiyFN4O1u8UmGm1iV5/tCmaNbSoblE0xdG5Ca5a7Ni17wkkGFbWN8ApNsUV3RwEfl+/4DBG1Wcw9yMAx6xY3dIHUER7IKreGG/UgI0kKhmffueQ33DrvIjg2P3bM37g46B6M/42Ibaam4WXKH+Ugb2Y4uCOUKryY+366mUlbmfvetry67+wlT/V5sqnBUPjd07OrSAvIdXqSfnl5Byd9iCuDLzaAgr3Psp5V32sk/xZKkwnEfvZCXiC66oNOOqjGYEv8BRRrMcJ5d84aNWsFFw0Pl2lt8uGQdAIvLqe5jJEc0UqmSZDUFaBuuNGqK3AoWPaNkOXsmK1o3ErrPql7yNKV1DxPee0Jn/6YjMXCrgE3ri47KckseK2Esvz+THzdfnEUyUfb3g25/4Vf5Uq9nQefnKmSVufotryHVA4YUiPSgA3Vh8xcS0U3xKRDZfvmvHoPLZzO/3GzmhCMLIxeEUJS6cuoyVRB5v5wTaesjgLGo3xjf/AxV+JsK8PpOlPHRd1+ZVguATKU0n9tsVh3f9uFRDdHEQed61tcMbt1KQsqnS6844AGr9FjKE0EA+l5BSvWUJbyywTxW6phg9EnMVuDAl+og08pIrUFPTu37nQmdlfyc0oX9X0YRSHoE1VnXiCc6ByIlPfizDDPFxxF0DPyVF8MhE+BExGKPRIfkHMO6PZ5iJczZMz58Foj7JdzC6/kpDcG5Cw1pGLRAikaQLGVl/YumUEy1ON2Ju8jD6I8hlgZc/ZkDF8RLoq5VW8i1kYnWk/YLz5jbIRUkGILHWknOvniyH5pZV12Xvu2mu8UI8jfXp+TXZJ7tl+HYomUTjBs/32dvVtiHhUwMuQ2Rif8IArrfMeVZLk4+0i9X2ZlAEEOsLM5whg1z6gt+Ywfa8KK/eOMSkgUWPV+Pn0s75VOxV1qfdzcZaywQswXQ+N73zR0yaOaqE9yquYrAHWRIlKZ/jYTe79Tx+a0TIxvDk6AIdlULcpOe8DPuopYbCsL767Mx9bgoRyoPaV5KWWjoW+6mryRR3e/CR/d8E90U3RIr1s8YbhSRJvkaPmHEoHXbdODd4o8dBqWtCZa1Jhi3gz/GcIExlDf2hqVRuXw58RyGj0n4icOya8wGatqMoZisH6Adez5i1lKTFvZJIieWH1vo4oZtWj9XC9QYcDxA3zNWXNadD8x9W+tBrb7KCXZwJlH+G1kQGyDqcioTRcDuE/gFE9TF+Na6s3jE26InZq1+LE0xBcviqDKB5mn153tRLNtocO2xO89c/RZQyFOlXkGomGhSS/CQ==|1944

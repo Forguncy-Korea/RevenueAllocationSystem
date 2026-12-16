@@ -1,0 +1,70 @@
+{
+  "Name": "V_KR_RevSchedule",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "LineKey",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "Division",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "ProductFamily",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.String",
+      "MaxLength": -1,
+      "Name": "ReportFamily",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "RecogMonth",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Kind",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SeqNo",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "AmountKRW",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_RevSchedule",
+    "SourceViewName": "fgc5f745ad7de554c01bbbe2abf730",
+    "CreateViewSql": "WITH RECURSIVE n(k) AS (\r\n    SELECT 0 UNION ALL SELECT k + 1 FROM n WHERE k < 35\r\n),\r\nl AS (\r\n    SELECT s.*,\r\n           CASE WHEN TYPEOF(s.\"SaleDate\")  IN ('integer','real') THEN DATE(s.\"SaleDate\"  + 2415018.5) ELSE DATE(s.\"SaleDate\")  END AS sd,\r\n           CASE WHEN TYPEOF(s.\"StartDate\") IN ('integer','real') THEN DATE(s.\"StartDate\" + 2415018.5) ELSE DATE(s.\"StartDate\") END AS st\r\n    FROM \"T_KR_SalesLine\" s\r\n    WHERE s.\"Status\" <> '취소'\r\n)\r\nSELECT\r\n    l.\"LineKey\", l.\"Division\", l.\"ProductFamily\", l.\"ReportFamily\",\r\n    CASE WHEN l.\"RecogType\" = '일시'\r\n         THEN DATE(l.sd, 'start of month', '+1 month', '-1 day')\r\n         ELSE DATE(l.st, 'start of month', '+' || (n.k + 1) || ' month', '-1 day')\r\n    END AS \"RecogMonth\",\r\n    CASE WHEN l.\"RecogType\" = '일시' THEN 'Flow' ELSE 'Stock' END AS \"Kind\",\r\n    n.k + 1 AS \"SeqNo\",\r\n    CASE WHEN l.\"RecogType\" = '일시' THEN l.\"Amount\"\r\n         WHEN n.k = l.\"DeferMonths\" - 1\r\n              THEN l.\"Amount\" - ROUND(l.\"Amount\" * 1.0 / l.\"DeferMonths\") * (l.\"DeferMonths\" - 1)\r\n         ELSE ROUND(l.\"Amount\" * 1.0 / l.\"DeferMonths\")\r\n    END AS \"AmountKRW\"\r\nFROM l\r\nJOIN n ON (l.\"RecogType\" = '일시' AND n.k = 0)\r\n       OR (l.\"RecogType\" = '안분' AND n.k < l.\"DeferMonths\")"
+  },
+  "PrimaryKey": [
+    "LineKey"
+  ],
+  "Indexes": []
+}

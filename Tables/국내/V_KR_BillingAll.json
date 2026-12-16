@@ -1,0 +1,119 @@
+{
+  "Name": "V_KR_BillingAll",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SortNo",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Kind",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Label",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SPNET",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SPJS",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SPCOM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "C1",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Wijmo",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "ARNET",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "ARJS",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Forguncy",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "DocSol",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "DataViewsJS",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Training",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Total",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_BillingAll",
+    "SourceViewName": "fgc0366903da7584d1b8bc81359bb2",
+    "CreateViewSql": "WITH cy AS (SELECT MAX(\"FY\") AS FY FROM \"V_KR_BillingTable\" WHERE \"Kind\" = 'A'),\r\na AS (SELECT t.* FROM \"V_KR_BillingTable\" t, cy WHERE t.\"Kind\" = 'A' AND t.\"FY\" = cy.FY),\r\ntg AS (SELECT t.* FROM \"V_KR_BillingTable\" t, cy WHERE t.\"Kind\" = 'T' AND t.\"FY\" = cy.FY),\r\np AS (SELECT t.* FROM \"V_KR_BillingTable\" t, cy WHERE t.\"Kind\" IN ('H','A') AND t.\"FY\" = cy.FY - 1)\r\nSELECT b.\"SortNo\" AS \"SortNo\", b.\"Kind\" AS \"Kind\", b.\"Label\" AS \"Label\",\r\n       CASE WHEN IFNULL(b.\"SPNET\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"SPNET\" AS INTEGER)) END AS \"SPNET\",\r\n       CASE WHEN IFNULL(b.\"SPJS\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"SPJS\" AS INTEGER)) END AS \"SPJS\",\r\n       CASE WHEN IFNULL(b.\"SPCOM\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"SPCOM\" AS INTEGER)) END AS \"SPCOM\",\r\n       CASE WHEN IFNULL(b.\"C1\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"C1\" AS INTEGER)) END AS \"C1\",\r\n       CASE WHEN IFNULL(b.\"Wijmo\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"Wijmo\" AS INTEGER)) END AS \"Wijmo\",\r\n       CASE WHEN IFNULL(b.\"ARNET\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"ARNET\" AS INTEGER)) END AS \"ARNET\",\r\n       CASE WHEN IFNULL(b.\"ARJS\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"ARJS\" AS INTEGER)) END AS \"ARJS\",\r\n       CASE WHEN IFNULL(b.\"Forguncy\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"Forguncy\" AS INTEGER)) END AS \"Forguncy\",\r\n       CASE WHEN IFNULL(b.\"DocSol\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"DocSol\" AS INTEGER)) END AS \"DocSol\",\r\n       CASE WHEN IFNULL(b.\"DataViewsJS\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"DataViewsJS\" AS INTEGER)) END AS \"DataViewsJS\",\r\n       CASE WHEN IFNULL(b.\"Training\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"Training\" AS INTEGER)) END AS \"Training\",\r\n       CASE WHEN IFNULL(b.\"Total\",0)=0 THEN '' ELSE printf('%,d', CAST(b.\"Total\" AS INTEGER)) END AS \"Total\"\r\nFROM \"V_KR_BillingTable\" b\r\nUNION ALL\r\nSELECT 90, 'R', '% (A/T)',\r\n       CASE WHEN IFNULL(tg.\"SPNET\",0)=0 THEN '' ELSE CAST(ROUND(a.\"SPNET\"*100.0/tg.\"SPNET\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"SPJS\",0)=0 THEN '' ELSE CAST(ROUND(a.\"SPJS\"*100.0/tg.\"SPJS\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"SPCOM\",0)=0 THEN '' ELSE CAST(ROUND(a.\"SPCOM\"*100.0/tg.\"SPCOM\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"C1\",0)=0 THEN '' ELSE CAST(ROUND(a.\"C1\"*100.0/tg.\"C1\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"Wijmo\",0)=0 THEN '' ELSE CAST(ROUND(a.\"Wijmo\"*100.0/tg.\"Wijmo\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"ARNET\",0)=0 THEN '' ELSE CAST(ROUND(a.\"ARNET\"*100.0/tg.\"ARNET\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"ARJS\",0)=0 THEN '' ELSE CAST(ROUND(a.\"ARJS\"*100.0/tg.\"ARJS\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"Forguncy\",0)=0 THEN '' ELSE CAST(ROUND(a.\"Forguncy\"*100.0/tg.\"Forguncy\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"DocSol\",0)=0 THEN '' ELSE CAST(ROUND(a.\"DocSol\"*100.0/tg.\"DocSol\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"DataViewsJS\",0)=0 THEN '' ELSE CAST(ROUND(a.\"DataViewsJS\"*100.0/tg.\"DataViewsJS\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"Training\",0)=0 THEN '' ELSE CAST(ROUND(a.\"Training\"*100.0/tg.\"Training\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(tg.\"Total\",0)=0 THEN '' ELSE CAST(ROUND(a.\"Total\"*100.0/tg.\"Total\") AS INTEGER) || '%' END\r\nFROM a, tg\r\nUNION ALL\r\nSELECT 91, 'R', 'YoY',\r\n       CASE WHEN IFNULL(p.\"SPNET\",0)=0 THEN '' ELSE CAST(ROUND(a.\"SPNET\"*100.0/p.\"SPNET\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"SPJS\",0)=0 THEN '' ELSE CAST(ROUND(a.\"SPJS\"*100.0/p.\"SPJS\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"SPCOM\",0)=0 THEN '' ELSE CAST(ROUND(a.\"SPCOM\"*100.0/p.\"SPCOM\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"C1\",0)=0 THEN '' ELSE CAST(ROUND(a.\"C1\"*100.0/p.\"C1\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"Wijmo\",0)=0 THEN '' ELSE CAST(ROUND(a.\"Wijmo\"*100.0/p.\"Wijmo\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"ARNET\",0)=0 THEN '' ELSE CAST(ROUND(a.\"ARNET\"*100.0/p.\"ARNET\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"ARJS\",0)=0 THEN '' ELSE CAST(ROUND(a.\"ARJS\"*100.0/p.\"ARJS\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"Forguncy\",0)=0 THEN '' ELSE CAST(ROUND(a.\"Forguncy\"*100.0/p.\"Forguncy\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"DocSol\",0)=0 THEN '' ELSE CAST(ROUND(a.\"DocSol\"*100.0/p.\"DocSol\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"DataViewsJS\",0)=0 THEN '' ELSE CAST(ROUND(a.\"DataViewsJS\"*100.0/p.\"DataViewsJS\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"Training\",0)=0 THEN '' ELSE CAST(ROUND(a.\"Training\"*100.0/p.\"Training\") AS INTEGER) || '%' END,\r\n       CASE WHEN IFNULL(p.\"Total\",0)=0 THEN '' ELSE CAST(ROUND(a.\"Total\"*100.0/p.\"Total\") AS INTEGER) || '%' END\r\nFROM a, p\r\nORDER BY 1"
+  },
+  "PrimaryKey": [
+    "SortNo"
+  ],
+  "Indexes": []
+}

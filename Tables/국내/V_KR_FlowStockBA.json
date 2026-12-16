@@ -1,0 +1,58 @@
+{
+  "Name": "V_KR_FlowStockBA",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "YM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "SortNo",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Kind",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Flow",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Stock",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_FlowStockBA",
+    "SourceViewName": "fgc9706624364e849e5914ce9b798f",
+    "CreateViewSql": "WITH a AS (\r\n  SELECT \"FY\", \"YM\", SUM(\"Flow\") AS Flow, SUM(\"Stock\") AS Stock\r\n  FROM \"V_KR_StockFlow\"\r\n  GROUP BY \"FY\", \"YM\"\r\n),\r\nb AS (\r\n  SELECT \"YM\",\r\n         SUM(CASE WHEN \"Measure\" = 'FLOW'    THEN \"Amount\" ELSE 0 END) AS F,\r\n         SUM(CASE WHEN \"Measure\" = 'STOCK'   THEN \"Amount\" ELSE 0 END) AS S,\r\n         SUM(CASE WHEN \"Measure\" = 'BILLING' THEN \"Amount\" ELSE 0 END) AS BL\r\n  FROM \"V_KR_TargetLong\"\r\n  GROUP BY \"YM\"\r\n)\r\nSELECT a.\"FY\" AS \"FY\", a.\"YM\" AS \"YM\", 1 AS \"SortNo\", 'Budget' AS \"Kind\",\r\n       CASE WHEN COALESCE(b.F, 0) + COALESCE(b.S, 0) > 0 THEN b.F ELSE COALESCE(b.BL, 0) END AS \"Flow\",\r\n       CASE WHEN COALESCE(b.F, 0) + COALESCE(b.S, 0) > 0 THEN b.S ELSE 0 END AS \"Stock\"\r\nFROM a LEFT JOIN b ON b.\"YM\" = a.\"YM\"\r\nUNION ALL\r\nSELECT a.\"FY\", a.\"YM\", 2, 'Actual', a.Flow, a.Stock\r\nFROM a"
+  },
+  "PrimaryKey": [
+    "YM"
+  ],
+  "Indexes": []
+}

@@ -1,0 +1,29 @@
+{
+  "Name": "V_KR_OpenMonth",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Double",
+      "MaxLength": -1,
+      "Name": "YearMonth",
+      "ColumnType": "System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Label",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_OpenMonth",
+    "SourceViewName": "fgc8ad865910f3645e2a3862a88614",
+    "CreateViewSql": "SELECT\r\n    \"YearMonth\",\r\n    STRFTIME('%Y-%m', \"YearMonth\" + 2415018.5) AS \"Label\"\r\nFROM \"M_Period\"\r\nWHERE \"KR_Status\" = '열림'\r\n  AND \"YearMonth\" <= JULIANDAY(DATE('now', 'start of month', '+1 month', '-1 day')) - 2415018.5\r\nORDER BY \"YearMonth\" DESC"
+  },
+  "PrimaryKey": [
+    "YearMonth"
+  ],
+  "Indexes": []
+}

@@ -1,0 +1,49 @@
+{
+  "Name": "V_KR_BillingProduct",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "YM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "ReportFamily",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Amount",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "Closed",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_BillingProduct",
+    "SourceViewName": "fgcb9de09e51d7942028542a3489f1",
+    "CreateViewSql": "WITH s AS (\r\n    SELECT\r\n      CASE WHEN TYPEOF(x.\"SaleDate\") IN ('integer','real') THEN DATE(x.\"SaleDate\" + 2415018.5) ELSE DATE(x.\"SaleDate\") END AS sd,\r\n      COALESCE(NULLIF(x.\"ReportFamily\", ''), x.\"ProductFamily\") AS RF,\r\n      x.\"Amount\"\r\n    FROM \"T_KR_SalesLine\" x\r\n    WHERE COALESCE(x.\"Status\", '') <> '취소'\r\n)\r\nSELECT CAST(STRFTIME('%Y', sd) AS INTEGER) - CASE WHEN CAST(STRFTIME('%m', sd) AS INTEGER) < 4 THEN 1 ELSE 0 END AS \"FY\",\r\n       STRFTIME('%Y-%m', sd) AS \"YM\",\r\n       RF AS \"ReportFamily\",\r\n       SUM(\"Amount\") AS \"Amount\",\r\n       CASE WHEN STRFTIME('%Y-%m', sd) <= STRFTIME('%Y-%m', DATE('now', 'start of month', '-1 day')) THEN 1 ELSE 0 END AS \"Closed\"\r\nFROM s\r\nGROUP BY 1, 2, 3"
+  },
+  "PrimaryKey": [
+    "FY"
+  ],
+  "Indexes": []
+}

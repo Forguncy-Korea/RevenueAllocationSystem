@@ -1,0 +1,44 @@
+{
+  "IntegrateWithOtherApplication": {
+    "Password": "MnO^l768l1La"
+  },
+  "ShareCommandContainers": [],
+  "ListviewLoadingIndicatorSettings": {},
+  "ServerPropertySecurityID": "22428b71-9090-4ea5-b3e1-25dd5630f5b7",
+  "GlobalProperties": [],
+  "WebSitePort": 36154,
+  "UserServicePort": 38489,
+  "StartPage": "Dashboard",
+  "StartDateFiscalYear": 4,
+  "BaseOnStartingMonth": true,
+  "MultipleLanguageSettings": {
+    "Languages": [
+      {
+        "Name": "kr",
+        "IsDefault": true,
+        "Description": "한국어가 내장되어 있어 삭제할 수 없습니다.",
+        "IsBuildIn": true,
+        "LanguageAttribute": "ko-kr",
+        "FontFamily": "Body"
+      },
+      {
+        "Name": "en",
+        "Description": "영어가 내장되어 있어 삭제할 수 없습니다.",
+        "IsBuildIn": true,
+        "LanguageAttribute": "en",
+        "FontFamily": "Calibri"
+      }
+    ],
+    "PublicResource": {},
+    "RuntimeBuiltInResource": {
+      "FrontEndResources": {},
+      "ServerResources": {},
+      "PluginResource": {}
+    }
+  },
+  "AppAIModelSettings": {
+    "AIModels": []
+  },
+  "AppMCPConfigSettingEncrypt": "CenjpRlR4GU38OalW0mjUw==",
+  "ServerCommandsAsMCPServerSetting": {}
+}
