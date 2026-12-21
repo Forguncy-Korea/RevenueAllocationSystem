@@ -368,18 +368,8 @@
   },
   {
     "ModuleName": "PCPage/Dashboard",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "AzureAD\\EllaPark",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-21T13:15:34.3054842+09:00",
     "ModuleType": 1,
-    "IconType": 1,
-    "ToRemoveFiles": [
-      "Pages\\국내\\Dashboard.json",
-      "Pages\\국내\\Dashboard.rd"
-    ]
+    "IconType": 1
   },
   {
     "ModuleName": "MasterPCPage/FGC_유저마스터페이지",

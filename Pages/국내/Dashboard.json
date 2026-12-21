@@ -16,29 +16,24 @@
           "DesignLengthInPixel": 17.0
         }
       },
-      "22": {
+      "23": {
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 18.0
         }
       },
-      "35": {
+      "36": {
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 48.0
         }
       },
-      "36": {
+      "37": {
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 9.0
         }
       },
-      "37": {
+      "38": {
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 6.0
-        }
-      },
-      "42": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 38.0
         }
       },
       "43": {
@@ -50,9 +45,14 @@
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 38.0
         }
+      },
+      "45": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 38.0
+        }
       }
     },
-    "Count": 47,
+    "Count": 48,
     "DefaultSize": 32.0
   },
   "Cols": {
@@ -79,12 +79,12 @@
       },
       "19": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 16.0
+          "DesignLengthInPixel": 30.0
         }
       },
       "20": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 16.0
+          "DesignLengthInPixel": 34.0
         }
       },
       "34": {
@@ -106,13 +106,676 @@
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 72.0
         }
+      },
+      "39": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "40": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 50.0
+        }
+      },
+      "41": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "42": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 44.0
+        }
+      },
+      "43": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "44": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 44.0
+        }
+      },
+      "45": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "46": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "47": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "48": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "49": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "50": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "51": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "52": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "53": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
+      },
+      "54": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 72.0
+        }
       }
     },
-    "Count": 39,
+    "Count": 60,
     "DefaultSize": 32.0
   },
   "Values": {
-    "1,1": "대시보드"
+    "1,1": "대시보드",
+    "11,1": "`"
+  },
+  "AttachInfos": {
+    "3,1": {
+      "CellType": {
+        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+        "AlignItems": "stretch",
+        "AlignContent": "stretch",
+        "RowGap": 8,
+        "ColumnGap": 15,
+        "UIPermissions": [
+          {
+            "Scope": 2,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 1,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 4,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          }
+        ],
+        "Name": "기준일자",
+        "Children": [
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 84.0,
+            "Height": 32.0,
+            "Name": "Text1",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                "CellDefaultValue": "회계연도",
+                "SavedValidators": [
+                  {
+                    "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                  }
+                ],
+                "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+              }
+            },
+            "StyleInfo": {
+              "Formatter": "@"
+            },
+            "Value": "회계연도"
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 89.0,
+            "Height": 32.0,
+            "Name": "DropDownList1",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+                "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+                "IsBounding": true,
+                "DataSource": "V_KR_SalesLineList",
+                "ValueColumnBindingInfo": {
+                  "TableName": "V_KR_SalesLineList",
+                  "ColumnName": "FY",
+                  "GUID": "1ae3aa36-d9ca-4f2f-bee8-d5a259ff692b"
+                },
+                "DisplayColumnBindingInfo": {
+                  "TableName": "V_KR_SalesLineList",
+                  "ColumnName": "FY",
+                  "GUID": "ec6d879d-c346-48f8-b530-3a03aecbaa31"
+                },
+                "AddNullItemWhenBinding": true,
+                "NoneItemText": "전체"
+              }
+            }
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 85.0,
+            "Height": 29.0,
+            "Name": "Text2",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                "CellDefaultValue": "기준월",
+                "SavedValidators": [
+                  {
+                    "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                  }
+                ],
+                "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+              }
+            },
+            "StyleInfo": {
+              "Formatter": "@"
+            },
+            "Value": "기준월"
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 92.0,
+            "Height": 32.0,
+            "Name": "DropDownList2",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+                "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+                "IsBounding": true,
+                "DataSource": "V_KR_SalesLineList",
+                "ValueColumnBindingInfo": {
+                  "TableName": "V_KR_SalesLineList",
+                  "ColumnName": "SaleYM",
+                  "GUID": "cdb1f73b-2721-4047-beb0-bf6385656f7c"
+                },
+                "DisplayColumnBindingInfo": {
+                  "TableName": "V_KR_SalesLineList",
+                  "ColumnName": "SaleYM",
+                  "GUID": "8e09bb4b-9655-4d56-b015-695a8279db78"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "5,1": {
+      "CellType": {
+        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+        "AlignItems": "stretch",
+        "AlignContent": "stretch",
+        "RowGap": 8,
+        "ColumnGap": 8,
+        "UIPermissions": [
+          {
+            "Scope": 2,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 1,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 4,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          }
+        ],
+        "Name": "수치요약",
+        "Children": [
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 326.0,
+            "Height": 117.0,
+            "Name": "FlexLayoutContainer1",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 206.0,
+                    "Height": 56.0,
+                    "Name": "Text1",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                        "SavedValidators": [
+                          {
+                            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                          }
+                        ],
+                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+                      }
+                    },
+                    "StyleInfo": {
+                      "Formatter": "@"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 256.0,
+                    "Height": 56.0,
+                    "Name": "Text2",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                        "SavedValidators": [
+                          {
+                            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                          }
+                        ],
+                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+                      }
+                    },
+                    "StyleInfo": {
+                      "Formatter": "@"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "11,1": {
+      "CellType": {
+        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+        "AlignItems": "stretch",
+        "AlignContent": "stretch",
+        "RowGap": 8,
+        "ColumnGap": 8,
+        "UIPermissions": [
+          {
+            "Scope": 2,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 1,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 4,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          }
+        ],
+        "Name": "Container1",
+        "Children": [
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "AlignSelf": "flex-start",
+            "Width": 755.0,
+            "Height": 52.0,
+            "Name": "FlexLayoutContainer1",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 256.0,
+                    "Height": 49.0,
+                    "Name": "Text3",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                        "CellDefaultValue": "월별 타겟 vs 실적",
+                        "SavedValidators": [
+                          {
+                            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                          }
+                        ],
+                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+                      }
+                    },
+                    "StyleInfo": {
+                      "Formatter": "@"
+                    },
+                    "Value": "월별 타겟 vs 실적"
+                  }
+                ]
+              }
+            },
+            "StyleInfo": {}
+          }
+        ]
+      }
+    },
+    "11,25": {
+      "CellType": {
+        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+        "AlignItems": "stretch",
+        "AlignContent": "stretch",
+        "RowGap": 8,
+        "ColumnGap": 8,
+        "UIPermissions": [
+          {
+            "Scope": 2,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 1,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 4,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          }
+        ],
+        "Name": "Container2",
+        "Children": [
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 904.0,
+            "Height": 320.0,
+            "Name": "FlexLayoutContainer1",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 512.0,
+                    "Height": 51.0,
+                    "Name": "FlexLayoutContainer2",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                        "AlignItems": "stretch",
+                        "AlignContent": "stretch",
+                        "RowGap": 8,
+                        "ColumnGap": 8,
+                        "UIPermissions": [
+                          {
+                            "Scope": 2,
+                            "AllowRoles": [
+                              "FGC_Anonymous"
+                            ]
+                          },
+                          {
+                            "Scope": 1,
+                            "AllowRoles": [
+                              "FGC_Anonymous"
+                            ]
+                          },
+                          {
+                            "Scope": 4,
+                            "AllowRoles": [
+                              "FGC_Anonymous"
+                            ]
+                          }
+                        ],
+                        "Children": [
+                          {
+                            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                            "Width": 326.0,
+                            "Height": 32.0,
+                            "Name": "Text1",
+                            "AttachedInfo": {
+                              "CellType": {
+                                "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                                "CellDefaultValue": "제품별 비중 - FY2026 YTD vs FY2025",
+                                "SavedValidators": [
+                                  {
+                                    "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                                  }
+                                ],
+                                "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+                              }
+                            },
+                            "StyleInfo": {
+                              "Formatter": "@",
+                              "Foreground": null
+                            },
+                            "Value": "제품별 비중 - FY2026 YTD vs FY2025"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "25,1": {
+      "ListViewInfo": {
+        "Name": "리스트뷰1",
+        "TableName": "V_KR_BillingTable",
+        "RowIndex": 25,
+        "ColumnIndex": 1,
+        "RowCount": 5,
+        "ColumnCount": 43,
+        "TopCondition": null,
+        "ListViewStyleName": "_RS_NewFashionListStyle2",
+        "ShowColumnHeaderInDesigner": true,
+        "ShowEditStatusIcon": true,
+        "UseSimpleBar": true,
+        "ColumnOperation": 2
+      }
+    },
+    "26,1": {
+      "NameUsedInJavaScript": "Label",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "Label",
+        "GUID": "dc947038-0d3d-4b82-b6e0-25505a86de70"
+      }
+    },
+    "26,4": {
+      "NameUsedInJavaScript": "SPNET",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "SPNET",
+        "GUID": "4d6f6a81-2464-43b3-b098-e8d9a30c3f14"
+      }
+    },
+    "26,8": {
+      "NameUsedInJavaScript": "SPJS",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "SPJS",
+        "GUID": "4b2031a3-01dd-48bb-9d0e-5cafa9b5f43c"
+      }
+    },
+    "26,12": {
+      "NameUsedInJavaScript": "SPCOM",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "SPCOM",
+        "GUID": "53c3bc8d-078d-4b5e-91da-87b7b7292a02"
+      }
+    },
+    "26,16": {
+      "NameUsedInJavaScript": "_C1",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "C1",
+        "GUID": "c64143f3-5dbe-4407-bfe5-f67dfae24fd2"
+      }
+    },
+    "26,21": {
+      "NameUsedInJavaScript": "Wijmo",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "Wijmo",
+        "GUID": "bb0f2637-416d-4097-b692-cb10105104a3"
+      }
+    },
+    "26,25": {
+      "NameUsedInJavaScript": "ARNET",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "ARNET",
+        "GUID": "570fa498-f7b0-441b-a064-c4fd74122d98"
+      }
+    },
+    "26,29": {
+      "NameUsedInJavaScript": "ARJS",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "ARJS",
+        "GUID": "fca452e3-370d-4a42-9c9e-c774d2310f8e"
+      }
+    },
+    "26,33": {
+      "NameUsedInJavaScript": "Forguncy",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "Forguncy",
+        "GUID": "d01e5296-1e98-4ee5-afd7-9201316ae64a"
+      }
+    },
+    "26,36": {
+      "NameUsedInJavaScript": "DocSol",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "DocSol",
+        "GUID": "d8975884-a6ff-49ad-adc5-548268958fff"
+      }
+    },
+    "26,38": {
+      "NameUsedInJavaScript": "DataViewsJS",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "DataViewsJS",
+        "GUID": "b1bc8218-6556-42fb-9449-ebdcdef6ea8f"
+      }
+    },
+    "26,40": {
+      "NameUsedInJavaScript": "Training",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "Training",
+        "GUID": "ec07c826-6cae-4df5-9491-c0fc6565a446"
+      }
+    },
+    "26,42": {
+      "NameUsedInJavaScript": "Total",
+      "BindingInfo": {
+        "TableName": "V_KR_BillingTable",
+        "ColumnName": "Total",
+        "GUID": "da801583-9b97-4445-b858-857589559e62"
+      }
+    }
   },
   "StyleDatas": {
     "Styles": [
@@ -124,306 +787,101 @@
         "VerticalAlignment": 1
       },
       {
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 2,
+        "FontSize": -999.0,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderRight": null
+      },
+      {
         "FontFamily": 2,
         "FontSize": -999.0
+      },
+      {
+        "Formatter": 3,
+        "HorizontalAlignment": 4,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 2,
+        "FontSize": -999.0,
+        "Formatter": 3,
+        "HorizontalAlignment": 4,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 2,
+        "FontSize": -999.0,
+        "Formatter": 3,
+        "HorizontalAlignment": 4
       }
     ],
     "Types": {
       "Strs": [
         "Bold",
         "Bottom",
-        "Body"
+        "Body",
+        "#,##0",
+        "Right"
       ]
     },
     "CellStyles": {
       "1,1": 0,
       "2,1": 0,
       "3,1": 1,
-      "3,2": 1,
-      "3,3": 1,
-      "3,4": 1,
-      "3,5": 1,
-      "3,6": 1,
-      "3,7": 1,
-      "3,8": 1,
-      "3,9": 1,
-      "3,10": 1,
-      "3,11": 1,
-      "3,12": 1,
-      "3,13": 1,
-      "3,14": 1,
-      "3,15": 1,
-      "3,16": 1,
-      "3,18": 1,
-      "4,1": 1,
-      "4,2": 1,
-      "4,3": 1,
-      "4,4": 1,
-      "4,5": 1,
-      "4,6": 1,
-      "4,7": 1,
-      "4,8": 1,
-      "4,9": 1,
-      "4,10": 1,
-      "4,11": 1,
-      "4,12": 1,
-      "4,13": 1,
-      "4,14": 1,
-      "4,15": 1,
-      "4,16": 1,
-      "4,18": 1,
-      "10,17": 2,
-      "10,18": 2,
-      "10,19": 2,
-      "10,20": 2,
-      "10,21": 2,
-      "10,22": 2,
-      "10,23": 2,
-      "10,24": 2,
-      "10,25": 2,
-      "10,26": 2,
-      "10,27": 2,
-      "10,28": 2,
-      "10,29": 2,
-      "10,30": 2,
-      "10,31": 2,
-      "10,32": 2,
-      "10,33": 2,
-      "10,34": 2,
-      "10,35": 2,
-      "10,36": 2,
-      "10,37": 2,
-      "11,17": 2,
-      "11,18": 2,
-      "11,19": 2,
-      "11,20": 2,
-      "11,21": 2,
-      "11,22": 2,
-      "11,23": 2,
-      "11,24": 2,
-      "11,25": 2,
-      "11,26": 2,
-      "11,27": 2,
-      "11,28": 2,
-      "11,29": 2,
-      "11,30": 2,
-      "11,31": 2,
-      "11,32": 2,
-      "11,33": 2,
-      "11,34": 2,
-      "11,35": 2,
-      "11,36": 2,
-      "11,37": 2,
-      "12,17": 2,
-      "12,18": 2,
-      "12,19": 2,
-      "12,20": 2,
-      "12,21": 2,
-      "12,22": 2,
-      "12,23": 2,
-      "12,24": 2,
-      "12,25": 2,
-      "12,26": 2,
-      "12,27": 2,
-      "12,28": 2,
-      "12,29": 2,
-      "12,30": 2,
-      "12,31": 2,
-      "12,32": 2,
-      "12,33": 2,
-      "12,34": 2,
-      "12,35": 2,
-      "12,36": 2,
-      "12,37": 2,
-      "13,17": 2,
-      "13,18": 2,
-      "13,19": 2,
-      "13,20": 2,
-      "13,21": 2,
-      "13,22": 2,
-      "13,23": 2,
-      "13,24": 2,
-      "13,25": 2,
-      "13,26": 2,
-      "13,27": 2,
-      "13,28": 2,
-      "13,29": 2,
-      "13,30": 2,
-      "13,31": 2,
-      "13,32": 2,
-      "13,33": 2,
-      "13,34": 2,
-      "13,35": 2,
-      "13,36": 2,
-      "13,37": 2,
-      "14,17": 2,
-      "14,18": 2,
-      "14,19": 2,
-      "14,20": 2,
-      "14,21": 2,
-      "14,22": 2,
-      "14,23": 2,
-      "14,24": 2,
-      "14,25": 2,
-      "14,26": 2,
-      "14,27": 2,
-      "14,28": 2,
-      "14,29": 2,
-      "14,30": 2,
-      "14,31": 2,
-      "14,32": 2,
-      "14,33": 2,
-      "14,34": 2,
-      "14,35": 2,
-      "14,36": 2,
-      "14,37": 2,
-      "15,17": 2,
-      "15,18": 2,
-      "15,19": 2,
-      "15,20": 2,
-      "15,21": 2,
-      "15,22": 2,
-      "15,23": 2,
-      "15,24": 2,
-      "15,25": 2,
-      "15,26": 2,
-      "15,27": 2,
-      "15,28": 2,
-      "15,29": 2,
-      "15,30": 2,
-      "15,31": 2,
-      "15,32": 2,
-      "15,33": 2,
-      "15,34": 2,
-      "15,35": 2,
-      "15,36": 2,
-      "15,37": 2,
-      "16,17": 2,
-      "16,18": 2,
-      "16,19": 2,
-      "16,20": 2,
-      "16,21": 2,
-      "16,22": 2,
-      "16,23": 2,
-      "16,24": 2,
-      "16,25": 2,
-      "16,26": 2,
-      "16,27": 2,
-      "16,28": 2,
-      "16,29": 2,
-      "16,30": 2,
-      "16,31": 2,
-      "16,32": 2,
-      "16,33": 2,
-      "16,34": 2,
-      "16,35": 2,
-      "16,36": 2,
-      "16,37": 2,
-      "17,17": 2,
-      "17,18": 2,
-      "17,19": 2,
-      "17,20": 2,
-      "17,21": 2,
-      "17,22": 2,
-      "17,23": 2,
-      "17,24": 2,
-      "17,25": 2,
-      "17,26": 2,
-      "17,27": 2,
-      "17,28": 2,
-      "17,29": 2,
-      "17,30": 2,
-      "17,31": 2,
-      "17,32": 2,
-      "17,33": 2,
-      "17,34": 2,
-      "17,35": 2,
-      "17,36": 2,
-      "17,37": 2,
-      "18,17": 2,
-      "18,18": 2,
-      "18,19": 2,
-      "18,20": 2,
-      "18,21": 2,
-      "18,22": 2,
-      "18,23": 2,
-      "18,24": 2,
-      "18,25": 2,
-      "18,26": 2,
-      "18,27": 2,
-      "18,28": 2,
-      "18,29": 2,
-      "18,30": 2,
-      "18,31": 2,
-      "18,32": 2,
-      "18,33": 2,
-      "18,34": 2,
-      "18,35": 2,
-      "18,36": 2,
-      "18,37": 2,
-      "19,17": 2,
-      "19,18": 2,
-      "19,19": 2,
-      "19,20": 2,
-      "19,21": 2,
-      "19,22": 2,
-      "19,23": 2,
-      "19,24": 2,
-      "19,25": 2,
-      "19,26": 2,
-      "19,27": 2,
-      "19,28": 2,
-      "19,29": 2,
-      "19,30": 2,
-      "19,31": 2,
-      "19,32": 2,
-      "19,33": 2,
-      "19,34": 2,
-      "19,35": 2,
-      "19,36": 2,
-      "19,37": 2,
-      "20,17": 2,
-      "20,18": 2,
-      "20,19": 2,
-      "20,20": 2,
-      "20,21": 2,
-      "20,22": 2,
-      "20,23": 2,
-      "20,24": 2,
-      "20,25": 2,
-      "20,26": 2,
-      "20,27": 2,
-      "20,28": 2,
-      "20,29": 2,
-      "20,30": 2,
-      "20,31": 2,
-      "20,32": 2,
-      "20,33": 2,
-      "20,34": 2,
-      "20,35": 2,
-      "20,36": 2,
-      "20,37": 2,
-      "21,17": 2,
-      "21,18": 2,
-      "21,19": 2,
-      "21,20": 2,
-      "21,21": 2,
-      "21,22": 2,
-      "21,23": 2,
-      "21,24": 2,
-      "21,25": 2,
-      "21,26": 2,
-      "21,27": 2,
-      "21,28": 2,
-      "21,29": 2,
-      "21,30": 2,
-      "21,31": 2,
-      "21,32": 2,
-      "21,33": 2,
-      "21,34": 2,
-      "21,35": 2,
-      "21,36": 2,
-      "21,37": 2
+      "25,4": 2,
+      "25,5": 2,
+      "25,6": 2,
+      "25,7": 2,
+      "25,8": 3,
+      "25,9": 2,
+      "25,10": 2,
+      "25,11": 2,
+      "25,12": 4,
+      "25,16": 3,
+      "25,17": 2,
+      "25,18": 2,
+      "25,19": 2,
+      "25,20": 2,
+      "25,21": 4,
+      "25,25": 4,
+      "25,29": 4,
+      "25,33": 4,
+      "25,36": 4,
+      "25,38": 4,
+      "25,40": 4,
+      "25,42": 4,
+      "26,4": 5,
+      "26,5": 2,
+      "26,6": 2,
+      "26,7": 2,
+      "26,8": 6,
+      "26,9": 2,
+      "26,10": 2,
+      "26,11": 2,
+      "26,12": 7,
+      "26,16": 6,
+      "26,17": 2,
+      "26,18": 2,
+      "26,19": 2,
+      "26,20": 2,
+      "26,21": 7,
+      "26,25": 7,
+      "26,29": 7,
+      "26,33": 7,
+      "26,36": 7,
+      "26,38": 7,
+      "26,40": 7,
+      "26,42": 7
     },
     "SheetStyle": {
       "FontFamily": 2,
@@ -431,9 +889,37 @@
     }
   },
   "Spans": [
-    "5,1,4,37",
     "3,1,2,18",
-    "10,17,12,21"
+    "25,1,1,3",
+    "26,1,1,3",
+    "25,4,1,4",
+    "26,4,1,4",
+    "25,8,1,4",
+    "26,8,1,4",
+    "25,12,1,4",
+    "26,12,1,4",
+    "25,16,1,5",
+    "26,16,1,5",
+    "25,21,1,4",
+    "26,21,1,4",
+    "25,25,1,4",
+    "26,25,1,4",
+    "25,29,1,4",
+    "26,29,1,4",
+    "25,33,1,3",
+    "26,33,1,3",
+    "25,36,1,2",
+    "26,36,1,2",
+    "25,38,1,2",
+    "26,38,1,2",
+    "25,40,1,2",
+    "26,40,1,2",
+    "25,42,1,2",
+    "26,42,1,2",
+    "27,1,3,43",
+    "5,1,5,37",
+    "11,1,13,24",
+    "11,25,13,19"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -462,5 +948,1166 @@
   "PrintInfo": {
     "PaperSize": {},
     "Margin": {}
-  }
-}//+CG7mlt4M6UQnzXnCeYNIWJ1DFUtR6GcL182B47xGowhSK6aE9Vf48mbWPL7uvHeCgaU0HDvTrTdK88cA+cDsUJMSG2PyUQKZ/B6ptv+9S5Ik+Pvxs5P7NwWyNSzvgd0OvosGR5Fa0BN9Lr37L+2FdXpt43HWgo9k88WHvLySnKX+BVCSYZ8MS2Km430pLSebccPuXGjcUcb1Yy99EEgKfDQ2ZvsCe1n1n8GRqe2LCmmJ12NrFUp0OahmtMqZCGTmjutAyOss8JDOLdqIJDIW1FGAeAEAYTFt7Rh7TPKVsGQEpizWdCkeQrrEGVaEBKxbmcx82F2RCbdPqGYuffzSe3+P0r3AJINCPF3801wW79YKvE2oKE+Qt4KpnSG/dJ/W4xxNNCMQzyGWmV+Hub8gqcWCyrFw8/LNxnJ2/AiE/HOhNU/6f1CDY32zHmrE45FE+jPy2DD6l+qZgWKI0cL3xcglJAAS5qWWr2ivuzyLx3bLNzLGmrlOdrw0XJc9GU5Vn/pNTzpHNYGefZpEnq8gHcZCTJWCyxOBCJxnDAmmdr75MxIBtleTW1lzA75cnKq2hl3gbQINl68/QGsCOmMOD8350pC7c3tBKB8y4+BRzV1UoEKe1kBrRZWyxpvSZIXrxFtYcvT0eeoDbFqLBXUsi3WQ7+HVHpDNo4D/5MEHvvztXoA4wPHO+NMqBas8Nlspsf5zvYU5XO5/99qmDPUKxh+Wu0E1w0slxBCzF42WwjIBGRipKFrgsftFV9WATXnewctbkWYGnitckRXSwHR9BaxkAUHxT6eGUo6bjFd4n/+lL6Rob3yFU9a3NESpeYZzQLCvQIHI+ocAdH00ztRvRK1+D8GzUiQuGGgp7wrsp0/iixMH5mM3BX/MNslxspricXcx39wklHZTIElXVHTzse6xnQac4enQja9g/GsZ5xVN3c+sEvdF0sHxQfcAdxqM5srH5Q5iS5TpfZJcVaygq4ZditRAthBcx7KkaWPtWOMx7vPatQ56aPAg9Dq6A+H7trCjNJLGMo5X5Sckh3GGHqy2XbYrip0qGWJ1Hu1GvIwthpTIGuDEZCust4oCvr/OJAukx0FyGYhi8CoKgcyvN0WHTIrynh/tqV41DgdoAg7VbUzkvO/ZGt+tS6yEI9jXK2XG0LO6SvHUYCq2p0l5X6nIZFMRAU04DTsurfGnrYjsTIBu8LW4FWRoSpjQQXMspNapcDKSAjaanIDBgGvUGE4MhRSJLdc7vHJROM00LSnxxkAjn2t+snhl7ictiTzI9h1YiXYC5ceG6TCdNGcyPLQJGthRbOoXLvjy4WajUvC47eIWyU/Ea/EfUBaVgaiMAgYWy6Rz+FKmh76L5nSfGGIad4jHT7/6yxF+KP5DoNDoufLJi6CVfPIvZNYf4Ak246O2PEuwlf5u+AFWIT2/0NEnr6x516Qg8qdpYaF1JlcxmjSxnz84PqdcqVpIMKgboKT2l0J/dXbwMj4RrwzwS9u6dzVlvU7GbZEefg3ojQ0flh471FrgEv91pNxHtGDcR/mb3ABhnuAOIRbiWXt8/AqUD1ujkXtfgkcs8+WmmSG0Flnmc93a8+sa9nWgbtcqY3OIfy4TZWsXQ6E8lL/SigKu80WSmYOT2CpacEW+jrXGxXtBsdGDRPsupx9D9qin0BtLslX4i0dBHZlgq20wv5UseHV+QzSGBz+UzRHUsypeeAzGxYzZbqUKBOPx7hPHCSkxfMBXAIvJGmr2vEuIiQOj/Mu/X3oqoMv1xBYtapAV9wYVFUtfZXhrPUoxJMMstsJ7ALK8TY9t0r5c4+tdH8br51ufvHSnVvvPzDm/uZZak3umQTzIgBP3i9EqrI40pdGPIilZ9e248a/savXIPdnQIypHjvk1jIbA0dvyzdNcSf+cFclUhhYkoLmHJU/z7ZIL3kR7V2jIxZ3Cyb7cg==|1944
+  },
+  "Charts": [
+    {
+      "ChartType": 22,
+      "DataOrientation": 1,
+      "Tag": {
+        "$type": "Forguncy.Model.ChartDataMapping, ServerDesignerCommon",
+        "DataSeriesMapping": [
+          {
+            "ListViewColumnFormula": "CurrAmount"
+          }
+        ],
+        "ItemsMapping": {
+          "ListViewColumnFormula": "ReportFamily"
+        },
+        "IsDataSourceEnabled": true,
+        "DataSource": {
+          "$type": "ServerDesignerCommon.Model.BindingDataSourceModel, ServerDesignerCommon",
+          "TableName": "V_KR_BillingSharePivot",
+          "BindingInfos": [
+            {
+              "GUID": "07eaef13-e7d6-4f01-81fb-83c59112a63e",
+              "BindingInfo": {
+                "TableName": "V_KR_BillingSharePivot",
+                "ColumnName": "ReportFamily",
+                "GUID": "d743639d-2be0-4a3f-aa52-55ee44f2ace1"
+              },
+              "ColumnName": "ReportFamily"
+            },
+            {
+              "GUID": "1520b48f-0165-4ae3-83ac-2c6b8bb04465",
+              "BindingInfo": {
+                "TableName": "V_KR_BillingSharePivot",
+                "ColumnName": "CurrAmount",
+                "GUID": "5b03c6ad-c391-4f18-94a2-0262ae988fd6"
+              },
+              "ColumnName": "CurrAmount"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_BillingSharePivot",
+              "ColumnName": "FY",
+              "GUID": "a8af20ab-669b-4575-b467-41014524f9bd"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=2026"
+            }
+          },
+          "IsListviewDataSource": true,
+          "CustomColumns": [
+            "ReportFamily",
+            "CurrAmount"
+          ]
+        },
+        "DataSourceListviewName": "514cf0ce-0ee4-44d1-84a0-3cb3f8e30ea5"
+      },
+      "DisplayEmptyCellsAs": 1,
+      "DisplayHidden": true,
+      "ChartColorPalette": {
+        "RepeatAlgorithmTint": [
+          0.0,
+          -40.0,
+          20.0,
+          -20.0,
+          40.0,
+          -50.0,
+          30.0,
+          -30.0,
+          50.0
+        ],
+        "ColorList": [
+          "Accent 1",
+          "Accent 2",
+          "Accent 3",
+          "Accent 4",
+          "Accent 5",
+          "Accent 6"
+        ]
+      },
+      "XAxises": [
+        {
+          "Items": [
+            "AR.NET",
+            "ARJS",
+            "C1",
+            "DataViewsJS",
+            "DocSol",
+            "Forguncy",
+            "SP.NET",
+            "SPCOM",
+            "SPJS",
+            "Wijmo",
+            "AR.NET",
+            "ARJS",
+            "C1",
+            "Consulting",
+            "DataViewsJS",
+            "Discount",
+            "DocSol",
+            "Forguncy",
+            "SP.NET",
+            "SPCOM"
+          ],
+          "UseCustomItems": true,
+          "MajorTickPosition": 0,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false,
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "StyleInfo": {
+            "FontSize": 12.0,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.8
+          }
+        }
+      ],
+      "YAxises": [
+        {
+          "Orientation": 1,
+          "Items": [
+            -10000000.0,
+            40000000.0,
+            90000000.0,
+            140000000.0,
+            190000000.0,
+            240000000.0,
+            290000000.0,
+            340000000.0,
+            390000000.0
+          ],
+          "MajorTickPosition": 0,
+          "LabelFormatter": "General",
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "StyleInfo": {
+            "FontSize": 12.0,
+            "StrokeDashType": 0,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "Visible": false,
+          "Orientation": 1,
+          "AxisPosition": 1,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false
+        }
+      ],
+      "Legend": {
+        "Orientation": 0,
+        "Alignment": 6,
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent",
+          "FontSize": 12.0
+        }
+      },
+      "DataSeries": [
+        {
+          "ChartType": 22,
+          "Values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            58714000.0,
+            75932100.0,
+            150678000.0,
+            4000000.0,
+            3200000.0,
+            -658530.0,
+            39018000.0,
+            115248000.0,
+            348590728.0,
+            15942000.0
+          ],
+          "Name": "CurrAmount",
+          "DataLabelSettings": {
+            "Separator": "\r\n",
+            "ShowBubbleSize": false,
+            "ShowCategoryName": true,
+            "ShowPercent": true,
+            "ShowSeriesName": false,
+            "ShowValue": false
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStretch": "Normal",
+              "FontStyle": "Normal",
+              "FontWeight": "Normal",
+              "Foreground": "Text 1 35",
+              "Formatter": null,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "DataPoints": [
+            {
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 1",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 1,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 2",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 2,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 3",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 3,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 4",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 4,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 5",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 5,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 6",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 6,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 1 -23",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 7,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 2 -16",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 8,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 3 -10",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 9,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 4 -3",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 10,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 5 4",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 11,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 6 10",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 12,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 1 17",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 13,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 2 24",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 14,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 3 30",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 15,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 4 37",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 16,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 5 44",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 17,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 6 50",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 18,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 1 57",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 19,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 2 64",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            }
+          ],
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Accent 1",
+            "Stroke": "Background 1",
+            "StrokeThickness": 1.5
+          }
+        }
+      ],
+      "PlotArea": {
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent"
+        }
+      },
+      "StyleInfo": {
+        "Fill": "Background 1",
+        "Foreground": "Text 1 35",
+        "Stroke": "Background 1 -15",
+        "StrokeThickness": 0.8
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Name": "Chart1",
+      "Location": "749,364",
+      "Size": "410,339"
+    },
+    {
+      "ChartType": 22,
+      "DataOrientation": 1,
+      "Tag": {
+        "$type": "Forguncy.Model.ChartDataMapping, ServerDesignerCommon",
+        "DataSeriesMapping": [
+          {
+            "ListViewColumnFormula": "CurrAmount"
+          }
+        ],
+        "ItemsMapping": {
+          "ListViewColumnFormula": "ReportFamily"
+        },
+        "IsDataSourceEnabled": true,
+        "DataSource": {
+          "$type": "ServerDesignerCommon.Model.BindingDataSourceModel, ServerDesignerCommon",
+          "TableName": "V_KR_BillingSharePivot",
+          "BindingInfos": [
+            {
+              "GUID": "07eaef13-e7d6-4f01-81fb-83c59112a63e",
+              "BindingInfo": {
+                "TableName": "V_KR_BillingSharePivot",
+                "ColumnName": "ReportFamily",
+                "GUID": "d743639d-2be0-4a3f-aa52-55ee44f2ace1"
+              },
+              "ColumnName": "ReportFamily"
+            },
+            {
+              "GUID": "b4c79464-ae2d-4074-a05c-b5602ddb3165",
+              "BindingInfo": {
+                "TableName": "V_KR_BillingSharePivot",
+                "ColumnName": "PrevAmount",
+                "GUID": "2b04b07f-c4b1-4281-80fd-b8d691a69a34"
+              },
+              "ColumnName": "PrevAmount"
+            },
+            {
+              "GUID": "1520b48f-0165-4ae3-83ac-2c6b8bb04465",
+              "BindingInfo": {
+                "TableName": "V_KR_BillingSharePivot",
+                "ColumnName": "CurrAmount",
+                "GUID": "5b03c6ad-c391-4f18-94a2-0262ae988fd6"
+              },
+              "ColumnName": "CurrAmount"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_BillingSharePivot",
+              "ColumnName": "FY",
+              "GUID": "a8af20ab-669b-4575-b467-41014524f9bd"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=2025"
+            }
+          },
+          "IsListviewDataSource": true,
+          "CustomColumns": [
+            "ReportFamily",
+            "PrevAmount",
+            "CurrAmount"
+          ]
+        },
+        "DataSourceListviewName": "63f0c8b1-37c7-4eb0-a076-81489cfe6041"
+      },
+      "DisplayEmptyCellsAs": 1,
+      "DisplayHidden": true,
+      "ChartColorPalette": {
+        "RepeatAlgorithmTint": [
+          0.0,
+          -40.0,
+          20.0,
+          -20.0,
+          40.0,
+          -50.0,
+          30.0,
+          -30.0,
+          50.0
+        ],
+        "ColorList": [
+          "Accent 1",
+          "Accent 2",
+          "Accent 3",
+          "Accent 4",
+          "Accent 5",
+          "Accent 6"
+        ]
+      },
+      "XAxises": [
+        {
+          "Items": [
+            "AR.NET",
+            "ARJS",
+            "C1",
+            "DataViewsJS",
+            "DocSol",
+            "Forguncy",
+            "SP.NET",
+            "SPCOM",
+            "SPJS",
+            "Wijmo",
+            "AR.NET",
+            "ARJS",
+            "C1",
+            "Consulting",
+            "DataViewsJS",
+            "Discount",
+            "DocSol",
+            "Forguncy",
+            "SP.NET",
+            "SPCOM"
+          ],
+          "UseCustomItems": true,
+          "MajorTickPosition": 0,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false,
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "StyleInfo": {
+            "FontSize": 12.0,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.8
+          }
+        }
+      ],
+      "YAxises": [
+        {
+          "Orientation": 1,
+          "Items": [
+            -10000000.0,
+            40000000.0,
+            90000000.0,
+            140000000.0,
+            190000000.0,
+            240000000.0,
+            290000000.0,
+            340000000.0,
+            390000000.0
+          ],
+          "MajorTickPosition": 0,
+          "LabelFormatter": "General",
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "StyleInfo": {
+            "FontSize": 12.0,
+            "StrokeDashType": 0,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "Visible": false,
+          "Orientation": 1,
+          "AxisPosition": 1,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false
+        }
+      ],
+      "Legend": {
+        "Orientation": 0,
+        "Alignment": 6,
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent",
+          "FontSize": 12.0
+        }
+      },
+      "DataSeries": [
+        {
+          "ChartType": 22,
+          "Values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            58714000.0,
+            75932100.0,
+            150678000.0,
+            4000000.0,
+            3200000.0,
+            -658530.0,
+            39018000.0,
+            115248000.0,
+            348590728.0,
+            15942000.0
+          ],
+          "Name": "CurrAmount",
+          "DataLabelSettings": {
+            "Separator": "\r\n",
+            "ShowBubbleSize": false,
+            "ShowCategoryName": true,
+            "ShowPercent": true,
+            "ShowSeriesName": false,
+            "ShowValue": false
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStretch": "Normal",
+              "FontStyle": "Normal",
+              "FontWeight": "Normal",
+              "Foreground": "Text 1 35",
+              "Formatter": null,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "DataPoints": [
+            {
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 1",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 1,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 2",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 2,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 3",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 3,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 4",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 4,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 5",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 5,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 6",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 6,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 1 -23",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 7,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 2 -16",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 8,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 3 -10",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 9,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 4 -3",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 10,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 5 4",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 11,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 6 10",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 12,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 1 17",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 13,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 2 24",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 14,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 3 30",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 15,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 4 37",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 16,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 5 44",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 17,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 6 50",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 18,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 1 57",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            },
+            {
+              "PointIndex": 19,
+              "IsAutomaticStroke": false,
+              "IsAutomaticFill": false,
+              "StyleInfo": {
+                "Fill": "Accent 2 64",
+                "Stroke": "Background 1",
+                "StrokeThickness": 1.0
+              }
+            }
+          ],
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Accent 1",
+            "Stroke": "Background 1",
+            "StrokeThickness": 1.5
+          }
+        }
+      ],
+      "PlotArea": {
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent"
+        }
+      },
+      "StyleInfo": {
+        "Fill": "Background 1",
+        "Foreground": "Text 1 35",
+        "Stroke": "Background 1 -15",
+        "StrokeThickness": 0.8
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Name": "Chart2",
+      "Location": "1164,365",
+      "Size": "416,338"
+    },
+    {
+      "ChartType": 7,
+      "DataOrientation": 1,
+      "Tag": {
+        "$type": "Forguncy.Model.ChartDataMapping, ServerDesignerCommon",
+        "DataSeriesMapping": [
+          {
+            "ListViewColumnFormula": "Target"
+          },
+          {
+            "ListViewColumnFormula": "Actual"
+          }
+        ],
+        "ItemsMapping": {
+          "ListViewColumnFormula": "MonthLabel"
+        },
+        "IsDataSourceEnabled": true,
+        "DataSource": {
+          "$type": "ServerDesignerCommon.Model.BindingDataSourceModel, ServerDesignerCommon",
+          "TableName": "V_KR_MonthlyTrend",
+          "BindingInfos": [
+            {
+              "GUID": "7f333222-64fb-4d4a-9892-5b8b48549c2d",
+              "BindingInfo": {
+                "TableName": "V_KR_MonthlyTrend",
+                "ColumnName": "Target",
+                "GUID": "cf5fff11-8b6f-4637-b136-4213c67a72c0"
+              },
+              "ColumnName": "Target"
+            },
+            {
+              "GUID": "eed26b45-6102-41cc-ae93-3d90cfdf360b",
+              "BindingInfo": {
+                "TableName": "V_KR_MonthlyTrend",
+                "ColumnName": "Actual",
+                "GUID": "8a9fcefd-73ed-4a89-afe8-1226c60d2945"
+              },
+              "ColumnName": "Actual"
+            },
+            {
+              "GUID": "5da66bf2-369b-4ec7-be1f-3d10415fc203",
+              "BindingInfo": {
+                "TableName": "V_KR_MonthlyTrend",
+                "ColumnName": "MonthLabel",
+                "GUID": "217e6d1b-d76e-4e20-8646-f24888587409"
+              },
+              "ColumnName": "MonthLabel"
+            }
+          ],
+          "IsListviewDataSource": true,
+          "CustomColumns": [
+            "Target",
+            "Actual",
+            "MonthLabel"
+          ]
+        },
+        "DataSourceListviewName": "2c7866d8-42ee-4a08-af95-c3e64f6135f7"
+      },
+      "DisplayEmptyCellsAs": 1,
+      "DisplayHidden": true,
+      "ChartColorPalette": {
+        "RepeatAlgorithmTint": [
+          0.0,
+          -40.0,
+          20.0,
+          -20.0,
+          40.0,
+          -50.0,
+          30.0,
+          -30.0,
+          50.0
+        ],
+        "ColorList": [
+          "Accent 1",
+          "Accent 2",
+          "Accent 3",
+          "Accent 4",
+          "Accent 5",
+          "Accent 6"
+        ]
+      },
+      "XAxises": [
+        {
+          "Items": [
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec",
+            "Jan",
+            "Feb",
+            "Mar"
+          ],
+          "UseCustomItems": true,
+          "MajorTickPosition": 0,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false,
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "StyleInfo": {
+            "FontSize": 12.0,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.8
+          }
+        }
+      ],
+      "YAxises": [
+        {
+          "Orientation": 1,
+          "Items": [
+            0.0,
+            50000.0,
+            100000.0,
+            150000.0,
+            200000.0,
+            250000.0,
+            300000.0,
+            350000.0
+          ],
+          "DisplayUnit": 1000.0,
+          "MajorTickPosition": 0,
+          "LabelFormatter": "General",
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "StyleInfo": {
+            "FontSize": 12.0,
+            "StrokeDashType": 0,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "Visible": false,
+          "Orientation": 1,
+          "AxisPosition": 1,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false
+        }
+      ],
+      "Legend": {
+        "Orientation": 0,
+        "Alignment": 6,
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent",
+          "FontSize": 12.0
+        }
+      },
+      "DataSeries": [
+        {
+          "ChartType": 7,
+          "Values": [
+            221123.0,
+            143053.0,
+            171815.0,
+            217978.0,
+            96948.0,
+            290480.0,
+            193821.0,
+            189803.0,
+            143717.0,
+            175375.0,
+            188684.0,
+            175368.0
+          ],
+          "Name": "Target",
+          "DataLabelSettings": {
+            "ShowBubbleSize": false,
+            "ShowPercent": false,
+            "ShowSeriesName": false,
+            "ShowValue": false
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStyle": "Normal",
+              "FontWeight": "Normal",
+              "Foreground": "Text 1 35",
+              "Formatter": null,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Accent 1",
+            "Stroke": "Accent 1",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "ChartType": 7,
+          "Values": [
+            228540.0,
+            145416.0,
+            176340.0,
+            248667.0,
+            133330.0,
+            113401.0,
+            109302.0,
+            263794.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Name": "Actual",
+          "DataLabelSettings": {
+            "ShowBubbleSize": false,
+            "ShowPercent": false,
+            "ShowSeriesName": false,
+            "ShowValue": false
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStyle": "Normal",
+              "FontWeight": "Normal",
+              "Foreground": "Text 1 35",
+              "Formatter": null,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Accent 2",
+            "Stroke": "Accent 2",
+            "StrokeThickness": 0.0
+          }
+        }
+      ],
+      "PlotArea": {
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent"
+        }
+      },
+      "StyleInfo": {
+        "Fill": "Background 1",
+        "Foreground": "Text 1 35",
+        "StrokeDashType": 8,
+        "Stroke": "Background 1 0",
+        "StrokeThickness": 0.8
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Name": "Chart4",
+      "Location": "43.474626639183384,369.04761904761904",
+      "Size": "680,339"
+    }
+  ]
+}//5KRg4QmfvTLkQZoaCQptvNQNUx1iUacocgaF79QJuRUPaokq5WgXTAQniQ5xLAJXo2+Zqwo2Oi4kBMkSMddzpjAKmjtSxttn5JY897FrbW+7SQ+uvGjSJ4vCc9D72djTCfZzRY7VjDXS6zAFKpGNa9nWZKkdCBVkmiSxIB2ufGdAoSTvGFyO9apeKc1oOT5IdSfuuXFXF4Y4D3slgodCG9+/thudQ4HTX4QmbDIk8b39x0+3OOQsaM0IjeIkpCosSur+Ml7NLa2YlEVateOniXXtBC2KkOAUdbslzp0UAGnmAYZNu/4KcmJ5ArE2UWuTmakXiVdVnO1Koi7rH9QK4rYWGhvfZ+plEnclNDqzerNina1fwhb4NbrVEr+KfLvtEctO7cNFPX97PCfmClWUXROZL3tC4HdjB7tBuJOqUNHCMdON1Y0w4jbaDm/cvEU6fxooY2hJM1RH9ue/DrLS/gTsqYMNl2ZKn+u/01KVDjg9Pub77tFDZFEefHXYPfoJvGL9uugA7hEWFdHJYhie3jCiHDNpmw8SKkr8Suk697tUnhlBBf4MgKBsTrHdSohhOVAzBzanREcg0LvIenRPsmd82Fv27Su+F4HypA5z2KxMVfG2U89XdpH2ZMSlfDzXksV2M2vtIV30vzzjtmYqQtTsO7AR5s7YLECd5OHgnUL180FV8gPaD7ZEJxQ6nFKSgwrY5aHAtgaWBWNyw04c3RoqpbDRl6pXu7RMjn2vNsbQhVJq4gWAC53rR3J1otNr4owOvobrv4Nei7ZwxI1jcgX8PBnjBlAI5qmd/QvrLVSJyg9uU/uD+jtSlAGIyf5GOmyz3qu94j8Hv05juWkTTjdtBvqGNhD5GSI0XkbVMyDKHLRrnlf7PXYc5egqtW5LfRyRIYwlxSReeIWTAuc6OQXbDYdfXmKnaW6LVE4M17pNmgOgqYCg/uLv3A54+mK151lVFzceXyrEg4lqsiPvCKZ+ZABOdIGulhWS7Rh5YNLA98aro6T7Jkdk2g+k+nrrVhb73ifq/OCXDmLTAzblpQJruv/pMOXQxOJG0HCkUGAqFsu8ee3LQ9PMJsgpep9/+WcCqzmmM9hOYownuHysMKw7OqcuoSlvlLyFRcBe3kP8CB4zKM5KPhYC+otPm1C3D2aJNr2cjlAdt5QdtMy3HcSbX2kpZSCBObqc07pyr3kHfS32+JbyewM2SX4favv8iV7hurhRNuCzSlzRgs4s2q37An6Yjn1OIB4vfjPo+JDmevAHmyEoF/SXufLjo3iW3sS8qfHZneX+LSoBgGSQA9Dj4yYR7dh5RjoamJZ9Ib/45JWKQEaeZZNRDtat21yq0QMthfWkPVVaNaE6MR5psh61XxnyzDXS1/hhduPhIeHnaC/epFx2TSip+e6I+y7MWdJXhgKU7e+kgZ0z0HhtBvZJpg18mqlYdGTBblBFi6w6sm8ux8mMacyGhhlSywf23xYguWXcUKr98sc/cmhTp/Z7wbDy5THcJPl7uCtTzdr1xGxqrI07I4wBi6MBOuRpECsG2h6+NKvAjupxvV5QezR6PArvw32l9ACju2jwJDWjbxWDQzrFv63miOK7AdOCfptPHIicofFYULtXbCtsyw3yC9LjKJHQRva2yh8dzmlic0mPmcscsSsaNjF1HBRef0BOhRaIjJI/hmAdw5n77fPL6kMspJZeKYKiJc4ArN9qUYeRlMwdjOkKuhxxf6ccMujPzY6ivMua9MUJc5MRR8YScbk68phY74fyhusMn2aM5TWhvw8Ozpt3aKJtMqdLdtHuKa7inxF0N5B2Ze6zgcxJRo41zx23KYwOQ3Xsz5WxTJOOoTRm1953uwoCRSCLBiCVbEjwNKkFF/tvpAnKK+3m8Shde5+1z/rXSknGjzH21ctHmeu26KgpCEYLd1Ek2fXvT+KyrEeo/DC7ZNjr2g==|1944
