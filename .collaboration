@@ -6,194 +6,514 @@
   },
   {
     "ModuleName": "Table/M_KR_ProductMap",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790449+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\M_KR_ProductMap.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/M_Period",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9789602+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\M_Period.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/T_KR_ImportBatch",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790501+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\T_KR_ImportBatch.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/STG_KR_SalesLine",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.979053+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\STG_KR_SalesLine.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/T_KR_SalesLine",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790558+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\T_KR_SalesLine.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/T_KR_RevSchedule",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790576+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\T_KR_RevSchedule.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/T_KR_Adjustment",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790595+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\T_KR_Adjustment.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/T_KR_HistMonthly",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790621+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\T_KR_HistMonthly.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/T_AuditLog",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790647+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\T_AuditLog.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/T_KR_Target",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790669+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\T_KR_Target.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/M_KR_TargetVersion",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790707+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\M_KR_TargetVersion.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "Table/T_KR_HistSales",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790731+09:00",
     "ModuleType": 7,
     "IconType": 24,
+    "ToRemoveFiles": [
+      "Tables\\국내\\T_KR_HistSales.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_StgClassified",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790756+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_StgClassified.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_RevSchedule",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790792+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_RevSchedule.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_OpenMonth",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790818+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_OpenMonth.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_StockFlow",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790926+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_StockFlow.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_FYSummary",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9790969+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_FYSummary.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_AllocTable",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791004+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_AllocTable.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_BillingYear",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791049+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_BillingYear.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_AllocSummary",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791077+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_AllocSummary.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_ProductMonthly",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791105+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_ProductMonthly.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_TargetLong",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791134+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_TargetLong.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_BillingProduct",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791163+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_BillingProduct.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_BillingTable",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791193+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_BillingTable.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_BillingRate",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791224+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_BillingRate.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_BillingShareLong",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791266+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_BillingShareLong.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_BillingSharePivot",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791299+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_BillingSharePivot.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_SalesLineList",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791333+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_SalesLineList.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_BillingAll",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791366+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_BillingAll.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_FlowStockBA",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791399+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_FlowStockBA.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_FlowStockBA_FY",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791433+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_FlowStockBA_FY.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
     "ModuleName": "TableView/V_KR_MonthlyTrend",
+    "State": 1,
+    "LockedBy": {
+      "UserName": "AzureAD\\NancyKim",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:20:51.9791468+09:00",
     "ModuleType": 23,
     "IconType": 26,
+    "ToRemoveFiles": [
+      "Tables\\국내\\V_KR_MonthlyTrend.json",
+      "ForguncyDB.sqlite3"
+    ],
     "ExclusiveType": 0
   },
   {
