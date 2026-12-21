@@ -338,18 +338,8 @@
   },
   {
     "ModuleName": "PCPage/SalesLines",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "AzureAD\\EllaPark",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-21T11:02:28.13883+09:00",
     "ModuleType": 1,
-    "IconType": 1,
-    "ToRemoveFiles": [
-      "Pages\\국내\\SalesLines.json",
-      "Pages\\국내\\SalesLines.rd"
-    ]
+    "IconType": 1
   },
   {
     "ModuleName": "PCPage/AddProduct",

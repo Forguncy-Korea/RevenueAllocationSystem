@@ -438,7 +438,27 @@
           "TableName": "V_KR_SalesLineList",
           "ColumnName": "FY",
           "GUID": "4921cd04-a642-430b-a0ae-679cf1ef7020"
-        }
+        },
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_SalesLineList",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "FY",
+                "GUID": "401bbecf-bc3a-4bae-9687-9b267b5aa96b"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=SalesLines!F4"
+              }
+            },
+            "ID": "20e9594198c842e18b988a4357c945b9",
+            "BreakpointIdentity": "9f4357c7-34fc-452e-a426-4ddda48792d6"
+          }
+        ]
       }
     },
     "3,13": {
@@ -468,7 +488,46 @@
             "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
             "SerializeProperty": "=SalesLines!F4"
           }
-        }
+        },
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_SalesLineList",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+              "SubConditions": [
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "CompareType": 3,
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_SalesLineList",
+                    "ColumnName": "SaleDate",
+                    "GUID": "4fab95bc-b536-4672-b0bf-5d24e0f4b940"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=SalesLines!N4"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "CompareType": 5,
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_SalesLineList",
+                    "ColumnName": "SaleDate",
+                    "GUID": "ecf2ea6a-4cc2-4df0-82b6-3bc0940d9b70"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=SalesLines!T4"
+                  }
+                }
+              ]
+            },
+            "ID": "16c265db625246e0a9a90796067f5095",
+            "BreakpointIdentity": "5b272c7e-590c-4995-a9c2-35aee870079a"
+          }
+        ]
       }
     },
     "3,19": {
@@ -516,31 +575,86 @@
               }
             }
           ]
-        }
+        },
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_SalesLineList",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+              "SubConditions": [
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "CompareType": 3,
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_SalesLineList",
+                    "ColumnName": "SaleDate",
+                    "GUID": "0fd15961-b9f7-465a-af31-a47a9fae49df"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=SalesLines!N4"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "CompareType": 5,
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_SalesLineList",
+                    "ColumnName": "SaleDate",
+                    "GUID": "d796dad6-af9f-469a-8498-eccbe9552283"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=SalesLines!T4"
+                  }
+                }
+              ]
+            },
+            "ID": "417929ed3fea4793887d1fa0f532bc42",
+            "BreakpointIdentity": "68f7bd52-d1c0-4b43-8521-ee3db23aedc8"
+          }
+        ]
       }
     },
     "3,28": {
       "CellType": {
         "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
         "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
-        "Items": [
+        "IsBounding": true,
+        "DataSource": "V_KR_SalesLineList",
+        "ValueColumnBindingInfo": {
+          "TableName": "V_KR_SalesLineList",
+          "ColumnName": "Division",
+          "GUID": "8f883ecf-888a-4eeb-8fc4-c60f04fd3362"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "V_KR_SalesLineList",
+          "ColumnName": "Division",
+          "GUID": "c30d9285-060f-43e3-8a74-122a16c03aca"
+        },
+        "CommandList": [
           {
-            "Value": "전체",
-            "DisplayValue": "전체"
-          },
-          {
-            "Value": "DS",
-            "DisplayValue": "DS"
-          },
-          {
-            "Value": "ES",
-            "DisplayValue": "ES"
-          },
-          {
-            "Value": "기타",
-            "DisplayValue": "기타"
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_SalesLineList",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "Division",
+                "GUID": "df08df61-781c-428a-8cc1-8423c358072e"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=IF(SalesLines!AC4=\"전체\",\"\",SalesLines!AC4)"
+              }
+            },
+            "ID": "75bbe04d973447a1950273203b5871fe",
+            "BreakpointIdentity": "47b06212-d9c1-4bae-8056-0f8168682a74"
           }
-        ]
+        ],
+        "AddNullItemWhenBinding": true,
+        "NoneItemText": "전체"
       }
     },
     "3,34": {
@@ -558,7 +672,29 @@
           "TableName": "V_KR_SalesLineList",
           "ColumnName": "RecogType",
           "GUID": "6e09d401-b580-4e41-9fb1-2ec5a4a7559d"
-        }
+        },
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_SalesLineList",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "V_KR_SalesLineList",
+                "ColumnName": "RecogType",
+                "GUID": "9c710f04-13cf-4d41-8a75-fd97c6e512a8"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=IF(SalesLines!AI4=\"전체\",\"\",SalesLines!AI4)"
+              }
+            },
+            "ID": "1db4de1c2a774ee3a09f65aafcb2e997",
+            "BreakpointIdentity": "dc5a57fb-5381-42f2-a1ba-f06d096c5695"
+          }
+        ],
+        "AddNullItemWhenBinding": true,
+        "NoneItemText": "전체"
       }
     },
     "3,37": {
@@ -570,37 +706,99 @@
           }
         ],
         "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
-        "WaterMark": "거래처 End-user 품명 전표번호"
+        "WaterMark": "거래처 End-user 품명 전표번호",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "V_KR_SalesLineList",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+              "SubConditions": [
+                {
+                  "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+                  "CompareType": 6,
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_SalesLineList",
+                    "ColumnName": "CustomerName",
+                    "GUID": "c0f23fb3-8581-4959-9d4e-1a5cf3b32637"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=SalesLines!AL4"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+                  "CompareType": 6,
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_SalesLineList",
+                    "ColumnName": "EndUser",
+                    "GUID": "6b05c533-c6c6-474f-89ff-ec309ca40b3c"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=SalesLines!AL4"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+                  "CompareType": 6,
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_SalesLineList",
+                    "ColumnName": "ProductName",
+                    "GUID": "91926987-6f1f-4078-99e0-f4e784dd8964"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=SalesLines!AL4"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+                  "CompareType": 6,
+                  "ColumnBindingInfo": {
+                    "TableName": "V_KR_SalesLineList",
+                    "ColumnName": "SlipNo",
+                    "GUID": "a9c38a5a-bcd9-4a64-8f5e-4aaa33974bdc"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=SalesLines!AL4"
+                  }
+                }
+              ],
+              "RelationType": 1
+            },
+            "ID": "75a8cb1165ba40e3be474763bde29a8e",
+            "BreakpointIdentity": "c4b94d03-896a-453f-b1df-8f8572a7692d"
+          }
+        ]
       }
     },
     "3,54": {
       "CellType": {
         "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.ExportListViewToExcelCommand, ServerDesignerCommon",
+            "BreakpointIdentity": "1437c59e-357e-43f5-805f-fd0e84a9b90b",
+            "ListViewName": "국내계약라인",
+            "NewOtherName": "",
+            "IsOnlyExportValue": false
+          }
+        ],
         "Text": "Excel 다운로드",
         "TemplateKey": "_RS_Success3"
       }
     },
     "5,1": {
       "ListViewInfo": {
-        "Name": "리스트뷰1",
+        "Name": "국내계약라인",
         "TableName": "V_KR_SalesLineList",
         "RowIndex": 5,
         "ColumnIndex": 1,
         "RowCount": 34,
         "ColumnCount": 60,
-        "SqlCondition": {
-          "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
-          "CompareType": 6,
-          "ColumnBindingInfo": {
-            "TableName": "V_KR_SalesLineList",
-            "ColumnName": "Division",
-            "GUID": "9a5e02c4-296b-457d-a016-2e40303d5a5b"
-          },
-          "Value": {
-            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-            "SerializeProperty": "=IF(SalesLines!AC4=\"전체\",\"\",SalesLines!AC4)"
-          }
-        },
         "OrderByCondition": {
           "OrderByColumns": [
             {
@@ -1032,4 +1230,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//kX8axVivn/JkrYS31pnVob9V/SC2pGWesJajH2LfTZaForSfoOCDBqG4TijyTDuZIy8lsvG01G8/QONfnS8RJls7Yd+YF05vHcF4QpsGsZtcIusn+3auwtB12LxEmSSnGGPl3SDmpfD+9KCyFSaQswlDz8jXFsTf6SVvaou6H5UzWYdl9rRGn6EJk2urRa3N6rGusX0awGOgHaFtrbsde425DMVFr9zChELlUpvcWjSpCROCGWhD2jy99Yqh06l2oAMI9MLtZ8GZrEdMUlIHvgsxxWIJEwSIHWogM4qK/GMXdj9WYyGkQ8+zRf9l8PpL6YQuENneu3gIpeZS898TWc5Sh0/AwUKrx3IrdGqDS2KoY/zrtXY9hMze6YIe8CkeH1+huUgogwPzWMFNMXH6pGviLbjO5jPUqlMUY+cCn/qaeZ3lVqbSFVOF06APyKkwzTYqv4NukxaXuwXyfrdTFd4JQ07zs10/6CEqOMDqTEEIWj5QBzGPt1R9x4DX3E++W+i+FhTSYEX2nULrzvWi3noHFYo3NT1xEUl5/JnKw4+b1EoVPwleypMDn6hlQjDBSTpKchgdeStmOgDXr7ZpnO2k+f/dm7TrUDdac3lpwQemLEEfGlCqpsyj7/CwXegwq2pYpTJjdjlysgsBWxhoEZo9hIbFAZZM+CxulUprGWolv+QBLNUOWjSurYTr1lCrSJ//ue/t9J3t+c5Vlj9vrgJay9UVnk8QDwngQRBks6s/AViP92dPKr7KBjwj6doQHa7xjrfZclQHNdqsfz+nd572b4YsOFtLCfQC81gx0oNAGpOok1pv6X3xZd90sUIynR4g8mjGMOhYDiOpYjpRMWXNWrpu+FhtY5j2408lHCq0D5D7gv2SH99CzLzSV1UcyJPkO0XrsCZUh9bIQwgv8vViXei1HZvxRrao677+NZhRvETYfI9q0CuGOdwFVXwkvkHcEuBuR370Y3/6P4VhdO5WsC51bwRw13rw387d0QITErof3lv4DFivLY3d7uKVYxVTx0BWZazJvsFnX25iTcC7PAmVIDlqUJTgjQyiQ86EH3k7W3wgPkUuAk1YmrcaZBd1N2d0yoQA4cCQz9eFZTdVCD4lPEgvrpPd197cBCQTQUSv0KnlPnE25HZR4IjrXuD3z1IjUC0mzUsIa+yLxMVhS+dwubkorDEDd5Gh4I628TpAjTBLxuGjUZFd60eO12A3Tx5iuqhHOrw6STqcenDHFXll05oLwYv5UpfMjswEnUmOOb811E/mRSYAzsjXfw7phhvTnpbN14dOHNmIRmzvPzEsEuSQdC9w91Z1xLWrpEdlcXDOnTruXv61td/WqGKjATCnx6eLqfAo3lThLy4OvymEB+caeWYgyQ4b7JOI4En6njeatRiZ3Qgvh8iLvJBPOPvEMcQXFfTUhjixmw1cFGt+985ElcO7loWlhi6KDBFY4D9mntoQYcRwGr2NoiggGZAsnrF634ncB42OTGDhioUngURweV/OhuSWKFb6Pdm0QnlbTgO9dsDji3BCHkrqlLzu/9L1cxI78HYYUulq56hOzQeceuUtHDm+Eo7Rbm1jreATyZ9MZo+h7/gF+vNnf10CSibJp6PELQagCNboyLUhQMlJ7Ohoklub7zzWhDhI+zAI/UGYEjxmf9IQxmK3NDEkU+1syBXQYkdr/tfS4S8kH98MNKWLnrSM4JT+8z1hz4ujYMRgItzEzb5VxJ2HK8mfWPwbcB87FO+9UKh8iOQpb/BXQKGIuI3KzZUOoAkRRuWmsPvGWrtPdNtmcYzPvPrQLHz0GThH9c+Aa603YBHafnbGPLgYux+3fB1NDENv8RVJ+4F/C+yEqKvXDY1LJu43ufuM/RPImfkE3LVjShmSLpYeo5zCuxA3tWqXVIz4pG5y7ZhvgbPqcUv1OBpfxcLPy+Jsj3bIqK6YDg==|1944
+}//0Hs4Y0cKBmfpCcPt7JFA0QOvJFNDrTL/RQHy8o1sR1mGjhoxu2BvxqkCTpm2HQiiMjGxIlQHehh2FPPa6J6OVf+T9mUC7lxfx816B7uNnAbDTgOedUuOT5wcL3i9Q8ZtGkPVI3gKs4shz5dYm4glsMoJlTJIR94GJG1XsokqP/sq9fzeHe3KVfR4h85jcHlDbfyOb/5rgqj95Ib7bH1TqkkRg6aJt+YepXjdq07DeEAxribv1WbmysYvRdYAN99pTEFLyej/S867Hjkxcluq7w3nTtOSizdlAtyWhO1Tg5vPgSpCyffd3xa5cq4m3DIiteFUT2o9Wp3uhLwJ3XtEJw51KXp5cj33EEa2HKrnQKZ7LE8ihppb/Ki/14zn4UsRFl66VyQxy1g7uKCSdCzKQn4k1eqJLbtLlMNvlkL39zjNmwYX0kt8JEFw4fkKI+YqAXMrI5k2TOihGYwF64WpZyOQx7c5ywtpw10BAIX9riD687bSEjwVbF7aw/x7sbnRHZX8wgOEs2d/u7tzSni36c+//Kk87W6OeM0nXGwX20fO04FZlhPlW4UbLaTt5H1rkeKYy85QxbeYSo0Vp6FWJ32383TfLtQubpxA/Vq8unZJyG+k6MSf+HHquY5YtF56KYPI/VzdQxZXdU30ySrTYpqBjlOIwzQfdkTy96aMOILJmhyfd1Ve2S7eHE48nH/Ea1SbTl+kaKq47iYgTCxRBlhc8rYGfbzhVxEDvHdk6ujjnTgW7C6vEiT7124DZzOHSjqq/d7a2+4qdqGiwinZkMB9A6C6N/HkTxWeCTllMwcxJA0A+2YVyXm+9c/PTIPnuFEl5NofH/WoIGhlRpMAFvAr9ayJx406itpGBrqfcfdGrdvPT8aEHiL466TkO28KI4O/0jnr8apHJItVP+0tygeAQEzasnyC62z+qRb325ZExgcx0FSgdKDwTwpiBxVLX7KzZO3aIdPybfaeV//TE+GLsaKVbP+ySkJnptK98oOtmq8Jk1p7Mrh6vQRMcKCBk32mLJBIfGagLMP1bontsxacTvgIvJF5fb/IYHRf+XDsUxLflSFOup6VCQLYo0MebRy4eAJUzjQagp/lYtFwXFynVWzhu0ATfDeFkY5JtS9Tzr8LsNbFppcBnSM6wMZy0ILLCtzvQXzgJsCfjnUsGcDMNdTjRPZ/fHH6mqLGZSDb9X0m+A01MIgMMcKQwpuYdLHNucYMN7TLLjE+6bCJdnsd0bv5/EYyUrqyCq1ygzxULnjPuOQHVCQMoFwOO/c2WTEZMUnhy2VlljFIBzu3feAJOUlt7rX2mWslBHsWgk1GW5MISbWmBhxvmE9uXgBjiJN60hZJsB+L4EUvlbv+iGdzGpeSfQdOOdRthTD05LJc03slcSWZBBu29nl/H/HeYtUxmWBBlph7Mm/6RqpMguOuKlIdHd9mXfKTqXvRi+2llxgEaltInR5c9EgU/QvGI8oIAaJfMOEkGGj9W/cWbInRa0VuW5dDL0IDUgxmEONyQ6dX9ROEc/Nr3VAT0/4GlrQWFD3fuf0ooqQMcTts9rQDeDaMYlzupRI09SZ9DYPacXc+acajYVIeGn4Xlr9c5IOfYk81UKTdu+noIDpvnvFtfTCkKlf7zorV+Iqti64o/9GSBmn9dP1XmEN3nmuer5MyCHoCqifj/6LexnPDjWgZXpFShNKq1g3emFOvFaR3w3J2tqCr6omL6vKrjjui2rxb4AYG7g/2KeB/w4AZzTkCsvbQJGWtG95G1iKdWgCENwld3r0ICQgelcHxFURK33XV7KMcY3cI6YvWZfTvkMJAPOQ16kZ6yx3zkuh/hbsW7JZgKZka+Bk1xaRvlVuuMFxOWB6cPrmt3LEM/Sl8oOm+Z6sCXlzJ1iD8qE/s70k2B/W0xfBq8O8Y/awjVl98ANbevoC6R6sTDA2luuasiQ==|1944
