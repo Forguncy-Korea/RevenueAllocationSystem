@@ -52,7 +52,7 @@
         }
       }
     },
-    "Count": 48,
+    "Count": 52,
     "DefaultSize": 32.0
   },
   "Cols": {
@@ -64,22 +64,22 @@
       },
       "16": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 16.0
+          "DesignLengthInPixel": 48.0
         }
       },
       "17": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 16.0
+          "DesignLengthInPixel": 45.0
         }
       },
       "18": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 18.0
+          "DesignLengthInPixel": 41.0
         }
       },
       "19": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 30.0
+          "DesignLengthInPixel": 39.0
         }
       },
       "20": {
@@ -94,22 +94,22 @@
       },
       "35": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 81.0
+          "DesignLengthInPixel": 31.0
         }
       },
       "37": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 59.0
+          "DesignLengthInPixel": 32.0
         }
       },
       "38": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 40.0
         }
       },
       "39": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 34.0
         }
       },
       "40": {
@@ -119,7 +119,7 @@
       },
       "41": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 45.0
         }
       },
       "42": {
@@ -129,7 +129,7 @@
       },
       "43": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 38.0
         }
       },
       "44": {
@@ -139,61 +139,50 @@
       },
       "45": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 44.0
         }
       },
       "46": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 44.0
         }
       },
       "47": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 44.0
         }
       },
       "48": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 44.0
         }
       },
       "49": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
-        }
-      },
-      "50": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
-        }
-      },
-      "51": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
-        }
-      },
-      "52": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
-        }
-      },
-      "53": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
-        }
-      },
-      "54": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 72.0
+          "DesignLengthInPixel": 44.0
         }
       }
     },
-    "Count": 60,
+    "InLogicalVisibleIndexes": [
+      21
+    ],
+    "Count": 50,
     "DefaultSize": 32.0
   },
   "Values": {
     "1,1": "대시보드",
-    "11,1": "`"
+    "3,21": "월라벨",
+    "42,1": "Month",
+    "42,4": "Spread.NET",
+    "42,8": "SpreadJS",
+    "42,12": "Spread COM",
+    "42,16": "C-1",
+    "42,23": "AR",
+    "42,41": "Service"
+  },
+  "Formulas": {
+    "3,21": "IF(기준일자.기준월=\"\",\"\",CHOOSE(VALUE(RIGHT(기준일자.기준월,2)),\"Jan\",\"Feb\",\"Mar\",\"Apr\",\"May\",\"Jun\",\"Jul\",\"Aug\",\"Sep\",\"Oct\",\"Nov\",\"Dec\"))",
+    "4,21": "IF(기준일자.기준월=\"\",\"\",IF(VALUE(LEFT(기준일자.기준월,4))-IF(VALUE(RIGHT(기준일자.기준월,2))<4,1,0)=2026,\"Actual\",\"Sales\"&(VALUE(LEFT(기준일자.기준월,4))-IF(VALUE(RIGHT(기준일자.기준월,2))<4,1,0))))"
   },
   "AttachInfos": {
     "3,1": {
@@ -251,7 +240,7 @@
             "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
             "Width": 89.0,
             "Height": 32.0,
-            "Name": "DropDownList1",
+            "Name": "회계연도",
             "AttachedInfo": {
               "CellType": {
                 "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
@@ -268,10 +257,45 @@
                   "ColumnName": "FY",
                   "GUID": "ec6d879d-c346-48f8-b530-3a03aecbaa31"
                 },
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+                    "TargetTableName": "V_KR_SalesLineList",
+                    "SqlCondition": {
+                      "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                      "ColumnBindingInfo": {
+                        "TableName": "V_KR_SalesLineList",
+                        "ColumnName": "FY",
+                        "GUID": "01ceae48-5fb0-46dd-a5d6-3b5dc6d610df"
+                      },
+                      "Value": {
+                        "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                        "SerializeProperty": "=Dashboard!기준일자.회계연도"
+                      }
+                    },
+                    "ID": "f08ba9745bf14a9aa495cd430a37ced7",
+                    "BreakpointIdentity": "32397716-d5e4-4029-a254-721a72fb4dae"
+                  },
+                  {
+                    "$type": "Forguncy.Model.SetCellPropertyCommand, ServerDesignerCommon",
+                    "PropertyItemsList": [
+                      {
+                        "TargetCells": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=Dashboard!기준일자.기준월"
+                        },
+                        "Value": "%Null%"
+                      }
+                    ],
+                    "BreakpointIdentity": "0d6bc96d-6351-4c96-b805-2601390764a5"
+                  }
+                ],
+                "CellDefaultValue": 2026,
                 "AddNullItemWhenBinding": true,
                 "NoneItemText": "전체"
               }
-            }
+            },
+            "Value": 2026
           },
           {
             "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
@@ -297,12 +321,13 @@
           },
           {
             "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
-            "Width": 92.0,
+            "Width": 147.0,
             "Height": 32.0,
-            "Name": "DropDownList2",
+            "Name": "기준월",
             "AttachedInfo": {
               "CellType": {
                 "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+                "AutoFilter": 1,
                 "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
                 "IsBounding": true,
                 "DataSource": "V_KR_SalesLineList",
@@ -315,9 +340,33 @@
                   "TableName": "V_KR_SalesLineList",
                   "ColumnName": "SaleYM",
                   "GUID": "8e09bb4b-9655-4d56-b015-695a8279db78"
-                }
+                },
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+                    "TargetTableName": "V_KR_SalesLineList",
+                    "SqlCondition": {
+                      "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                      "ColumnBindingInfo": {
+                        "TableName": "V_KR_SalesLineList",
+                        "ColumnName": "FY",
+                        "GUID": "2d1426b7-21d6-4f2b-a0df-d4dbe87b62cc"
+                      },
+                      "Value": {
+                        "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                        "SerializeProperty": "=Dashboard!기준일자.회계연도"
+                      }
+                    },
+                    "ID": "88a71e2b13e4478e8be31a0dfdd310d7",
+                    "BreakpointIdentity": "069ce71e-9da7-4fa7-9128-b1ae4252a338"
+                  }
+                ],
+                "CellDefaultValue": "\"2026-11\"",
+                "AddNullItemWhenBinding": true,
+                "NoneItemText": "전체"
               }
-            }
+            },
+            "Value": "\"2026-11\""
           }
         ]
       }
@@ -325,9 +374,10 @@
     "5,1": {
       "CellType": {
         "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
-        "AlignItems": "stretch",
+        "JustifyContent": "space-between",
+        "AlignItems": "center",
         "AlignContent": "stretch",
-        "RowGap": 8,
+        "RowGap": 35,
         "ColumnGap": 8,
         "UIPermissions": [
           {
@@ -349,13 +399,13 @@
             ]
           }
         ],
-        "Name": "수치요약",
+        "Name": "Container4",
         "Children": [
           {
             "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
-            "Width": 326.0,
-            "Height": 117.0,
-            "Name": "FlexLayoutContainer1",
+            "Width": 320.0,
+            "Height": 112.0,
+            "Name": "Container3",
             "AttachedInfo": {
               "CellType": {
                 "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
@@ -387,54 +437,367 @@
                 "Children": [
                   {
                     "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
-                    "Width": 206.0,
-                    "Height": 56.0,
-                    "Name": "Text1",
+                    "Width": 96.0,
+                    "Height": 32.0,
+                    "Name": "Label1",
                     "AttachedInfo": {
                       "CellType": {
-                        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
-                        "SavedValidators": [
-                          {
-                            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
-                          }
-                        ],
-                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "누계 실적",
+                        "TemplateKey": "_RS_BodyText"
                       }
                     },
                     "StyleInfo": {
+                      "FontSize": -998.0,
                       "Formatter": "@"
-                    }
+                    },
+                    "Value": "누계 실적"
                   },
                   {
                     "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
                     "Width": 256.0,
-                    "Height": 56.0,
-                    "Name": "Text2",
+                    "Height": 40.0,
+                    "Name": "Text1",
                     "AttachedInfo": {
                       "CellType": {
                         "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                        "CellDefaultValue": "\" \"",
                         "SavedValidators": [
                           {
                             "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
                           }
                         ],
-                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
+                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+                        "ReadOnly": true
                       }
                     },
                     "StyleInfo": {
                       "Formatter": "@"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=IFERROR(ODATA(\"V_KR_MonthlyTrend?$select=\"&Dashboard!V5&\"&$filter=MonthLabel eq \"&IF(Dashboard!V4=\"\",\"null\",\"'\"&Dashboard!V4&\"'\")),\"\")"
                     }
                   }
                 ]
               }
+            },
+            "StyleInfo": {
+              "FontFamily": "Body",
+              "FontSize": -999.0
+            }
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 320.0,
+            "Height": 112.0,
+            "Name": "Container4",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 32.0,
+                    "Name": "Label2",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "누계 타겟",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": -998.0,
+                      "Formatter": "@"
+                    },
+                    "Value": "누계 타겟"
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 256.0,
+                    "Height": 40.0,
+                    "Name": "Text2",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                        "CellDefaultValue": "",
+                        "SavedValidators": [
+                          {
+                            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                          }
+                        ],
+                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+                        "ReadOnly": true
+                      }
+                    },
+                    "StyleInfo": {
+                      "Formatter": "@"
+                    },
+                    "Value": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=ODATA(\"V_KR_MonthlyTrend?$select=Target&$filter=MonthLabel eq \"&IF(ISBLANK(Dashboard!V4),\"null\",Dashboard!V4))"
+                    }
+                  }
+                ]
+              }
+            },
+            "StyleInfo": {
+              "FontFamily": "Body",
+              "FontSize": -999.0
+            }
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 320.0,
+            "Height": 112.0,
+            "Name": "Container5",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 32.0,
+                    "Name": "Label3",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "누계 달성률",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": -998.0,
+                      "Formatter": "@"
+                    },
+                    "Value": "누계 달성률"
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 256.0,
+                    "Height": 40.0,
+                    "Name": "Text3",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                        "CellDefaultValue": "",
+                        "SavedValidators": [
+                          {
+                            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                          }
+                        ],
+                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+                        "ReadOnly": true
+                      }
+                    },
+                    "StyleInfo": {
+                      "Formatter": "@"
+                    },
+                    "Value": ""
+                  }
+                ]
+              }
+            },
+            "StyleInfo": {
+              "FontFamily": "Body",
+              "FontSize": -999.0
+            }
+          },
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 320.0,
+            "Height": 112.0,
+            "Name": "Container6",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+                "Direction": "column",
+                "AlignItems": "stretch",
+                "AlignContent": "stretch",
+                "RowGap": 8,
+                "ColumnGap": 8,
+                "UIPermissions": [
+                  {
+                    "Scope": 2,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 1,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  },
+                  {
+                    "Scope": 4,
+                    "AllowRoles": [
+                      "FGC_Anonymous"
+                    ]
+                  }
+                ],
+                "Children": [
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 96.0,
+                    "Height": 32.0,
+                    "Name": "Label4",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "연간 타겟 진척률",
+                        "TemplateKey": "_RS_BodyText"
+                      }
+                    },
+                    "StyleInfo": {
+                      "FontSize": -998.0,
+                      "Formatter": "@"
+                    },
+                    "Value": "연간 타겟 진척률"
+                  },
+                  {
+                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+                    "Width": 256.0,
+                    "Height": 40.0,
+                    "Name": "Text4",
+                    "AttachedInfo": {
+                      "CellType": {
+                        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+                        "CellDefaultValue": "",
+                        "SavedValidators": [
+                          {
+                            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+                          }
+                        ],
+                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate",
+                        "ReadOnly": true
+                      }
+                    },
+                    "StyleInfo": {
+                      "Formatter": "@"
+                    },
+                    "Value": ""
+                  }
+                ]
+              }
+            },
+            "StyleInfo": {
+              "FontFamily": "Body",
+              "FontSize": -999.0
             }
           }
         ]
       }
     },
-    "11,1": {
+    "12,1": {
       "CellType": {
         "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+        "Direction": "column",
+        "AlignItems": "stretch",
+        "AlignContent": "stretch",
+        "RowGap": 8,
+        "ColumnGap": 8,
+        "UIPermissions": [
+          {
+            "Scope": 2,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 1,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          },
+          {
+            "Scope": 4,
+            "AllowRoles": [
+              "FGC_Anonymous"
+            ]
+          }
+        ],
+        "Name": "Container3",
+        "OverflowMode": 0,
+        "Children": [
+          {
+            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
+            "Width": 96.0,
+            "Height": 32.0,
+            "Name": "Label1",
+            "AttachedInfo": {
+              "CellType": {
+                "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                "Text": "Revenuew (Total) - Recognized Revenue",
+                "TemplateKey": "_RS_BodyText"
+              }
+            },
+            "StyleInfo": {
+              "FontSize": -998.0,
+              "Formatter": "@"
+            },
+            "Value": "Revenuew (Total) - Recognized Revenue"
+          }
+        ]
+      }
+    },
+    "12,23": {
+      "CellType": {
+        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
+        "Direction": "column",
         "AlignItems": "stretch",
         "AlignContent": "stretch",
         "RowGap": 8,
@@ -463,70 +826,25 @@
         "Children": [
           {
             "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
-            "AlignSelf": "flex-start",
-            "Width": 755.0,
-            "Height": 52.0,
-            "Name": "FlexLayoutContainer1",
+            "Width": 96.0,
+            "Height": 44.0,
+            "Name": "Label1",
             "AttachedInfo": {
               "CellType": {
-                "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
-                "Direction": "column",
-                "AlignItems": "stretch",
-                "AlignContent": "stretch",
-                "RowGap": 8,
-                "ColumnGap": 8,
-                "UIPermissions": [
-                  {
-                    "Scope": 2,
-                    "AllowRoles": [
-                      "FGC_Anonymous"
-                    ]
-                  },
-                  {
-                    "Scope": 1,
-                    "AllowRoles": [
-                      "FGC_Anonymous"
-                    ]
-                  },
-                  {
-                    "Scope": 4,
-                    "AllowRoles": [
-                      "FGC_Anonymous"
-                    ]
-                  }
-                ],
-                "Children": [
-                  {
-                    "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
-                    "Width": 256.0,
-                    "Height": 49.0,
-                    "Name": "Text3",
-                    "AttachedInfo": {
-                      "CellType": {
-                        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
-                        "CellDefaultValue": "월별 타겟 vs 실적",
-                        "SavedValidators": [
-                          {
-                            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
-                          }
-                        ],
-                        "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
-                      }
-                    },
-                    "StyleInfo": {
-                      "Formatter": "@"
-                    },
-                    "Value": "월별 타겟 vs 실적"
-                  }
-                ]
+                "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                "Text": "Billing Revenue (Korea)",
+                "TemplateKey": "_RS_BodyText"
               }
             },
-            "StyleInfo": {}
+            "StyleInfo": {
+              "Formatter": "@"
+            },
+            "Value": "Billing Revenue (Korea)"
           }
         ]
       }
     },
-    "11,25": {
+    "25,1": {
       "CellType": {
         "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
         "AlignItems": "stretch",
@@ -557,7 +875,7 @@
         "Children": [
           {
             "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
-            "Width": 904.0,
+            "Width": 1583.0,
             "Height": 320.0,
             "Name": "FlexLayoutContainer1",
             "AttachedInfo": {
@@ -591,79 +909,37 @@
                 "Children": [
                   {
                     "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
-                    "Width": 512.0,
-                    "Height": 51.0,
-                    "Name": "FlexLayoutContainer2",
+                    "Width": 96.0,
+                    "Height": 45.0,
+                    "Name": "Label1",
                     "AttachedInfo": {
                       "CellType": {
-                        "$type": "Forguncy.FlexLayoutContainer, ServerDesignerCommon",
-                        "AlignItems": "stretch",
-                        "AlignContent": "stretch",
-                        "RowGap": 8,
-                        "ColumnGap": 8,
-                        "UIPermissions": [
-                          {
-                            "Scope": 2,
-                            "AllowRoles": [
-                              "FGC_Anonymous"
-                            ]
-                          },
-                          {
-                            "Scope": 1,
-                            "AllowRoles": [
-                              "FGC_Anonymous"
-                            ]
-                          },
-                          {
-                            "Scope": 4,
-                            "AllowRoles": [
-                              "FGC_Anonymous"
-                            ]
-                          }
-                        ],
-                        "Children": [
-                          {
-                            "$type": "Forguncy.FlexContainerItem, ServerDesignerCommon",
-                            "Width": 326.0,
-                            "Height": 32.0,
-                            "Name": "Text1",
-                            "AttachedInfo": {
-                              "CellType": {
-                                "$type": "Forguncy.TextCellType, ServerDesignerCommon",
-                                "CellDefaultValue": "제품별 비중 - FY2026 YTD vs FY2025",
-                                "SavedValidators": [
-                                  {
-                                    "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
-                                  }
-                                ],
-                                "TemplateKey": "_RS_NewLittleRoundCornerUpdate"
-                              }
-                            },
-                            "StyleInfo": {
-                              "Formatter": "@",
-                              "Foreground": null
-                            },
-                            "Value": "제품별 비중 - FY2026 YTD vs FY2025"
-                          }
-                        ]
+                        "$type": "Forguncy.LabelCellType, ServerDesignerCommon",
+                        "Text": "Products ... FY23 - FY26 (KR Billings)",
+                        "TemplateKey": "_RS_BodyText"
                       }
-                    }
+                    },
+                    "StyleInfo": {
+                      "Formatter": "@"
+                    },
+                    "Value": "Products ... FY23 - FY26 (KR Billings)"
                   }
                 ]
               }
-            }
+            },
+            "StyleInfo": {}
           }
         ]
       }
     },
-    "25,1": {
+    "42,1": {
       "ListViewInfo": {
         "Name": "리스트뷰1",
-        "TableName": "V_KR_BillingTable",
-        "RowIndex": 25,
+        "TableName": "V_KR_BillingAll",
+        "RowIndex": 42,
         "ColumnIndex": 1,
-        "RowCount": 5,
-        "ColumnCount": 43,
+        "RowCount": 8,
+        "ColumnCount": 44,
         "TopCondition": null,
         "ListViewStyleName": "_RS_NewFashionListStyle2",
         "ShowColumnHeaderInDesigner": true,
@@ -672,108 +948,108 @@
         "ColumnOperation": 2
       }
     },
-    "26,1": {
-      "NameUsedInJavaScript": "Label",
+    "43,1": {
+      "NameUsedInJavaScript": "Month",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "Label",
-        "GUID": "dc947038-0d3d-4b82-b6e0-25505a86de70"
+        "GUID": "6afabaa0-d402-43b0-8df9-e218eaa22f6a"
       }
     },
-    "26,4": {
-      "NameUsedInJavaScript": "SPNET",
+    "43,4": {
+      "NameUsedInJavaScript": "Spread_NET",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "SPNET",
-        "GUID": "4d6f6a81-2464-43b3-b098-e8d9a30c3f14"
+        "GUID": "276bf40c-393c-4599-bda2-10fcfd2b440c"
       }
     },
-    "26,8": {
-      "NameUsedInJavaScript": "SPJS",
+    "43,8": {
+      "NameUsedInJavaScript": "SpreadJS",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "SPJS",
-        "GUID": "4b2031a3-01dd-48bb-9d0e-5cafa9b5f43c"
+        "GUID": "2be03180-5219-4b18-8125-83b7beb0b0b8"
       }
     },
-    "26,12": {
-      "NameUsedInJavaScript": "SPCOM",
+    "43,12": {
+      "NameUsedInJavaScript": "Spread_COM",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "SPCOM",
-        "GUID": "53c3bc8d-078d-4b5e-91da-87b7b7292a02"
+        "GUID": "6b277d9c-80e0-480a-a851-c4ab8b987dcb"
       }
     },
-    "26,16": {
+    "43,16": {
       "NameUsedInJavaScript": "_C1",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "C1",
-        "GUID": "c64143f3-5dbe-4407-bfe5-f67dfae24fd2"
+        "GUID": "dd04220d-9559-4f7e-96ae-700cb6291588"
       }
     },
-    "26,21": {
+    "43,19": {
       "NameUsedInJavaScript": "Wijmo",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "Wijmo",
-        "GUID": "bb0f2637-416d-4097-b692-cb10105104a3"
+        "GUID": "0d55a2cf-8ba1-4d4e-ba70-562ba5a3798f"
       }
     },
-    "26,25": {
-      "NameUsedInJavaScript": "ARNET",
+    "43,23": {
+      "NameUsedInJavaScript": "AR",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "ARNET",
-        "GUID": "570fa498-f7b0-441b-a064-c4fd74122d98"
+        "GUID": "6185ab6a-e1f0-4dc6-93b0-f5e546087251"
       }
     },
-    "26,29": {
+    "43,27": {
       "NameUsedInJavaScript": "ARJS",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "ARJS",
-        "GUID": "fca452e3-370d-4a42-9c9e-c774d2310f8e"
+        "GUID": "7773f4ec-5adf-49e9-80ca-caaeafcac6e4"
       }
     },
-    "26,33": {
+    "43,31": {
       "NameUsedInJavaScript": "Forguncy",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "Forguncy",
-        "GUID": "d01e5296-1e98-4ee5-afd7-9201316ae64a"
+        "GUID": "23676923-c345-4e7c-8a1c-0291cb877420"
       }
     },
-    "26,36": {
+    "43,35": {
       "NameUsedInJavaScript": "DocSol",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "DocSol",
-        "GUID": "d8975884-a6ff-49ad-adc5-548268958fff"
+        "GUID": "7a5f0be2-e7ea-4d1b-90d8-455d016457ee"
       }
     },
-    "26,38": {
+    "43,38": {
       "NameUsedInJavaScript": "DataViewsJS",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "DataViewsJS",
-        "GUID": "b1bc8218-6556-42fb-9449-ebdcdef6ea8f"
+        "GUID": "e1a935df-c7df-4612-ae07-5840a3d65b62"
       }
     },
-    "26,40": {
-      "NameUsedInJavaScript": "Training",
+    "43,41": {
+      "NameUsedInJavaScript": "Service",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "Training",
-        "GUID": "ec07c826-6cae-4df5-9491-c0fc6565a446"
+        "GUID": "1c60e33c-6059-464c-8175-738e08f6127d"
       }
     },
-    "26,42": {
+    "43,43": {
       "NameUsedInJavaScript": "Total",
       "BindingInfo": {
-        "TableName": "V_KR_BillingTable",
+        "TableName": "V_KR_BillingAll",
         "ColumnName": "Total",
-        "GUID": "da801583-9b97-4445-b858-857589559e62"
+        "GUID": "8224f1e4-e40c-49da-9c0e-c1cbde5c723d"
       }
     }
   },
@@ -787,139 +1063,1294 @@
         "VerticalAlignment": 1
       },
       {
-        "BorderBottom": null,
-        "BorderTop": null,
-        "BorderRight": null
+        "Formatter": 2
       },
       {
-        "FontFamily": 2,
+        "FontFamily": 3,
         "FontSize": -999.0,
         "BorderBottom": null,
         "BorderTop": null,
+        "BorderLeft": null,
         "BorderRight": null
       },
       {
-        "FontFamily": 2,
+        "FontFamily": 3,
         "FontSize": -999.0
       },
       {
-        "Formatter": 3,
-        "HorizontalAlignment": 4,
         "BorderBottom": null,
         "BorderTop": null,
         "BorderRight": null
       },
       {
-        "FontFamily": 2,
+        "FontFamily": 3,
         "FontSize": -999.0,
-        "Formatter": 3,
-        "HorizontalAlignment": 4,
         "BorderBottom": null,
         "BorderTop": null,
         "BorderRight": null
-      },
-      {
-        "FontFamily": 2,
-        "FontSize": -999.0,
-        "Formatter": 3,
-        "HorizontalAlignment": 4
       }
     ],
     "Types": {
       "Strs": [
         "Bold",
         "Bottom",
-        "Body",
-        "#,##0",
-        "Right"
+        "@",
+        "Body"
       ]
     },
     "CellStyles": {
       "1,1": 0,
       "2,1": 0,
       "3,1": 1,
-      "25,4": 2,
-      "25,5": 2,
-      "25,6": 2,
-      "25,7": 2,
-      "25,8": 3,
-      "25,9": 2,
-      "25,10": 2,
-      "25,11": 2,
+      "3,21": 2,
+      "12,23": 3,
+      "12,24": 3,
+      "12,25": 3,
+      "12,26": 3,
+      "12,27": 3,
+      "12,28": 3,
+      "12,29": 3,
+      "12,30": 3,
+      "12,31": 3,
+      "12,32": 3,
+      "12,33": 3,
+      "12,34": 3,
+      "12,35": 3,
+      "12,36": 3,
+      "12,37": 3,
+      "12,38": 3,
+      "12,39": 3,
+      "12,40": 3,
+      "12,41": 3,
+      "12,42": 3,
+      "12,43": 3,
+      "12,44": 3,
+      "12,45": 4,
+      "12,46": 4,
+      "12,47": 4,
+      "12,48": 4,
+      "12,49": 4,
+      "13,23": 3,
+      "13,24": 3,
+      "13,25": 3,
+      "13,26": 3,
+      "13,27": 3,
+      "13,28": 3,
+      "13,29": 3,
+      "13,30": 3,
+      "13,31": 3,
+      "13,32": 3,
+      "13,33": 3,
+      "13,34": 3,
+      "13,35": 3,
+      "13,36": 3,
+      "13,37": 3,
+      "13,38": 3,
+      "13,39": 3,
+      "13,40": 3,
+      "13,41": 3,
+      "13,42": 3,
+      "13,43": 3,
+      "13,44": 3,
+      "13,45": 4,
+      "13,46": 4,
+      "13,47": 4,
+      "13,48": 4,
+      "13,49": 4,
+      "14,23": 3,
+      "14,24": 3,
+      "14,25": 3,
+      "14,26": 3,
+      "14,27": 3,
+      "14,28": 3,
+      "14,29": 3,
+      "14,30": 3,
+      "14,31": 3,
+      "14,32": 3,
+      "14,33": 3,
+      "14,34": 3,
+      "14,35": 3,
+      "14,36": 3,
+      "14,37": 3,
+      "14,38": 3,
+      "14,39": 3,
+      "14,40": 3,
+      "14,41": 3,
+      "14,42": 3,
+      "14,43": 3,
+      "14,44": 3,
+      "14,45": 4,
+      "14,46": 4,
+      "14,47": 4,
+      "14,48": 4,
+      "14,49": 4,
+      "15,23": 3,
+      "15,24": 3,
+      "15,25": 3,
+      "15,26": 3,
+      "15,27": 3,
+      "15,28": 3,
+      "15,29": 3,
+      "15,30": 3,
+      "15,31": 3,
+      "15,32": 3,
+      "15,33": 3,
+      "15,34": 3,
+      "15,35": 3,
+      "15,36": 3,
+      "15,37": 3,
+      "15,38": 3,
+      "15,39": 3,
+      "15,40": 3,
+      "15,41": 3,
+      "15,42": 3,
+      "15,43": 3,
+      "15,44": 3,
+      "15,45": 4,
+      "15,46": 4,
+      "15,47": 4,
+      "15,48": 4,
+      "15,49": 4,
+      "16,23": 3,
+      "16,24": 3,
+      "16,25": 3,
+      "16,26": 3,
+      "16,27": 3,
+      "16,28": 3,
+      "16,29": 3,
+      "16,30": 3,
+      "16,31": 3,
+      "16,32": 3,
+      "16,33": 3,
+      "16,34": 3,
+      "16,35": 3,
+      "16,36": 3,
+      "16,37": 3,
+      "16,38": 3,
+      "16,39": 3,
+      "16,40": 3,
+      "16,41": 3,
+      "16,42": 3,
+      "16,43": 3,
+      "16,44": 3,
+      "16,45": 4,
+      "16,46": 4,
+      "16,47": 4,
+      "16,48": 4,
+      "16,49": 4,
+      "17,23": 3,
+      "17,24": 3,
+      "17,25": 3,
+      "17,26": 3,
+      "17,27": 3,
+      "17,28": 3,
+      "17,29": 3,
+      "17,30": 3,
+      "17,31": 3,
+      "17,32": 3,
+      "17,33": 3,
+      "17,34": 3,
+      "17,35": 3,
+      "17,36": 3,
+      "17,37": 3,
+      "17,38": 3,
+      "17,39": 3,
+      "17,40": 3,
+      "17,41": 3,
+      "17,42": 3,
+      "17,43": 3,
+      "17,44": 3,
+      "17,45": 4,
+      "17,46": 4,
+      "17,47": 4,
+      "17,48": 4,
+      "17,49": 4,
+      "18,23": 3,
+      "18,24": 3,
+      "18,25": 3,
+      "18,26": 3,
+      "18,27": 3,
+      "18,28": 3,
+      "18,29": 3,
+      "18,30": 3,
+      "18,31": 3,
+      "18,32": 3,
+      "18,33": 3,
+      "18,34": 3,
+      "18,35": 3,
+      "18,36": 3,
+      "18,37": 3,
+      "18,38": 3,
+      "18,39": 3,
+      "18,40": 3,
+      "18,41": 3,
+      "18,42": 3,
+      "18,43": 3,
+      "18,44": 3,
+      "18,45": 4,
+      "18,46": 4,
+      "18,47": 4,
+      "18,48": 4,
+      "18,49": 4,
+      "19,23": 3,
+      "19,24": 3,
+      "19,25": 3,
+      "19,26": 3,
+      "19,27": 3,
+      "19,28": 3,
+      "19,29": 3,
+      "19,30": 3,
+      "19,31": 3,
+      "19,32": 3,
+      "19,33": 3,
+      "19,34": 3,
+      "19,35": 3,
+      "19,36": 3,
+      "19,37": 3,
+      "19,38": 3,
+      "19,39": 3,
+      "19,40": 3,
+      "19,41": 3,
+      "19,42": 3,
+      "19,43": 3,
+      "19,44": 3,
+      "19,45": 4,
+      "19,46": 4,
+      "19,47": 4,
+      "19,48": 4,
+      "19,49": 4,
+      "20,23": 3,
+      "20,24": 3,
+      "20,25": 3,
+      "20,26": 3,
+      "20,27": 3,
+      "20,28": 3,
+      "20,29": 3,
+      "20,30": 3,
+      "20,31": 3,
+      "20,32": 3,
+      "20,33": 3,
+      "20,34": 3,
+      "20,35": 3,
+      "20,36": 3,
+      "20,37": 3,
+      "20,38": 3,
+      "20,39": 3,
+      "20,40": 3,
+      "20,41": 3,
+      "20,42": 3,
+      "20,43": 3,
+      "20,44": 3,
+      "20,45": 4,
+      "20,46": 4,
+      "20,47": 4,
+      "20,48": 4,
+      "20,49": 4,
+      "21,23": 3,
+      "21,24": 3,
+      "21,25": 3,
+      "21,26": 3,
+      "21,27": 3,
+      "21,28": 3,
+      "21,29": 3,
+      "21,30": 3,
+      "21,31": 3,
+      "21,32": 3,
+      "21,33": 3,
+      "21,34": 3,
+      "21,35": 3,
+      "21,36": 3,
+      "21,37": 3,
+      "21,38": 3,
+      "21,39": 3,
+      "21,40": 3,
+      "21,41": 3,
+      "21,42": 3,
+      "21,43": 3,
+      "21,44": 3,
+      "21,45": 4,
+      "21,46": 4,
+      "21,47": 4,
+      "21,48": 4,
+      "21,49": 4,
+      "22,23": 3,
+      "22,24": 3,
+      "22,25": 3,
+      "22,26": 3,
+      "22,27": 3,
+      "22,28": 3,
+      "22,29": 3,
+      "22,30": 3,
+      "22,31": 3,
+      "22,32": 3,
+      "22,33": 3,
+      "22,34": 3,
+      "22,35": 3,
+      "22,36": 3,
+      "22,37": 3,
+      "22,38": 3,
+      "22,39": 3,
+      "22,40": 3,
+      "22,41": 3,
+      "22,42": 3,
+      "22,43": 3,
+      "22,44": 3,
+      "22,45": 4,
+      "22,46": 4,
+      "22,47": 4,
+      "22,48": 4,
+      "22,49": 4,
+      "23,23": 3,
+      "23,24": 3,
+      "23,25": 3,
+      "23,26": 3,
+      "23,27": 3,
+      "23,28": 3,
+      "23,29": 3,
+      "23,30": 3,
+      "23,31": 3,
+      "23,32": 3,
+      "23,33": 3,
+      "23,34": 3,
+      "23,35": 3,
+      "23,36": 3,
+      "23,37": 3,
+      "23,38": 3,
+      "23,39": 3,
+      "23,40": 3,
+      "23,41": 3,
+      "23,42": 3,
+      "23,43": 3,
+      "23,44": 3,
+      "23,45": 4,
+      "23,46": 4,
+      "23,47": 4,
+      "23,48": 4,
+      "23,49": 4,
+      "24,23": 3,
+      "24,24": 3,
+      "24,25": 3,
+      "24,26": 3,
+      "24,27": 3,
+      "24,28": 3,
+      "24,29": 3,
+      "24,30": 3,
+      "24,31": 3,
+      "24,32": 3,
+      "24,33": 3,
+      "24,34": 3,
+      "24,35": 3,
+      "24,36": 3,
+      "24,37": 3,
+      "24,38": 3,
+      "24,39": 3,
+      "24,40": 3,
+      "24,41": 3,
+      "24,42": 3,
+      "24,43": 3,
+      "24,44": 3,
+      "24,45": 4,
+      "24,46": 4,
+      "24,47": 4,
+      "24,48": 4,
+      "24,49": 4,
+      "25,1": 4,
+      "25,2": 4,
+      "25,3": 4,
+      "25,4": 4,
+      "25,5": 4,
+      "25,6": 4,
+      "25,7": 4,
+      "25,8": 4,
+      "25,9": 4,
+      "25,10": 4,
+      "25,11": 4,
       "25,12": 4,
-      "25,16": 3,
-      "25,17": 2,
-      "25,18": 2,
-      "25,19": 2,
-      "25,20": 2,
+      "25,13": 4,
+      "25,14": 4,
+      "25,15": 4,
+      "25,16": 4,
+      "25,17": 4,
+      "25,18": 4,
+      "25,19": 4,
+      "25,20": 4,
       "25,21": 4,
+      "25,22": 4,
+      "25,23": 4,
+      "25,24": 4,
       "25,25": 4,
+      "25,26": 4,
+      "25,27": 4,
+      "25,28": 4,
       "25,29": 4,
+      "25,30": 4,
+      "25,31": 4,
+      "25,32": 4,
       "25,33": 4,
+      "25,34": 4,
+      "25,35": 4,
       "25,36": 4,
+      "25,37": 4,
       "25,38": 4,
+      "25,39": 4,
       "25,40": 4,
+      "25,41": 4,
       "25,42": 4,
-      "26,4": 5,
-      "26,5": 2,
-      "26,6": 2,
-      "26,7": 2,
-      "26,8": 6,
-      "26,9": 2,
-      "26,10": 2,
-      "26,11": 2,
-      "26,12": 7,
-      "26,16": 6,
-      "26,17": 2,
-      "26,18": 2,
-      "26,19": 2,
-      "26,20": 2,
-      "26,21": 7,
-      "26,25": 7,
-      "26,29": 7,
-      "26,33": 7,
-      "26,36": 7,
-      "26,38": 7,
-      "26,40": 7,
-      "26,42": 7
+      "25,43": 4,
+      "25,44": 4,
+      "25,45": 4,
+      "25,46": 4,
+      "25,47": 4,
+      "25,48": 4,
+      "25,49": 4,
+      "26,1": 4,
+      "26,2": 4,
+      "26,3": 4,
+      "26,4": 4,
+      "26,5": 4,
+      "26,6": 4,
+      "26,7": 4,
+      "26,8": 4,
+      "26,9": 4,
+      "26,10": 4,
+      "26,11": 4,
+      "26,12": 4,
+      "26,13": 4,
+      "26,14": 4,
+      "26,15": 4,
+      "26,16": 4,
+      "26,17": 4,
+      "26,18": 4,
+      "26,19": 4,
+      "26,20": 4,
+      "26,21": 4,
+      "26,22": 4,
+      "26,23": 4,
+      "26,24": 4,
+      "26,25": 4,
+      "26,26": 4,
+      "26,27": 4,
+      "26,28": 4,
+      "26,29": 4,
+      "26,30": 4,
+      "26,31": 4,
+      "26,32": 4,
+      "26,33": 4,
+      "26,34": 4,
+      "26,35": 4,
+      "26,36": 4,
+      "26,37": 4,
+      "26,38": 4,
+      "26,39": 4,
+      "26,40": 4,
+      "26,41": 4,
+      "26,42": 4,
+      "26,43": 4,
+      "26,44": 4,
+      "26,45": 4,
+      "26,46": 4,
+      "26,47": 4,
+      "26,48": 4,
+      "26,49": 4,
+      "27,1": 4,
+      "27,2": 4,
+      "27,3": 4,
+      "27,4": 4,
+      "27,5": 4,
+      "27,6": 4,
+      "27,7": 4,
+      "27,8": 4,
+      "27,9": 4,
+      "27,10": 4,
+      "27,11": 4,
+      "27,12": 4,
+      "27,13": 4,
+      "27,14": 4,
+      "27,15": 4,
+      "27,16": 4,
+      "27,17": 4,
+      "27,18": 4,
+      "27,19": 4,
+      "27,20": 4,
+      "27,21": 4,
+      "27,22": 4,
+      "27,23": 4,
+      "27,24": 4,
+      "27,25": 4,
+      "27,26": 4,
+      "27,27": 4,
+      "27,28": 4,
+      "27,29": 4,
+      "27,30": 4,
+      "27,31": 4,
+      "27,32": 4,
+      "27,33": 4,
+      "27,34": 4,
+      "27,35": 4,
+      "27,36": 4,
+      "27,37": 4,
+      "27,38": 4,
+      "27,39": 4,
+      "27,40": 4,
+      "27,41": 4,
+      "27,42": 4,
+      "27,43": 4,
+      "27,44": 4,
+      "27,45": 4,
+      "27,46": 4,
+      "27,47": 4,
+      "27,48": 4,
+      "27,49": 4,
+      "28,1": 4,
+      "28,2": 4,
+      "28,3": 4,
+      "28,4": 4,
+      "28,5": 4,
+      "28,6": 4,
+      "28,7": 4,
+      "28,8": 4,
+      "28,9": 4,
+      "28,10": 4,
+      "28,11": 4,
+      "28,12": 4,
+      "28,13": 4,
+      "28,14": 4,
+      "28,15": 4,
+      "28,16": 4,
+      "28,17": 4,
+      "28,18": 4,
+      "28,19": 4,
+      "28,20": 4,
+      "28,21": 4,
+      "28,22": 4,
+      "28,23": 4,
+      "28,24": 4,
+      "28,25": 4,
+      "28,26": 4,
+      "28,27": 4,
+      "28,28": 4,
+      "28,29": 4,
+      "28,30": 4,
+      "28,31": 4,
+      "28,32": 4,
+      "28,33": 4,
+      "28,34": 4,
+      "28,35": 4,
+      "28,36": 4,
+      "28,37": 4,
+      "28,38": 4,
+      "28,39": 4,
+      "28,40": 4,
+      "28,41": 4,
+      "28,42": 4,
+      "28,43": 4,
+      "28,44": 4,
+      "28,45": 4,
+      "28,46": 4,
+      "28,47": 4,
+      "28,48": 4,
+      "28,49": 4,
+      "29,1": 4,
+      "29,2": 4,
+      "29,3": 4,
+      "29,4": 4,
+      "29,5": 4,
+      "29,6": 4,
+      "29,7": 4,
+      "29,8": 4,
+      "29,9": 4,
+      "29,10": 4,
+      "29,11": 4,
+      "29,12": 4,
+      "29,13": 4,
+      "29,14": 4,
+      "29,15": 4,
+      "29,16": 4,
+      "29,17": 4,
+      "29,18": 4,
+      "29,19": 4,
+      "29,20": 4,
+      "29,21": 4,
+      "29,22": 4,
+      "29,23": 4,
+      "29,24": 4,
+      "29,25": 4,
+      "29,26": 4,
+      "29,27": 4,
+      "29,28": 4,
+      "29,29": 4,
+      "29,30": 4,
+      "29,31": 4,
+      "29,32": 4,
+      "29,33": 4,
+      "29,34": 4,
+      "29,35": 4,
+      "29,36": 4,
+      "29,37": 4,
+      "29,38": 4,
+      "29,39": 4,
+      "29,40": 4,
+      "29,41": 4,
+      "29,42": 4,
+      "29,43": 4,
+      "29,44": 4,
+      "29,45": 4,
+      "29,46": 4,
+      "29,47": 4,
+      "29,48": 4,
+      "29,49": 4,
+      "30,1": 4,
+      "30,2": 4,
+      "30,3": 4,
+      "30,4": 4,
+      "30,5": 4,
+      "30,6": 4,
+      "30,7": 4,
+      "30,8": 4,
+      "30,9": 4,
+      "30,10": 4,
+      "30,11": 4,
+      "30,12": 4,
+      "30,13": 4,
+      "30,14": 4,
+      "30,15": 4,
+      "30,16": 4,
+      "30,17": 4,
+      "30,18": 4,
+      "30,19": 4,
+      "30,20": 4,
+      "30,21": 4,
+      "30,22": 4,
+      "30,23": 4,
+      "30,24": 4,
+      "30,25": 4,
+      "30,26": 4,
+      "30,27": 4,
+      "30,28": 4,
+      "30,29": 4,
+      "30,30": 4,
+      "30,31": 4,
+      "30,32": 4,
+      "30,33": 4,
+      "30,34": 4,
+      "30,35": 4,
+      "30,36": 4,
+      "30,37": 4,
+      "30,38": 4,
+      "30,39": 4,
+      "30,40": 4,
+      "30,41": 4,
+      "30,42": 4,
+      "30,43": 4,
+      "30,44": 4,
+      "30,45": 4,
+      "30,46": 4,
+      "30,47": 4,
+      "30,48": 4,
+      "30,49": 4,
+      "31,1": 4,
+      "31,2": 4,
+      "31,3": 4,
+      "31,4": 4,
+      "31,5": 4,
+      "31,6": 4,
+      "31,7": 4,
+      "31,8": 4,
+      "31,9": 4,
+      "31,10": 4,
+      "31,11": 4,
+      "31,12": 4,
+      "31,13": 4,
+      "31,14": 4,
+      "31,15": 4,
+      "31,16": 4,
+      "31,17": 4,
+      "31,18": 4,
+      "31,19": 4,
+      "31,20": 4,
+      "31,21": 4,
+      "31,22": 4,
+      "31,23": 4,
+      "31,24": 4,
+      "31,25": 4,
+      "31,26": 4,
+      "31,27": 4,
+      "31,28": 4,
+      "31,29": 4,
+      "31,30": 4,
+      "31,31": 4,
+      "31,32": 4,
+      "31,33": 4,
+      "31,34": 4,
+      "31,35": 4,
+      "31,36": 4,
+      "31,37": 4,
+      "31,38": 4,
+      "31,39": 4,
+      "31,40": 4,
+      "31,41": 4,
+      "31,42": 4,
+      "31,43": 4,
+      "31,44": 4,
+      "31,45": 4,
+      "31,46": 4,
+      "31,47": 4,
+      "31,48": 4,
+      "31,49": 4,
+      "32,1": 4,
+      "32,2": 4,
+      "32,3": 4,
+      "32,4": 4,
+      "32,5": 4,
+      "32,6": 4,
+      "32,7": 4,
+      "32,8": 4,
+      "32,9": 4,
+      "32,10": 4,
+      "32,11": 4,
+      "32,12": 4,
+      "32,13": 4,
+      "32,14": 4,
+      "32,15": 4,
+      "32,16": 4,
+      "32,17": 4,
+      "32,18": 4,
+      "32,19": 4,
+      "32,20": 4,
+      "32,21": 4,
+      "32,22": 4,
+      "32,23": 4,
+      "32,24": 4,
+      "32,25": 4,
+      "32,26": 4,
+      "32,27": 4,
+      "32,28": 4,
+      "32,29": 4,
+      "32,30": 4,
+      "32,31": 4,
+      "32,32": 4,
+      "32,33": 4,
+      "32,34": 4,
+      "32,35": 4,
+      "32,36": 4,
+      "32,37": 4,
+      "32,38": 4,
+      "32,39": 4,
+      "32,40": 4,
+      "32,41": 4,
+      "32,42": 4,
+      "32,43": 4,
+      "32,44": 4,
+      "32,45": 4,
+      "32,46": 4,
+      "32,47": 4,
+      "32,48": 4,
+      "32,49": 4,
+      "33,1": 4,
+      "33,2": 4,
+      "33,3": 4,
+      "33,4": 4,
+      "33,5": 4,
+      "33,6": 4,
+      "33,7": 4,
+      "33,8": 4,
+      "33,9": 4,
+      "33,10": 4,
+      "33,11": 4,
+      "33,12": 4,
+      "33,13": 4,
+      "33,14": 4,
+      "33,15": 4,
+      "33,16": 4,
+      "33,17": 4,
+      "33,18": 4,
+      "33,19": 4,
+      "33,20": 4,
+      "33,21": 4,
+      "33,22": 4,
+      "33,23": 4,
+      "33,24": 4,
+      "33,25": 4,
+      "33,26": 4,
+      "33,27": 4,
+      "33,28": 4,
+      "33,29": 4,
+      "33,30": 4,
+      "33,31": 4,
+      "33,32": 4,
+      "33,33": 4,
+      "33,34": 4,
+      "33,35": 4,
+      "33,36": 4,
+      "33,37": 4,
+      "33,38": 4,
+      "33,39": 4,
+      "33,40": 4,
+      "33,41": 4,
+      "33,42": 4,
+      "33,43": 4,
+      "33,44": 4,
+      "33,45": 4,
+      "33,46": 4,
+      "33,47": 4,
+      "33,48": 4,
+      "33,49": 4,
+      "34,1": 4,
+      "34,2": 4,
+      "34,3": 4,
+      "34,4": 4,
+      "34,5": 4,
+      "34,6": 4,
+      "34,7": 4,
+      "34,8": 4,
+      "34,9": 4,
+      "34,10": 4,
+      "34,11": 4,
+      "34,12": 4,
+      "34,13": 4,
+      "34,14": 4,
+      "34,15": 4,
+      "34,16": 4,
+      "34,17": 4,
+      "34,18": 4,
+      "34,19": 4,
+      "34,20": 4,
+      "34,21": 4,
+      "34,22": 4,
+      "34,23": 4,
+      "34,24": 4,
+      "34,25": 4,
+      "34,26": 4,
+      "34,27": 4,
+      "34,28": 4,
+      "34,29": 4,
+      "34,30": 4,
+      "34,31": 4,
+      "34,32": 4,
+      "34,33": 4,
+      "34,34": 4,
+      "34,35": 4,
+      "34,36": 4,
+      "34,37": 4,
+      "34,38": 4,
+      "34,39": 4,
+      "34,40": 4,
+      "34,41": 4,
+      "34,42": 4,
+      "34,43": 4,
+      "34,44": 4,
+      "34,45": 4,
+      "34,46": 4,
+      "34,47": 4,
+      "34,48": 4,
+      "34,49": 4,
+      "35,1": 4,
+      "35,2": 4,
+      "35,3": 4,
+      "35,4": 4,
+      "35,5": 4,
+      "35,6": 4,
+      "35,7": 4,
+      "35,8": 4,
+      "35,9": 4,
+      "35,10": 4,
+      "35,11": 4,
+      "35,12": 4,
+      "35,13": 4,
+      "35,14": 4,
+      "35,15": 4,
+      "35,16": 4,
+      "35,17": 4,
+      "35,18": 4,
+      "35,19": 4,
+      "35,20": 4,
+      "35,21": 4,
+      "35,22": 4,
+      "35,23": 4,
+      "35,24": 4,
+      "35,25": 4,
+      "35,26": 4,
+      "35,27": 4,
+      "35,28": 4,
+      "35,29": 4,
+      "35,30": 4,
+      "35,31": 4,
+      "35,32": 4,
+      "35,33": 4,
+      "35,34": 4,
+      "35,35": 4,
+      "35,36": 4,
+      "35,37": 4,
+      "35,38": 4,
+      "35,39": 4,
+      "35,40": 4,
+      "35,41": 4,
+      "35,42": 4,
+      "35,43": 4,
+      "35,44": 4,
+      "35,45": 4,
+      "35,46": 4,
+      "35,47": 4,
+      "35,48": 4,
+      "35,49": 4,
+      "36,1": 4,
+      "36,2": 4,
+      "36,3": 4,
+      "36,4": 4,
+      "36,5": 4,
+      "36,6": 4,
+      "36,7": 4,
+      "36,8": 4,
+      "36,9": 4,
+      "36,10": 4,
+      "36,11": 4,
+      "36,12": 4,
+      "36,13": 4,
+      "36,14": 4,
+      "36,15": 4,
+      "36,16": 4,
+      "36,17": 4,
+      "36,18": 4,
+      "36,19": 4,
+      "36,20": 4,
+      "36,21": 4,
+      "36,22": 4,
+      "36,23": 4,
+      "36,24": 4,
+      "36,25": 4,
+      "36,26": 4,
+      "36,27": 4,
+      "36,28": 4,
+      "36,29": 4,
+      "36,30": 4,
+      "36,31": 4,
+      "36,32": 4,
+      "36,33": 4,
+      "36,34": 4,
+      "36,35": 4,
+      "36,36": 4,
+      "36,37": 4,
+      "36,38": 4,
+      "36,39": 4,
+      "36,40": 4,
+      "36,41": 4,
+      "36,42": 4,
+      "36,43": 4,
+      "36,44": 4,
+      "36,45": 4,
+      "36,46": 4,
+      "36,47": 4,
+      "36,48": 4,
+      "36,49": 4,
+      "37,1": 4,
+      "37,2": 4,
+      "37,3": 4,
+      "37,4": 4,
+      "37,5": 4,
+      "37,6": 4,
+      "37,7": 4,
+      "37,8": 4,
+      "37,9": 4,
+      "37,10": 4,
+      "37,11": 4,
+      "37,12": 4,
+      "37,13": 4,
+      "37,14": 4,
+      "37,15": 4,
+      "37,16": 4,
+      "37,17": 4,
+      "37,18": 4,
+      "37,19": 4,
+      "37,20": 4,
+      "37,21": 4,
+      "37,22": 4,
+      "37,23": 4,
+      "37,24": 4,
+      "37,25": 4,
+      "37,26": 4,
+      "37,27": 4,
+      "37,28": 4,
+      "37,29": 4,
+      "37,30": 4,
+      "37,31": 4,
+      "37,32": 4,
+      "37,33": 4,
+      "37,34": 4,
+      "37,35": 4,
+      "37,36": 4,
+      "37,37": 4,
+      "37,38": 4,
+      "37,39": 4,
+      "37,40": 4,
+      "37,41": 4,
+      "37,42": 4,
+      "37,43": 4,
+      "37,44": 4,
+      "37,45": 4,
+      "37,46": 4,
+      "37,47": 4,
+      "37,48": 4,
+      "37,49": 4,
+      "38,1": 4,
+      "38,2": 4,
+      "38,3": 4,
+      "38,4": 4,
+      "38,5": 4,
+      "38,6": 4,
+      "38,7": 4,
+      "38,8": 4,
+      "38,9": 4,
+      "38,10": 4,
+      "38,11": 4,
+      "38,12": 4,
+      "38,13": 4,
+      "38,14": 4,
+      "38,15": 4,
+      "38,16": 4,
+      "38,17": 4,
+      "38,18": 4,
+      "38,19": 4,
+      "38,20": 4,
+      "38,21": 4,
+      "38,22": 4,
+      "38,23": 4,
+      "38,24": 4,
+      "38,25": 4,
+      "38,26": 4,
+      "38,27": 4,
+      "38,28": 4,
+      "38,29": 4,
+      "38,30": 4,
+      "38,31": 4,
+      "38,32": 4,
+      "38,33": 4,
+      "38,34": 4,
+      "38,35": 4,
+      "38,36": 4,
+      "38,37": 4,
+      "38,38": 4,
+      "38,39": 4,
+      "38,40": 4,
+      "38,41": 4,
+      "38,42": 4,
+      "38,43": 4,
+      "38,44": 4,
+      "38,45": 4,
+      "38,46": 4,
+      "38,47": 4,
+      "38,48": 4,
+      "38,49": 4,
+      "39,1": 4,
+      "39,2": 4,
+      "39,3": 4,
+      "39,4": 4,
+      "39,5": 4,
+      "39,6": 4,
+      "39,7": 4,
+      "39,8": 4,
+      "39,9": 4,
+      "39,10": 4,
+      "39,11": 4,
+      "39,12": 4,
+      "39,13": 4,
+      "39,14": 4,
+      "39,15": 4,
+      "39,16": 4,
+      "39,17": 4,
+      "39,18": 4,
+      "39,19": 4,
+      "39,20": 4,
+      "39,21": 4,
+      "39,22": 4,
+      "39,23": 4,
+      "39,24": 4,
+      "39,25": 4,
+      "39,26": 4,
+      "39,27": 4,
+      "39,28": 4,
+      "39,29": 4,
+      "39,30": 4,
+      "39,31": 4,
+      "39,32": 4,
+      "39,33": 4,
+      "39,34": 4,
+      "39,35": 4,
+      "39,36": 4,
+      "39,37": 4,
+      "39,38": 4,
+      "39,39": 4,
+      "39,40": 4,
+      "39,41": 4,
+      "39,42": 4,
+      "39,43": 4,
+      "39,44": 4,
+      "39,45": 4,
+      "39,46": 4,
+      "39,47": 4,
+      "39,48": 4,
+      "39,49": 4,
+      "40,1": 4,
+      "40,2": 4,
+      "40,3": 4,
+      "40,4": 4,
+      "40,5": 4,
+      "40,6": 4,
+      "40,7": 4,
+      "40,8": 4,
+      "40,9": 4,
+      "40,10": 4,
+      "40,11": 4,
+      "40,12": 4,
+      "40,13": 4,
+      "40,14": 4,
+      "40,15": 4,
+      "40,16": 4,
+      "40,17": 4,
+      "40,18": 4,
+      "40,19": 4,
+      "40,20": 4,
+      "40,21": 4,
+      "40,22": 4,
+      "40,23": 4,
+      "40,24": 4,
+      "40,25": 4,
+      "40,26": 4,
+      "40,27": 4,
+      "40,28": 4,
+      "40,29": 4,
+      "40,30": 4,
+      "40,31": 4,
+      "40,32": 4,
+      "40,33": 4,
+      "40,34": 4,
+      "40,35": 4,
+      "40,36": 4,
+      "40,37": 4,
+      "40,38": 4,
+      "40,39": 4,
+      "40,40": 4,
+      "40,41": 4,
+      "40,42": 4,
+      "40,43": 4,
+      "40,44": 4,
+      "40,45": 4,
+      "40,46": 4,
+      "40,47": 4,
+      "40,48": 4,
+      "40,49": 4,
+      "42,4": 5,
+      "42,5": 5,
+      "42,6": 5,
+      "42,7": 5,
+      "42,8": 6,
+      "42,9": 5,
+      "42,10": 5,
+      "42,11": 5,
+      "42,12": 6,
+      "42,13": 5,
+      "42,14": 5,
+      "42,15": 5,
+      "42,16": 4,
+      "42,19": 6,
+      "42,20": 5,
+      "42,21": 5,
+      "42,22": 5,
+      "42,23": 6,
+      "42,24": 5,
+      "42,25": 5,
+      "42,26": 5,
+      "42,27": 6,
+      "42,28": 5,
+      "42,29": 5,
+      "42,30": 5,
+      "42,31": 6,
+      "42,32": 5,
+      "42,33": 5,
+      "42,34": 5,
+      "42,35": 6,
+      "42,36": 5,
+      "42,37": 5,
+      "42,38": 4,
+      "42,41": 6,
+      "42,42": 5,
+      "42,43": 6,
+      "42,44": 5,
+      "43,4": 5,
+      "43,5": 5,
+      "43,6": 5,
+      "43,7": 5,
+      "43,8": 6,
+      "43,9": 5,
+      "43,10": 5,
+      "43,11": 5,
+      "43,12": 6,
+      "43,13": 5,
+      "43,14": 5,
+      "43,15": 5,
+      "43,16": 4,
+      "43,19": 6,
+      "43,20": 5,
+      "43,21": 5,
+      "43,22": 5,
+      "43,23": 6,
+      "43,24": 5,
+      "43,25": 5,
+      "43,26": 5,
+      "43,27": 6,
+      "43,28": 5,
+      "43,29": 5,
+      "43,30": 5,
+      "43,31": 6,
+      "43,32": 5,
+      "43,33": 5,
+      "43,34": 5,
+      "43,35": 6,
+      "43,36": 5,
+      "43,37": 5,
+      "43,38": 4,
+      "43,41": 6,
+      "43,42": 5,
+      "43,43": 6,
+      "43,44": 5
     },
     "SheetStyle": {
-      "FontFamily": 2,
+      "FontFamily": 3,
       "FontSize": -999.0
     }
   },
   "Spans": [
     "3,1,2,18",
-    "25,1,1,3",
-    "26,1,1,3",
-    "25,4,1,4",
-    "26,4,1,4",
-    "25,8,1,4",
-    "26,8,1,4",
-    "25,12,1,4",
-    "26,12,1,4",
-    "25,16,1,5",
-    "26,16,1,5",
-    "25,21,1,4",
-    "26,21,1,4",
-    "25,25,1,4",
-    "26,25,1,4",
-    "25,29,1,4",
-    "26,29,1,4",
-    "25,33,1,3",
-    "26,33,1,3",
-    "25,36,1,2",
-    "26,36,1,2",
-    "25,38,1,2",
-    "26,38,1,2",
-    "25,40,1,2",
-    "26,40,1,2",
-    "25,42,1,2",
-    "26,42,1,2",
-    "27,1,3,43",
-    "5,1,5,37",
-    "11,1,13,24",
-    "11,25,13,19"
+    "5,1,6,44",
+    "25,1,16,44",
+    "12,23,13,22",
+    "12,1,13,21",
+    "42,1,1,3",
+    "43,1,1,3",
+    "43,4,1,4",
+    "42,4,1,4",
+    "43,8,1,4",
+    "42,8,1,4",
+    "43,12,1,4",
+    "43,16,1,3",
+    "42,12,1,4",
+    "42,16,1,3",
+    "43,19,1,4",
+    "42,19,1,4",
+    "43,23,1,4",
+    "42,23,1,4",
+    "43,27,1,4",
+    "42,27,1,4",
+    "43,31,1,4",
+    "42,31,1,4",
+    "43,35,1,3",
+    "43,38,1,3",
+    "42,35,1,3",
+    "42,38,1,3",
+    "43,41,1,2",
+    "42,41,1,2",
+    "43,43,1,2",
+    "42,43,1,2",
+    "44,1,6,44"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -943,7 +2374,8 @@
     "PropertyDefinitions": [],
     "CommandDefinitions": [],
     "MethodDefinitions": [],
-    "PageLoadedCommandList": []
+    "PageLoadedCommandList": [],
+    "RelatedDataTableName": "V_KR_MonthlyTrend"
   },
   "PrintInfo": {
     "PaperSize": {},
@@ -1005,7 +2437,7 @@
             "CurrAmount"
           ]
         },
-        "DataSourceListviewName": "514cf0ce-0ee4-44d1-84a0-3cb3f8e30ea5"
+        "DataSourceListviewName": "f5c34769-2bed-4161-b02a-3a54a76bd707"
       },
       "DisplayEmptyCellsAs": 1,
       "DisplayHidden": true,
@@ -1156,7 +2588,6 @@
               "FontStyle": "Normal",
               "FontWeight": "Normal",
               "Foreground": "Text 1 35",
-              "Formatter": null,
               "Stroke": null,
               "StrokeThickness": 1.0
             }
@@ -1381,14 +2812,15 @@
       "StyleInfo": {
         "Fill": "Background 1",
         "Foreground": "Text 1 35",
-        "Stroke": "Background 1 -15",
+        "StrokeDashType": 8,
+        "Stroke": "Background 1 0",
         "StrokeThickness": 0.8
       },
       "IsAutomaticStroke": false,
       "IsAutomaticFill": false,
-      "Name": "Chart1",
-      "Location": "749,364",
-      "Size": "410,339"
+      "Name": "Chart3",
+      "Location": "74.15999999999988,802.4092664092664",
+      "Size": "644,400"
     },
     {
       "ChartType": 22,
@@ -1455,7 +2887,7 @@
             "CurrAmount"
           ]
         },
-        "DataSourceListviewName": "63f0c8b1-37c7-4eb0-a076-81489cfe6041"
+        "DataSourceListviewName": "ccc65efa-2743-497b-b8ae-d286af602a91"
       },
       "DisplayEmptyCellsAs": 1,
       "DisplayHidden": true,
@@ -1606,7 +3038,6 @@
               "FontStyle": "Normal",
               "FontWeight": "Normal",
               "Foreground": "Text 1 35",
-              "Formatter": null,
               "Stroke": null,
               "StrokeThickness": 1.0
             }
@@ -1831,14 +3262,15 @@
       "StyleInfo": {
         "Fill": "Background 1",
         "Foreground": "Text 1 35",
-        "Stroke": "Background 1 -15",
+        "StrokeDashType": 8,
+        "Stroke": "Background 1 0",
         "StrokeThickness": 0.8
       },
       "IsAutomaticStroke": false,
       "IsAutomaticFill": false,
-      "Name": "Chart2",
-      "Location": "1164,365",
-      "Size": "416,338"
+      "Name": "Chart5",
+      "Location": "809,803",
+      "Size": "717,402"
     },
     {
       "ChartType": 7,
@@ -1846,6 +3278,15 @@
       "Tag": {
         "$type": "Forguncy.Model.ChartDataMapping, ServerDesignerCommon",
         "DataSeriesMapping": [
+          {
+            "ListViewColumnFormula": "Sales2023"
+          },
+          {
+            "ListViewColumnFormula": "Sales2024"
+          },
+          {
+            "ListViewColumnFormula": "Sales2025"
+          },
           {
             "ListViewColumnFormula": "Target"
           },
@@ -1887,16 +3328,47 @@
                 "GUID": "217e6d1b-d76e-4e20-8646-f24888587409"
               },
               "ColumnName": "MonthLabel"
+            },
+            {
+              "GUID": "3c7bf202-72e2-4eb3-9d96-f9f66c9d6a9f",
+              "BindingInfo": {
+                "TableName": "V_KR_MonthlyTrend",
+                "ColumnName": "Sales2023",
+                "GUID": "506ea7b0-a8b7-4f63-9dbb-b6c76e74a8a7"
+              },
+              "ColumnName": "Sales2023"
+            },
+            {
+              "GUID": "b069dbfe-8a50-45c8-84cc-68f10f3c3912",
+              "BindingInfo": {
+                "TableName": "V_KR_MonthlyTrend",
+                "ColumnName": "Sales2024",
+                "GUID": "525d139f-0db0-4489-9fd9-0e0c1b94aaa6"
+              },
+              "ColumnName": "Sales2024"
+            },
+            {
+              "GUID": "53a6b0b6-e28a-4f47-b130-9d1d6316728f",
+              "BindingInfo": {
+                "TableName": "V_KR_MonthlyTrend",
+                "ColumnName": "Sales2025",
+                "GUID": "83a664c9-2ff8-4c09-810b-ca442eb95d50"
+              },
+              "ColumnName": "Sales2025"
             }
           ],
+          "AutoReloadSetting": {},
           "IsListviewDataSource": true,
           "CustomColumns": [
             "Target",
             "Actual",
-            "MonthLabel"
+            "MonthLabel",
+            "Sales2023",
+            "Sales2024",
+            "Sales2025"
           ]
         },
-        "DataSourceListviewName": "2c7866d8-42ee-4a08-af95-c3e64f6135f7"
+        "DataSourceListviewName": "d25b5a36-90e9-40bf-a753-2f8e25c167fc"
       },
       "DisplayEmptyCellsAs": 1,
       "DisplayHidden": true,
@@ -1962,7 +3434,8 @@
             200000.0,
             250000.0,
             300000.0,
-            350000.0
+            350000.0,
+            400000.0
           ],
           "DisplayUnit": 1000.0,
           "MajorTickPosition": 0,
@@ -1998,6 +3471,156 @@
         {
           "ChartType": 7,
           "Values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Name": "Sales2023",
+          "DataLabelSettings": {
+            "ShowBubbleSize": false,
+            "ShowCategoryName": false,
+            "ShowPercent": false,
+            "ShowSeriesName": false,
+            "ShowValue": false
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStyle": "Normal",
+              "FontWeight": "Normal",
+              "Foreground": "Text 1 35",
+              "Formatter": null,
+              "StrokeDashType": 8,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Background 1 -15",
+            "StrokeDashType": 8,
+            "Stroke": "Accent 3",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "ChartType": 7,
+          "Values": [
+            135759.0,
+            149519.0,
+            162192.0,
+            196023.0,
+            174483.0,
+            84829.0,
+            170930.0,
+            127963.0,
+            183819.0,
+            153207.0,
+            152379.0,
+            130249.0
+          ],
+          "Name": "Sales2024",
+          "DataLabelSettings": {
+            "ShowBubbleSize": false,
+            "ShowCategoryName": false,
+            "ShowPercent": false,
+            "ShowSeriesName": false,
+            "ShowValue": false
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStyle": "Normal",
+              "FontWeight": "Normal",
+              "Foreground": "Text 1 35",
+              "Formatter": null,
+              "StrokeDashType": 8,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Background 1 -25",
+            "StrokeDashType": 8,
+            "Stroke": "Accent 4",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "ChartType": 7,
+          "Values": [
+            170608.0,
+            106703.0,
+            133308.0,
+            199353.0,
+            90670.0,
+            223537.0,
+            157513.0,
+            154282.0,
+            112012.0,
+            332795.0,
+            95109.0,
+            162247.0
+          ],
+          "Name": "Sales2025",
+          "DataLabelSettings": {
+            "ShowBubbleSize": false,
+            "ShowCategoryName": false,
+            "ShowPercent": false,
+            "ShowSeriesName": false,
+            "ShowValue": false
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStyle": "Normal",
+              "FontWeight": "Normal",
+              "Foreground": "Text 1 35",
+              "Formatter": null,
+              "StrokeDashType": 8,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Background 1 -35",
+            "StrokeDashType": 8,
+            "Stroke": "Accent 5",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "ChartType": 17,
+          "Values": [
             221123.0,
             143053.0,
             171815.0,
@@ -2014,6 +3637,7 @@
           "Name": "Target",
           "DataLabelSettings": {
             "ShowBubbleSize": false,
+            "ShowCategoryName": false,
             "ShowPercent": false,
             "ShowSeriesName": false,
             "ShowValue": false
@@ -2029,6 +3653,7 @@
               "FontWeight": "Normal",
               "Foreground": "Text 1 35",
               "Formatter": null,
+              "StrokeDashType": 8,
               "Stroke": null,
               "StrokeThickness": 1.0
             }
@@ -2038,12 +3663,13 @@
           "IsAutomaticFill": false,
           "StyleInfo": {
             "Fill": "Accent 1",
+            "StrokeDashType": 8,
             "Stroke": "Accent 1",
-            "StrokeThickness": 0.0
+            "StrokeThickness": 1.0
           }
         },
         {
-          "ChartType": 7,
+          "ChartType": 17,
           "Values": [
             228540.0,
             145416.0,
@@ -2061,6 +3687,7 @@
           "Name": "Actual",
           "DataLabelSettings": {
             "ShowBubbleSize": false,
+            "ShowCategoryName": false,
             "ShowPercent": false,
             "ShowSeriesName": false,
             "ShowValue": false
@@ -2076,6 +3703,7 @@
               "FontWeight": "Normal",
               "Foreground": "Text 1 35",
               "Formatter": null,
+              "StrokeDashType": 8,
               "Stroke": null,
               "StrokeThickness": 1.0
             }
@@ -2085,7 +3713,302 @@
           "IsAutomaticFill": false,
           "StyleInfo": {
             "Fill": "Accent 2",
+            "StrokeDashType": 3,
+            "Stroke": "#FFFF0000",
+            "StrokeThickness": 1.0
+          }
+        }
+      ],
+      "PlotArea": {
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent"
+        }
+      },
+      "StyleInfo": {
+        "Fill": "Background 1",
+        "Foreground": "Text 1 35",
+        "StrokeDashType": 8,
+        "Stroke": "Background 1 0",
+        "StrokeThickness": 0.8
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Name": "Chart6",
+      "Location": "784,390",
+      "Size": "742,339"
+    },
+    {
+      "DataOrientation": 1,
+      "Tag": {
+        "$type": "Forguncy.Model.ChartDataMapping, ServerDesignerCommon",
+        "DataSeriesMapping": [
+          {
+            "ListViewColumnFormula": "Flow"
+          },
+          {
+            "ListViewColumnFormula": "Stock"
+          }
+        ],
+        "ItemsMapping": {
+          "ListViewColumnFormula": "Kind"
+        },
+        "IsDataSourceEnabled": true,
+        "DataSource": {
+          "$type": "ServerDesignerCommon.Model.BindingDataSourceModel, ServerDesignerCommon",
+          "TableName": "V_KR_FlowStockBA_FY",
+          "BindingInfos": [
+            {
+              "GUID": "cedc4dc9-7d39-4470-9633-394315fb0b63",
+              "BindingInfo": {
+                "TableName": "V_KR_FlowStockBA_FY",
+                "ColumnName": "Flow",
+                "GUID": "1489ad72-3323-45c3-b7db-e6194e660542"
+              },
+              "ColumnName": "Flow"
+            },
+            {
+              "GUID": "6b8d2270-0f3b-422f-9926-ac6be126f6b0",
+              "BindingInfo": {
+                "TableName": "V_KR_FlowStockBA_FY",
+                "ColumnName": "Stock",
+                "GUID": "05468e2e-1b25-4cce-96c9-260b0437ae99"
+              },
+              "ColumnName": "Stock"
+            },
+            {
+              "GUID": "e7eed244-1586-4360-81e8-83cd90c917af",
+              "BindingInfo": {
+                "TableName": "V_KR_FlowStockBA_FY",
+                "ColumnName": "Kind",
+                "GUID": "8e63c569-a6b7-4c42-a124-60322c8c1a2b"
+              },
+              "ColumnName": "Kind"
+            }
+          ],
+          "SqlCondition": {
+            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+            "ColumnBindingInfo": {
+              "TableName": "V_KR_FlowStockBA_FY",
+              "ColumnName": "FY",
+              "GUID": "33910f38-e58a-400c-bfa9-af6f0db4fafd"
+            },
+            "Value": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=2026"
+            }
+          },
+          "AutoReloadSetting": {},
+          "IsListviewDataSource": true,
+          "CustomColumns": [
+            "Flow",
+            "Stock",
+            "Kind"
+          ]
+        },
+        "DataSourceListviewName": "948691d3-e116-47bd-a56f-eb71e67b4ec8"
+      },
+      "DisplayEmptyCellsAs": 1,
+      "DisplayHidden": true,
+      "ChartColorPalette": {
+        "RepeatAlgorithmTint": [
+          0.0,
+          -40.0,
+          20.0,
+          -20.0,
+          40.0,
+          -50.0,
+          30.0,
+          -30.0,
+          50.0
+        ],
+        "ColorList": [
+          "Accent 1",
+          "Accent 2",
+          "Accent 3",
+          "Accent 4",
+          "Accent 5",
+          "Accent 6"
+        ]
+      },
+      "ChartTitle": {
+        "Text": "Flow vs Stock",
+        "IsAutomaticStroke": false,
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "transparent",
+          "FontFamily": "Body",
+          "FontSize": 24.0,
+          "FontStretch": "Normal",
+          "FontStyle": "Normal",
+          "FontWeight": "Bold",
+          "Foreground": "Text 1 35",
+          "StrokeDashType": 8,
+          "Stroke": "transparent",
+          "StrokeThickness": 1.0
+        }
+      },
+      "XAxises": [
+        {
+          "Items": [
+            "Budget",
+            "Actual",
+            "Budget",
+            "Actual",
+            "Budget",
+            "Actual"
+          ],
+          "UseCustomItems": true,
+          "MajorTickPosition": 0,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false,
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "StyleInfo": {
+            "FontSize": 12.0,
+            "StrokeDashType": 8,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.8
+          }
+        }
+      ],
+      "YAxises": [
+        {
+          "Orientation": 1,
+          "Items": [
+            0.0,
+            500000000.0,
+            1000000000.0,
+            1500000000.0,
+            2000000000.0,
+            2500000000.0
+          ],
+          "DisplayUnit": 1.0,
+          "MajorTickPosition": 0,
+          "LabelFormatter": "#,##0",
+          "MajorGridlinesStroke": "Background 1 -15",
+          "MajorGridlinesStrokeThickness": 0.8,
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "transparent",
+            "FontFamily": "Body",
+            "FontSize": 12.0,
+            "FontStretch": "Normal",
+            "FontStyle": "Normal",
+            "FontWeight": "Normal",
+            "Foreground": "Text 1 35",
+            "StrokeDashType": 0,
+            "Stroke": "Background 1 -15",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "Visible": false,
+          "Orientation": 1,
+          "AxisPosition": 1,
+          "LabelFormatter": "General",
+          "ShowMajorGridlines": false
+        }
+      ],
+      "Legend": {
+        "Orientation": 0,
+        "Alignment": 6,
+        "IsAutomaticFill": false,
+        "StyleInfo": {
+          "Fill": "Transparent",
+          "FontSize": 12.0
+        }
+      },
+      "DataSeries": [
+        {
+          "ChartType": 8,
+          "Values": [
+            0.0,
+            1821351617.0,
+            0.0,
+            1931114413.0,
+            1525019705.0,
+            1401561805.0
+          ],
+          "Name": "Flow",
+          "DataLabelSettings": {
+            "ShowBubbleSize": false,
+            "ShowCategoryName": false,
+            "ShowPercent": false,
+            "ShowSeriesName": false,
+            "ShowValue": true
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStretch": "Normal",
+              "FontStyle": "Normal",
+              "FontWeight": "Bold",
+              "Foreground": "Text 1 35",
+              "Formatter": "#,##0",
+              "StrokeDashType": 8,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Accent 2",
+            "StrokeDashType": 8,
             "Stroke": "Accent 2",
+            "StrokeThickness": 0.0
+          }
+        },
+        {
+          "ChartType": 8,
+          "Values": [
+            0.0,
+            0.0,
+            0.0,
+            7018996.0,
+            0.0,
+            17229543.0
+          ],
+          "Name": "Stock",
+          "DataLabelSettings": {
+            "ShowBubbleSize": false,
+            "ShowCategoryName": false,
+            "ShowPercent": false,
+            "ShowSeriesName": false,
+            "ShowValue": true
+          },
+          "DataLabelStyle": {
+            "IsAutomaticStroke": false,
+            "IsAutomaticFill": false,
+            "StyleInfo": {
+              "Fill": null,
+              "FontFamily": "Body",
+              "FontSize": 12.0,
+              "FontStretch": "Normal",
+              "FontStyle": "Normal",
+              "FontWeight": "Bold",
+              "Foreground": "Text 1 35",
+              "Formatter": "#,##0",
+              "StrokeDashType": 8,
+              "Stroke": null,
+              "StrokeThickness": 1.0
+            }
+          },
+          "MarkerSize": "7,7",
+          "IsAutomaticStroke": false,
+          "IsAutomaticFill": false,
+          "StyleInfo": {
+            "Fill": "Accent 3",
+            "StrokeDashType": 8,
+            "Stroke": "Accent 3",
             "StrokeThickness": 0.0
           }
         }
@@ -2105,9 +4028,9 @@
       },
       "IsAutomaticStroke": false,
       "IsAutomaticFill": false,
-      "Name": "Chart4",
-      "Location": "43.474626639183384,369.04761904761904",
-      "Size": "680,339"
+      "Name": "Chart1",
+      "Location": "54,386",
+      "Size": "653,343"
     }
   ]
-}//5KRg4QmfvTLkQZoaCQptvNQNUx1iUacocgaF79QJuRUPaokq5WgXTAQniQ5xLAJXo2+Zqwo2Oi4kBMkSMddzpjAKmjtSxttn5JY897FrbW+7SQ+uvGjSJ4vCc9D72djTCfZzRY7VjDXS6zAFKpGNa9nWZKkdCBVkmiSxIB2ufGdAoSTvGFyO9apeKc1oOT5IdSfuuXFXF4Y4D3slgodCG9+/thudQ4HTX4QmbDIk8b39x0+3OOQsaM0IjeIkpCosSur+Ml7NLa2YlEVateOniXXtBC2KkOAUdbslzp0UAGnmAYZNu/4KcmJ5ArE2UWuTmakXiVdVnO1Koi7rH9QK4rYWGhvfZ+plEnclNDqzerNina1fwhb4NbrVEr+KfLvtEctO7cNFPX97PCfmClWUXROZL3tC4HdjB7tBuJOqUNHCMdON1Y0w4jbaDm/cvEU6fxooY2hJM1RH9ue/DrLS/gTsqYMNl2ZKn+u/01KVDjg9Pub77tFDZFEefHXYPfoJvGL9uugA7hEWFdHJYhie3jCiHDNpmw8SKkr8Suk697tUnhlBBf4MgKBsTrHdSohhOVAzBzanREcg0LvIenRPsmd82Fv27Su+F4HypA5z2KxMVfG2U89XdpH2ZMSlfDzXksV2M2vtIV30vzzjtmYqQtTsO7AR5s7YLECd5OHgnUL180FV8gPaD7ZEJxQ6nFKSgwrY5aHAtgaWBWNyw04c3RoqpbDRl6pXu7RMjn2vNsbQhVJq4gWAC53rR3J1otNr4owOvobrv4Nei7ZwxI1jcgX8PBnjBlAI5qmd/QvrLVSJyg9uU/uD+jtSlAGIyf5GOmyz3qu94j8Hv05juWkTTjdtBvqGNhD5GSI0XkbVMyDKHLRrnlf7PXYc5egqtW5LfRyRIYwlxSReeIWTAuc6OQXbDYdfXmKnaW6LVE4M17pNmgOgqYCg/uLv3A54+mK151lVFzceXyrEg4lqsiPvCKZ+ZABOdIGulhWS7Rh5YNLA98aro6T7Jkdk2g+k+nrrVhb73ifq/OCXDmLTAzblpQJruv/pMOXQxOJG0HCkUGAqFsu8ee3LQ9PMJsgpep9/+WcCqzmmM9hOYownuHysMKw7OqcuoSlvlLyFRcBe3kP8CB4zKM5KPhYC+otPm1C3D2aJNr2cjlAdt5QdtMy3HcSbX2kpZSCBObqc07pyr3kHfS32+JbyewM2SX4favv8iV7hurhRNuCzSlzRgs4s2q37An6Yjn1OIB4vfjPo+JDmevAHmyEoF/SXufLjo3iW3sS8qfHZneX+LSoBgGSQA9Dj4yYR7dh5RjoamJZ9Ib/45JWKQEaeZZNRDtat21yq0QMthfWkPVVaNaE6MR5psh61XxnyzDXS1/hhduPhIeHnaC/epFx2TSip+e6I+y7MWdJXhgKU7e+kgZ0z0HhtBvZJpg18mqlYdGTBblBFi6w6sm8ux8mMacyGhhlSywf23xYguWXcUKr98sc/cmhTp/Z7wbDy5THcJPl7uCtTzdr1xGxqrI07I4wBi6MBOuRpECsG2h6+NKvAjupxvV5QezR6PArvw32l9ACju2jwJDWjbxWDQzrFv63miOK7AdOCfptPHIicofFYULtXbCtsyw3yC9LjKJHQRva2yh8dzmlic0mPmcscsSsaNjF1HBRef0BOhRaIjJI/hmAdw5n77fPL6kMspJZeKYKiJc4ArN9qUYeRlMwdjOkKuhxxf6ccMujPzY6ivMua9MUJc5MRR8YScbk68phY74fyhusMn2aM5TWhvw8Ozpt3aKJtMqdLdtHuKa7inxF0N5B2Ze6zgcxJRo41zx23KYwOQ3Xsz5WxTJOOoTRm1953uwoCRSCLBiCVbEjwNKkFF/tvpAnKK+3m8Shde5+1z/rXSknGjzH21ctHmeu26KgpCEYLd1Ek2fXvT+KyrEeo/DC7ZNjr2g==|1944
+}//syzKkgt6s2pTC37heYwzeKtSL6Ittdpb4WBKoP4rJFz/oNL7EYOjW/DvHX8iYz6UYFc9RbJ8ylI/fISzx9xxIGzrU8z/xD0Qozd6WJ3KqE0lQaxkg2eLe1ojGESDBGOX6tk5jSzpXMPKVWnFPhk2tzN1kwystIvm7GDoRRWKeT/bFkycQRi8YSdufuo15prbYtce+1nAI54dVjLPdxG8S/kYLsynPkf52CjPFJ+XZk9Ce0YUYNs4Ao8H5w+JHfw9VLZojT0zK07iG0O1kWky6YcxAWjX9OBH4LdMdzuFQZHTTBgTmzyEcQ5073XG0wJBzEvuWFd75o7ICVtR1ikxWbbZec7BY2Pf38BlO0PRYuKHQb6nxuyB7GsvkXrCoqRgYe2E5lQ0gUEyU+HupCbPkbnM8Ognberabn/eYIeUdq8n2TDIy2VDyoZvOfciMhI6qnfZb55uECmDV+rMJpYdJgj2fwL/pYE1z60jgG/2YbP4pXgYwEss7+njdY6KLLxLQUsiH5bXKuw4yR4hKLw2Cjb07mHHnq4E3QGFGs46w/PL1qQ6CRANRX3txekikQ1jLqeWUS6rO++1TWZVLIeeWf8DEBTPtQCe6erDzp9Z5rDqs1IzlY77HCUR9PHI7cnbrmWzFiRH51+erTkC2SOYHplBalgYZmMx2cOPg8XD85Js4ShBndyPyMPAiOUVnEjlb1xgB5KaNnx+J+McHcsLxJswj806xPisbSQop19Hc2fozUhDnMQJoBsubLLjDlip0MWHAryZUFVnWraIgLjztuvKX2vFJqOceC/7b/WuF5WR741cACmuC06utWr/viEkt3RbexnuBS+PeCOjvIZbQoaWDYXFyCN4pcwUU9umPlioEPJEGYw75bfYZc2Wpshr27xOOX4aIFLSjxn4mQrpII4Sb+sr/gPTWVujGZ9gOhA1VlIWpSt3LFu05FNd62TQCuYQiN8uzvd56/SMw2wf4A8ORMsyNjC6OTDgxWXZRZ0RvcEd8ZLNocyi393swF66IZgKvQfWTDVITxzbiysUnu1JIwP346Ap6SZXOl28lGi2GbYCPPUVqJQtTLvoGV3/ko7UB6dBnm62pDAFBPGnqgtNfA4PX6Jj4VQYRsKe3BdcdcFGpnYcWG1N0TjshFr00Ab58AaXnxlHkrqXVmnt+KMvkdrypT6QbT5kYHZJZlzPxgo14PBQShEpmeoLz0QYSNHk4pKPXp/b/DDPZgFKtkAoSrrXgQc22OBJ7oX+xh4FFkl998DpWzfyBZ64nY4hSRpEekQJROn1CBQDY+A2MdRRjUoUAAbZcvhBB/+/u8FsJEYyxlMdfyrn26AV3cU3wCdJoD8hAak2GGfMGyKpooAkfPj2BiOSYL5CeRHdxI67hV41CyazMJQAm4oLe9snFl50A5cpysa9EBRoUP203ON5rLBU9qRvhTRKIp093trYy1gwmMItLp3z8Wky40wbSV2MPKLN7g9UT14+7M8cswb1oGtgBdo7guvzfbsdboRmEoGSmJuU3wDehYn7HBor+U30QZsxJrXvi50lPHG5x99k9wwv+P8uitOoJWKpDbVkcai7BybCSNMduKB2qt+hb6YVbENrceTrI6nr1T2DAMbh7mjhqdy0YSvkZwh+kql85kb+l7wfiTr5LtA79JlV0849gk0SM+pxd/v4it/kaX3griXqgkW49A83cpLHP3aDtUdRIaNClW2LxxSHEFz6B7e7pgUVAoXIXtwJPG+2LHgJ15fYiEYWOux3KlozCsW7xvvSxo4TPdIkExxEWggRXFx5sazkUag61ZWBEsYg1lyWwvFI9A/J6fXwF7hA8DisBzQJF4hcogRxtWYWuN6EeU6t8M0qPDsBeylTIcEsxsfJ7aE4x8Rbw2gDQ5uDb5Cv+YhUgI7JsqZve/Fj6iEGDGDkRdA3qCD6vUgL3bUTIg==|1944
