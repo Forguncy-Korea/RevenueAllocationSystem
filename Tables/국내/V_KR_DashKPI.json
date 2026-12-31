@@ -1,0 +1,76 @@
+{
+  "Name": "V_KR_DashKPI",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "FY",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "CutYM",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "CutNo",
+      "ColumnType": "System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "ActualYTD",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "TargetYTD",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "AchieveRate",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "ProgressRate",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "System.Object",
+      "MaxLength": -1,
+      "Name": "TargetYear",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+      "HasChangeColumnType": true
+    }
+  ],
+  "BuiltInViewInfo": {
+    "ViewName": "V_KR_DashKPI",
+    "SourceViewName": "fgcf995cf21e478401eb9cca5bd256",
+    "CreateViewSql": "WITH a AS (\r\n  SELECT \"FY\", \"YM\", SUM(\"Amount\") AS Amt\r\n  FROM \"V_KR_BillingProduct\"\r\n  GROUP BY \"FY\", \"YM\"\r\n),\r\nt AS (\r\n  SELECT \"FY\", \"YM\", SUM(\"Amount\") AS Amt\r\n  FROM \"V_KR_TargetLong\"\r\n  WHERE \"Measure\" = 'BILLING'\r\n  GROUP BY \"FY\", \"YM\"\r\n),\r\nk AS (\r\n  SELECT t.\"FY\", t.\"YM\" AS CutYM,\r\n    (SELECT SUM(a.Amt) FROM a WHERE a.\"FY\" = t.\"FY\" AND a.\"YM\" <= t.\"YM\") AS ActualYTD,\r\n    (SELECT SUM(x.Amt) FROM t x WHERE x.\"FY\" = t.\"FY\" AND x.\"YM\" <= t.\"YM\") AS TargetYTD,\r\n    (SELECT SUM(y.Amt) FROM t y WHERE y.\"FY\" = t.\"FY\") AS TargetYear\r\n  FROM t\r\n)\r\nSELECT \"FY\", CutYM AS \"CutYM\",\r\n  CAST(REPLACE(CutYM, '-', '') AS INTEGER) AS \"CutNo\",\r\n  COALESCE(ActualYTD, 0) AS \"ActualYTD\",\r\n  TargetYTD AS \"TargetYTD\",\r\n  ROUND(COALESCE(ActualYTD, 0) * 100.0 / NULLIF(TargetYTD, 0), 1) AS \"AchieveRate\",\r\n  ROUND(COALESCE(ActualYTD, 0) * 100.0 / NULLIF(TargetYear, 0), 1) AS \"ProgressRate\",\r\n  TargetYear AS \"TargetYear\"\r\nFROM k"
+  },
+  "PrimaryKey": [
+    "FY"
+  ],
+  "Indexes": []
+}
